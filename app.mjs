@@ -155,6 +155,17 @@ $('correctButton').addEventListener('click',submitAnswer);$('skipButton').addEve
         submitAnswer();
     }
 });
+document.addEventListener('keydown', async e => {
+    if (e.key !== 'Enter' || e.shiftKey ||
+        e.isComposing || e.defaultPrevented ||
+        e.repeat || busy || !lastResult ||
+        $('practice').hidden) return;
+
+    e.preventDefault();
+    await nextExercise();
+    $('answer').focus();
+});
+
 $('selfCorrect').addEventListener('click',()=>{if(!lastResult||lastResult.method!=='local')return;lastResult.record.verdict='correct';lastResult.record.selfAssessed=true;save();lastResult.verdict='correct';lastResult.explanation='Variante marquée correcte par toi (auto-évaluation).';lastResult.errors=[];renderFeedback(lastResult);renderStats()});
 for(const id of ['lexSearch','catFilter','levelFilter'])$(id).addEventListener(id==='lexSearch'?'input':'change',()=>{lexLimit=50;renderLexicon()});$('lexMore').addEventListener('click',()=>{lexLimit+=50;renderLexicon()});
 $('vocabFile').addEventListener('change',e=>importData('vocab',e.target.files[0]));$('grammarFile').addEventListener('change',e=>importData('grammar',e.target.files[0]));$('backupFile').addEventListener('change',e=>restoreBackup(e.target.files[0]));$('exportBackup').addEventListener('click',exportBackup);$('saveAI').addEventListener('click',saveConfig);$('testAI').addEventListener('click',testConfig);
