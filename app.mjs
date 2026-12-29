@@ -149,7 +149,12 @@ async function testConfig(){let p=configFromForm(),token=$('accessToken').value.
 document.querySelectorAll('.nav-item').forEach(b=>b.addEventListener('click',()=>nav(b.dataset.screen)));
 for(const [id,key] of [['themeSelect','theme'],['difficulty','difficulty'],['reviewMode','review']])$(id).addEventListener('change',()=>{state.preferences[key]=$(id).type==='checkbox'?$(id).checked:$(id).value;save();nextExercise()});
 $('writeMode').addEventListener('click',()=>setInputMode('write'));$('speakMode').addEventListener('click',()=>setInputMode('speak'));$('micButton').addEventListener('click',voice);
-$('correctButton').addEventListener('click',submitAnswer);$('skipButton').addEventListener('click',nextExercise);$('nextButton').addEventListener('click',nextExercise);$('listenButton').addEventListener('click',speakResult);$('answer').addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key==='Enter')submitAnswer()});
+$('correctButton').addEventListener('click',submitAnswer);$('skipButton').addEventListener('click',nextExercise);$('nextButton').addEventListener('click',nextExercise);$('listenButton').addEventListener('click',speakResult);$('answer').addEventListener('keydown', e => {
+    if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) {
+        e.preventDefault();
+        submitAnswer();
+    }
+});
 $('selfCorrect').addEventListener('click',()=>{if(!lastResult||lastResult.method!=='local')return;lastResult.record.verdict='correct';lastResult.record.selfAssessed=true;save();lastResult.verdict='correct';lastResult.explanation='Variante marquée correcte par toi (auto-évaluation).';lastResult.errors=[];renderFeedback(lastResult);renderStats()});
 for(const id of ['lexSearch','catFilter','levelFilter'])$(id).addEventListener(id==='lexSearch'?'input':'change',()=>{lexLimit=50;renderLexicon()});$('lexMore').addEventListener('click',()=>{lexLimit+=50;renderLexicon()});
 $('vocabFile').addEventListener('change',e=>importData('vocab',e.target.files[0]));$('grammarFile').addEventListener('change',e=>importData('grammar',e.target.files[0]));$('backupFile').addEventListener('change',e=>restoreBackup(e.target.files[0]));$('exportBackup').addEventListener('click',exportBackup);$('saveAI').addEventListener('click',saveConfig);$('testAI').addEventListener('click',testConfig);
