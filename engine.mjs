@@ -1,0 +1,178 @@
+// Original sentences generated from curated, grammatical combinations at the present tense.
+const subjects=[
+ {fr:"Je",it:"io",i:0},{fr:"Tu",it:"tu",i:1},{fr:"Il",it:"lui",i:2},
+ {fr:"Elle",it:"lei",i:2},{fr:"Nous",it:"noi",i:3},{fr:"Vous",it:"voi",i:4},{fr:"Ils",it:"loro",i:5}
+];
+const V=(lemma,fr,it)=>({lemma,fr,it});
+const verbs={
+ bere:V("bere",["bois","bois","boit","buvons","buvez","boivent"],["bevo","bevi","beve","beviamo","bevete","bevono"]),
+ mangiare:V("mangiare",["mange","manges","mange","mangeons","mangez","mangent"],["mangio","mangi","mangia","mangiamo","mangiate","mangiano"]),
+ comprare:V("comprare",["achète","achètes","achète","achetons","achetez","achètent"],["compro","compri","compra","compriamo","comprate","comprano"]),
+ ordinare:V("ordinare",["commande","commandes","commande","commandons","commandez","commandent"],["ordino","ordini","ordina","ordiniamo","ordinate","ordinano"]),
+ aprire:V("aprire",["ouvre","ouvres","ouvre","ouvrons","ouvrez","ouvrent"],["apro","apri","apre","apriamo","aprite","aprono"]),
+ chiudere:V("chiudere",["ferme","fermes","ferme","fermons","fermez","ferment"],["chiudo","chiudi","chiude","chiudiamo","chiudete","chiudono"]),
+ leggere:V("leggere",["lis","lis","lit","lisons","lisez","lisent"],["leggo","leggi","legge","leggiamo","leggete","leggono"]),
+ scrivere:V("scrivere",["écris","écris","écrit","écrivons","écrivez","écrivent"],["scrivo","scrivi","scrive","scriviamo","scrivete","scrivono"]),
+ visitare:V("visitare",["visite","visites","visite","visitons","visitez","visitent"],["visito","visiti","visita","visitiamo","visitate","visitano"]),
+ parlare:V("parlare",["parle","parles","parle","parlons","parlez","parlent"],["parlo","parli","parla","parliamo","parlate","parlano"]),
+ ascoltare:V("ascoltare",["écoute","écoutes","écoute","écoutons","écoutez","écoutent"],["ascolto","ascolti","ascolta","ascoltiamo","ascoltate","ascoltano"]),
+ preferire:V("preferire",["préfère","préfères","préfère","préférons","préférez","préfèrent"],["preferisco","preferisci","preferisce","preferiamo","preferite","preferiscono"]),
+ andare:V("andare",["vais","vas","va","allons","allez","vont"],["vado","vai","va","andiamo","andate","vanno"]),
+ preparare:V("preparare",["prépare","prépares","prépare","préparons","préparez","préparent"],["preparo","prepari","prepara","prepariamo","preparate","preparano"]),
+ cercare:V("cercare",["cherche","cherches","cherche","cherchons","cherchez","cherchent"],["cerco","cerchi","cerca","cerchiamo","cercate","cercano"]),
+ lavare:V("lavare",["lave","laves","lave","lavons","lavez","lavent"],["lavo","lavi","lava","laviamo","lavate","lavano"]),
+ guardare:V("guardare",["regarde","regardes","regarde","regardons","regardez","regardent"],["guardo","guardi","guarda","guardiamo","guardate","guardano"]),
+ aspettare:V("aspettare",["attends","attends","attend","attendons","attendez","attendent"],["aspetto","aspetti","aspetta","aspettiamo","aspettate","aspettano"]),
+ avere:V("avere",["ai","as","a","avons","avez","ont"],["ho","hai","ha","abbiamo","avete","hanno"]),
+ camminare:V("camminare",["marche","marches","marche","marchons","marchez","marchent"],["cammino","cammini","cammina","camminiamo","camminate","camminano"]),
+ lavorare:V("lavorare",["travaille","travailles","travaille","travaillons","travaillez","travaillent"],["lavoro","lavori","lavora","lavoriamo","lavorate","lavorano"]),
+ studiare:V("studiare",["étudie","étudies","étudie","étudions","étudiez","étudient"],["studio","studi","studia","studiamo","studiate","studiano"]),
+ cucinare:V("cucinare",["cuisine","cuisines","cuisine","cuisinons","cuisinez","cuisinent"],["cucino","cucini","cucina","cuciniamo","cucinate","cucinano"]),
+ viaggiare:V("viaggiare",["voyage","voyages","voyage","voyageons","voyagez","voyagent"],["viaggio","viaggi","viaggia","viaggiamo","viaggiate","viaggiano"]),
+ dormire:V("dormire",["dors","dors","dort","dormons","dormez","dorment"],["dormo","dormi","dorme","dormiamo","dormite","dormono"])
+};
+// [French complement, Italian complement, vocabulary lemmas, alternative Italian complements]
+const O=(fr,it,keys,alts=[])=>({fr,it,keys,alts});
+const food=[
+ O("une pomme","una mela",["la mela"]),O("une poire","una pera",["la pera"]),
+ O("une orange","un'arancia",["l'arancia"]),O("une pizza","una pizza",["la pizza"]),
+ O("un sandwich","un panino",["il panino"]),O("une salade","un'insalata",["l'insalata"]),
+ O("une soupe","una zuppa",["la zuppa"])
+];
+const drinks=[
+ O("un café","un caffè",["il caffè"]),O("un cappuccino","un cappuccino",["il cappuccino"]),
+ O("un thé","un tè",["il tè"]),O("une bière","una birra",["la birra"]),
+ O("un jus","un succo",["il succo"]),O("un verre d'eau","un bicchiere d'acqua",["il bicchiere","l'acqua"]),
+ O("un verre de lait","un bicchiere di latte",["il bicchiere","il latte"]),
+ O("une limonade","una limonata",["la limonata"])
+];
+const purchases=[...food,...drinks,O("une chemise","una camicia",["la camicia"]),O("un manteau","un cappotto",["il cappotto"]),O("un pantalon","un paio di pantaloni",["i pantaloni"]),O("une veste","una giacca",["la giacca"]),O("un pull","un maglione",["il maglione"]),O("un livre","un libro",["il libro"]),O("un billet","un biglietto",["il biglietto"])];
+const openings=[O("la porte","la porta",["la porta"]),O("la fenêtre","la finestra",["la finestra"]),O("le tiroir","il cassetto",["il cassetto"]),O("la boîte","la scatola",["la scatola"]),O("la valise","la valigia",["la valigia"])];
+const readings=[O("un livre","un libro",["il libro"]),O("le journal","il giornale",["il giornale"]),O("une lettre","una lettera",["la lettera"]),O("un article","un articolo",["l'articolo"]),O("un message","un messaggio",["il messaggio"])];
+const languages=[O("italien","italiano",["l'italiano"],["in italiano"]),O("allemand","tedesco",["il tedesco"],["in tedesco"]),O("russe","russo",["il russo"],["in russo"]),O("portugais","portoghese",["il portoghese"],["in portoghese"])];
+const groups=[
+ {theme:"Alimentation",verb:"bere",obj:drinks},
+ {theme:"Alimentation",verb:"mangiare",obj:food},
+ {theme:"Alimentation",verb:"ordinare",obj:[...food.slice(3),...drinks.slice(0,4)]},
+ {theme:"Achats",verb:"comprare",obj:purchases.filter(x=>x.it!=="un paio di pantaloni")},
+ {theme:"Maison",verb:"aprire",obj:openings},{theme:"Maison",verb:"chiudere",obj:openings},
+ {theme:"Communication",verb:"leggere",obj:readings},
+ {theme:"Communication",verb:"scrivere",obj:[O("une lettre","una lettera",["la lettera"]),O("un message","un messaggio",["il messaggio"]),O("un article","un articolo",["l'articolo"])]},
+ {theme:"Voyage",verb:"visitare",obj:[O("le musée","il museo",["il museo"]),O("le zoo","lo zoo",["lo zoo"]),O("le monument","il monumento",["il monumento"]),O("l'église","la chiesa",["la chiesa"])]},
+ {theme:"Communication",verb:"parlare",obj:languages},
+ {theme:"Loisirs",verb:"ascoltare",obj:[O("de la musique","la musica",["la musica"],["musica"]),O("la radio","la radio",["la radio"]),O("une chanson","una canzone",["la canzone"])]},
+ {theme:"Alimentation",verb:"preferire",obj:[O("le café","il caffè",["il caffè"]),O("le thé","il tè",["il tè"]),O("la pizza","la pizza",["la pizza"]),O("la soupe","la zuppa",["la zuppa"]),O("le lait","il latte",["il latte"])]},
+ {theme:"Voyage",verb:"andare",grammar:["Le verbe andare au presente"],obj:[O("au restaurant","al ristorante",["il ristorante"]),O("au cinéma","al cinema",["il cinema"]),O("à l'école","a scuola",["la scuola"]),O("à la pharmacie","in farmacia",["la farmacia"]),O("au parc","al parco",["il parco"]),O("à la bibliothèque","in biblioteca",["la biblioteca"]),O("au supermarché","al supermercato",["il supermercato"]),O("à la maison","a casa",["la casa"])]},
+ {theme:"Alimentation",verb:"preparare",obj:[O("une salade","un'insalata",["l'insalata"]),O("une soupe","una zuppa",["la zuppa"]),O("une pizza","una pizza",["la pizza"])]},
+ {theme:"Maison",verb:"cercare",obj:[O("la clé","la chiave",["la chiave"]),O("le téléphone","il telefono",["il telefono"]),O("la valise","la valigia",["la valigia"]),O("le livre","il libro",["il libro"])]},
+ {theme:"Maison",verb:"lavare",obj:[O("la voiture","la macchina",["la macchina"]),O("la chemise","la camicia",["la camicia"]),O("la tasse","la tazza",["la tazza"])]},
+ {theme:"Loisirs",verb:"guardare",grammar:["Verbes - Guardare"],obj:[O("un film","un film",["il film"]),O("le monument","il monumento",["il monumento"])]},
+ {theme:"Voyage",verb:"aspettare",obj:[O("le train","il treno",["il treno"]),O("un ami","un amico",["l'amico"])]},
+ {theme:"Vie quotidienne",verb:"avere",grammar:["Le verbe avere au presente"],obj:[O("un chien","un cane",["il cane"]),O("un chat","un gatto",["il gatto"]),O("un frère","un fratello",["il fratello"]),O("une sœur","una sorella",["la sorella"]),O("un téléphone","un telefono",["il telefono"])]},
+ {theme:"Vie quotidienne",verb:"camminare",obj:[O("dans le parc","nel parco",["il parco"]),O("dans la rue","per strada",["la strada"],["sulla strada"])]},
+ {theme:"Vie quotidienne",verb:"lavorare",obj:[O("à la maison","a casa",["la casa"]),O("dans un restaurant","in un ristorante",["il ristorante"])]},
+ {theme:"Communication",verb:"studiare",obj:[O("l'italien","l'italiano",["l'italiano"],["italiano"]),O("l'allemand","il tedesco",["il tedesco"],["tedesco"])]},
+ {theme:"Alimentation",verb:"cucinare",obj:[O("une soupe","una zuppa",["la zuppa"]),O("des épinards","gli spinaci",["gli spinaci"],["degli spinaci"])]},
+ {theme:"Voyage",verb:"viaggiare",obj:[O("en train","in treno",["il treno"])]},
+ {theme:"Vie quotidienne",verb:"dormire",obj:[O("dans la chambre","in camera",["la camera"],["nella camera"])]}
+];
+const grammarOptions=[
+ {id:"simple",fr:"",it:"",requires:null},
+ {id:"oggi",fr:"aujourd'hui",it:"oggi",requires:"Oggi"},
+ {id:"spesso",fr:"souvent",it:"spesso",requires:"Spesso"},
+ {id:"stasera",fr:"ce soir",it:"stasera",requires:"Stasera"}
+];
+export const norm=s=>String(s??"").normalize("NFC").toLocaleLowerCase("it").replace(/[’‘`´]/g,"'").replace(/[.,!?;:…]/g," ").replace(/\s+/g," ").trim();
+const cap=s=>s[0].toLocaleUpperCase("fr")+s.slice(1);
+const frenchSubject=(s,v)=>s.fr==="Je"&&/^[aeiouéèêh]/i.test(v)?"J'"+v:s.fr+" "+v;
+export function buildExercises(vocab=null,grammar=null){
+ const known=vocab?new Set(vocab.words.map(w=>norm(w.it))):null;
+ const g=grammar?new Set(grammar.concepts.flatMap(c=>[norm(c.title),...(c.categories||[]).map(norm)])):null;
+ // A learned grammar title may establish an otherwise unlisted function verb.
+ const hasGrammar=t=>!g||g.has(norm(t));
+ const hasWord=k=>!known||known.has(norm(k));
+ const out=[]; const seen=new Set();
+ for(const group of groups){
+   const verb=verbs[group.verb];
+   if(!hasWord(verb.lemma)&&!(group.grammar||[]).some(t=>hasGrammar(t)&&g))continue;
+   for(const [objIndex,o] of group.obj.entries()){
+     if(!o.keys.every(hasWord))continue;
+     for(const s of subjects){
+       const forms=grammarOptions.filter(x=>!x.requires||hasGrammar(x.requires));
+       for(const adv of forms){
+         // Avoid unlikely same-day routine combinations for a few activities.
+         if(adv.id==="stasera"&&["studiare","lavorare","visitare","comprare","parlare"].includes(group.verb))continue;
+         const vfr=verb.fr[s.i], vit=verb.it[s.i];
+         // Natural French placement: time adverbs after the complement except often.
+         const f=adv.id==="spesso"?frenchSubject(s,vfr)+" souvent "+o.fr:frenchSubject(s,vfr)+" "+o.fr+(adv.fr?" "+adv.fr:"");
+         const variants=[];
+         for(const c of [o.it,...o.alts]){
+            const base=vit+" "+c;
+            const italian=adv.id==="spesso"?vit+" spesso "+c:base+(adv.it?" "+adv.it:"");
+            variants.push(italian,s.it+" "+italian);
+            if(adv.it&&adv.id!=="spesso")variants.push(adv.it+" "+base,adv.it+" "+s.it+" "+base);
+         }
+         const ref=cap(variants[0])+".";
+         const id=[group.theme,group.verb,objIndex,s.it,adv.id].join(":");
+         const prompt=cap(f)+(s.it==="voi"?" (vous pluriel).":".");
+         const key=norm(prompt)+"|"+norm(ref);
+         if(seen.has(key))continue;seen.add(key);
+         const baseExercise={id,fr:prompt,it:ref,variants:[...new Set(variants)],theme:group.theme,targets:[verb.lemma,...o.keys],difficulty:adv.id==="simple"?"simple":"long",grammar:"Présent",source:"local",tip:"En italien, le pronom sujet peut généralement être omis. Fais attention à la conjugaison et aux articles."};
+         out.push(baseExercise);
+         if(adv.id==="simple"&&hasGrammar("Questions fermées")){
+            const sub=frenchSubject(s,vfr).toLocaleLowerCase("fr");
+            const q=(/^[aeiouéèêh]/i.test(sub)?"Est-ce qu'":"Est-ce que ")+sub+" "+o.fr+(s.it==="voi"?" (vous pluriel) ?":" ?");
+            const qr=cap(variants[0])+" ?";
+            const qkey=norm(q)+"|"+norm(qr);
+            if(!seen.has(qkey)){seen.add(qkey);out.push({...baseExercise,id:id+":q",fr:q,it:qr,difficulty:"long",tip:"En italien, une question fermée peut conserver l'ordre des mots de la phrase affirmative."})}
+         }
+         if(adv.id==="simple"&&hasGrammar("Non")&&/^(le |la |les |l')/.test(o.fr)){
+            const neg=/^[aeiouéèêh]/i.test(vfr)?"n'":"ne ";
+            const p=s.fr+" "+neg+vfr+" pas "+o.fr+(s.it==="voi"?" (vous pluriel).":".");
+            const nv=[...new Set([o.it,...o.alts].flatMap(c=>["non "+vit+" "+c,s.it+" non "+vit+" "+c]))];
+            const nr=cap(nv[0])+".",nkey=norm(p)+"|"+norm(nr);
+            if(!seen.has(nkey)){seen.add(nkey);out.push({...baseExercise,id:id+":non",fr:p,it:nr,variants:nv,difficulty:"long",tip:"La négation simple se forme avec non placé avant le verbe."})}
+         }
+       }
+     }
+   }
+ }
+ // Additional constructions: family, possessives and adjective agreement.
+ if(hasGrammar("Le verbe essere au presente")&&hasGrammar("Déterminant possessif : mio")){
+   const family=[["Mon père","mio padre","il padre",false],["Mon frère","mio fratello","il fratello",false],["Ma mère","mia madre","la madre",true],["Ma sœur","mia sorella","la sorella",true],["Ma fille","mia figlia","la figlia",true],["Mon fils","mio figlio","il figlio",false]];
+   const adj=[["gentil","gentille","gentile","gentile","gentile"],["curieux","curieuse","curioso","curiosa","curioso"],["ponctuel","ponctuelle","puntuale","puntuale","puntuale"],["sérieux","sérieuse","serio","seria","serio"],["timide","timide","timido","timida","timido"],["sympathique","sympathique","simpatico","simpatica","simpatico"]];
+   for(const [f,it,n,fem] of family)for(const [am,af,im,ifem,k] of adj){
+     if(!hasWord(n)||!hasWord(k))continue;
+     const ref=cap(it+" è "+(fem?ifem:im))+".";
+     out.push({id:"famille:"+n+":"+k,fr:f+" est "+(fem?af:am)+".",it:ref,variants:[ref],theme:"Vie quotidienne",targets:[n,k],difficulty:"simple",grammar:"Présent",source:"local",tip:"Avec un membre de la famille au singulier, le possessif s'emploie généralement sans article. Accorde l'adjectif."})
+   }
+ }
+ if(hasGrammar("C'è : existence")){
+   const exist=[["un livre sur la table","un libro sul tavolo",["il libro","il tavolo"]],["une chaise dans la chambre","una sedia nella camera",["la sedia","la camera"]],["un verre sur la table","un bicchiere sul tavolo",["il bicchiere","il tavolo"]],["une clé dans le tiroir","una chiave nel cassetto",["la chiave","il cassetto"]]];
+   for(const [fr,it,keys] of exist){if(!keys.every(hasWord))continue;let ref="C'è "+it+".";out.push({id:"exist:"+keys.join(":"),fr:"Il y a "+fr+".",it:ref,variants:[ref],theme:"Maison",targets:keys,difficulty:"long",grammar:"Présent",source:"local",tip:"C'è exprime l'existence d'une chose au singulier."})}
+ }
+ return out;
+}
+export function compareOffline(answer,exercise){
+ const a=norm(answer), valid=[exercise.it,...(exercise.variants||[])].map(norm);
+ if(valid.includes(a))return {verdict:"correct",corrected:exercise.it,explanation:"Traduction reconnue. Les variantes prévues, notamment l’omission du pronom sujet, sont acceptées.",errors:[]};
+ const target=norm(exercise.it).split(" "), actual=a.split(" ");
+ const n=actual.length,m=target.length;
+ const dp=Array.from({length:n+1},(_,i)=>Array.from({length:m+1},(_,j)=>i===0?j:j===0?i:0));
+ for(let i=1;i<=n;i++)for(let j=1;j<=m;j++)dp[i][j]=Math.min(dp[i-1][j]+1,dp[i][j-1]+1,dp[i-1][j-1]+(actual[i-1]===target[j-1]?0:1));
+ const diff=[];let i=n,j=m;
+ while(i||j){if(i&&j&&actual[i-1]===target[j-1]){i--;j--;continue}
+ if(i&&j&&dp[i][j]===dp[i-1][j-1]+1){diff.unshift({original:actual[i-1],correction:target[j-1],reason:"Différence avec la réponse de référence."});i--;j--}
+ else if(j&&dp[i][j]===dp[i][j-1]+1){diff.unshift({original:"—",correction:target[j-1],reason:"Mot présent dans la référence."});j--}
+ else{diff.unshift({original:actual[i-1],correction:"—",reason:"Mot absent de la référence."});i--}
+ }
+ return {verdict:"review",corrected:exercise.it,explanation:"Ta réponse diffère des variantes reconnues hors ligne. Compare-la à la référence : une autre traduction peut aussi être valable.",errors:diff.slice(0,8)};
+}
+export function chooseExercise(items,history=[],mode="mixed",random=Math.random){
+ if(!items.length)return null;
+ const last=new Set(history.slice(-8).map(h=>h.id));
+ const recent=items.filter(e=>!last.has(e.id));const pool=recent.length?recent:items;
+ const by=new Map();for(const h of history){for(const t of h.targets||[])by.set(norm(t),(by.get(norm(t))||0)+(h.verdict==="correct"?-1:2));}
+ const weights=pool.map(e=>mode==="review"?Math.max(1,1+e.targets.reduce((s,t)=>s+Math.max(0,by.get(norm(t))||0),0)):1);
+ let r=random()*weights.reduce((a,b)=>a+b,0);for(let i=0;i<pool.length;i++){r-=weights[i];if(r<=0)return pool[i]}return pool.at(-1);
+}

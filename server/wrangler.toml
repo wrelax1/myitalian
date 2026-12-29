@@ -1,0 +1,8 @@
+name = "myitalian-api"
+main = "worker.mjs"
+compatibility_date = "2026-12-29"
+
+[vars]
+# Remplace par l'origine exacte de ton site GitHub Pages (sans /nom-du-depot).
+ALLOWED_ORIGIN = "https://TON-COMPTE.github.io"
+OPENAI_MODEL = "gpt-4o-mini"

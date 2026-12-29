@@ -1,0 +1,158 @@
+import {buildExercises,compareOffline,chooseExercise,norm} from './engine.mjs';
+const $=id=>document.getElementById(id), KEY='myitalian.v1';
+const fresh=()=>({schema:1,vocab:null,grammar:null,history:[],preferences:{theme:"all",difficulty:"mixed",review:false,input:"write",ai:false,endpoint:""}});
+let state=load(), exercises=[], current=null, lastResult=null, busy=false, rec=null, isListening=false, lexLimit=50, toastTimer, installPrompt;
+function load(){try{let s=JSON.parse(localStorage.getItem(KEY)||'null');if(!s||s.schema!==1)return fresh();return {...fresh(),...s,preferences:{...fresh().preferences,...s.preferences},history:Array.isArray(s.history)?s.history:[]};}catch{return fresh()}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));return true}catch{toast("Impossible d'enregistrer localement : espace de stockage insuffisant.");return false}}
+function toast(s){$('toast').textContent=s;$('toast').hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').hidden=true,4200)}
+function el(tag,text,cl){const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cl)n.className=cl;return n}
+function clear(node){node.replaceChildren()}
+function getToken(){try{return sessionStorage.getItem('myitalian.access')||''}catch{return ''}}
+function setToken(token){try{sessionStorage.setItem('myitalian.access',token)}catch{}}
+function dateKey(d=new Date()){return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')}
+function ratio(h){return h.length?Math.round(100*h.filter(x=>x.verdict==='correct').length/h.length):null}
+function setText(id,t){$(id).textContent=t}
+function settingsStatus(){const p=state.preferences, active=p.ai&&p.endpoint&&getToken();
+ $('connectionStatus').classList.toggle('online',Boolean(active));setText('connectionStatus',active?'IA activée':'Mode local');
+ $('aiEnabled').checked=p.ai;$('endpoint').value=p.endpoint;$('accessToken').value=getToken();
+ setText('profileLabel',state.vocab?'Leçon '+(state.vocab.lesson||'—')+' · '+state.vocab.words.length.toLocaleString('fr-CH')+' paires':'Mode découverte');
+ setText('dataInfo',(state.vocab?state.vocab.words.length.toLocaleString('fr-CH')+' paires importées':'Aucun vocabulaire importé')+' · '+(state.grammar?state.grammar.concepts.length+' notions':'Aucune grammaire importée'));
+}
+function rebuild(){
+ exercises=buildExercises(state.vocab,state.grammar);
+ const theme=$('themeSelect');clear(theme);theme.append(new Option('Tous les thèmes','all'));
+ [...new Set(exercises.map(x=>x.theme))].sort((a,b)=>a.localeCompare(b,'fr')).forEach(t=>theme.append(new Option(t,t)));
+ if(![...theme.options].some(o=>o.value===state.preferences.theme))state.preferences.theme='all';
+ theme.value=state.preferences.theme; $('difficulty').value=state.preferences.difficulty;$('reviewMode').checked=state.preferences.review;
+ const cat=$('catFilter');clear(cat);cat.append(new Option('Toutes les catégories',''));
+ [...new Set(state.vocab?.words.flatMap(w=>w.categories)||[])].sort((a,b)=>a.localeCompare(b,'fr')).forEach(c=>cat.append(new Option(c,c)));
+ setText('practiceInfo',state.vocab?(state.grammar?exercises.length.toLocaleString('fr-CH')+' combinaisons locales au présent. L’IA en ligne élargit les thèmes et les formulations.':'Vocabulaire importé. Importe aussi la grammaire pour affiner le filtrage.'):'Mode découverte : importe tes deux fichiers Wlingua dans Réglages pour personnaliser les phrases.');
+ settingsStatus();renderLexicon();renderStats();
+}
+function getLocalPool(){let p=state.preferences;return exercises.filter(x=>(p.theme==='all'||x.theme===p.theme)&&(p.difficulty==='mixed'||x.difficulty===p.difficulty))}
+function setBusy(yes){busy=yes;for(const id of ['correctButton','skipButton','nextButton','themeSelect','difficulty','reviewMode','writeMode','speakMode','micButton','selfCorrect'])$(id).disabled=yes}
+function renderExercise(item){
+ current=item;lastResult=null;$('answer').value='';$('feedback').hidden=true;$('correctButton').hidden=false;$('skipButton').hidden=false;$('answer').disabled=false;
+ setText('prompt',item?.fr||'Aucune phrase disponible. Importe le vocabulaire ou change de thème.');setText('exerciseTheme',item?.theme||'');
+ $('correctButton').disabled=!item;$('skipButton').disabled=false;
+ setText('voiceStatus','');$('voiceStatus').hidden=true;
+}
+function themeWords(theme){
+ const maps={Alimentation:['Alimentation','Boissons','Fruits','Légumes','Plats','Restaurant','Cuisine'],Achats:['Shopping','Commerce','Magasins','Vêtements','Accessoires','Supermarché'],Maison:['Maison','Meubles','Ménagères','Salle de bain'],Communication:['Communication','Langue','Éducation','Médias'],Voyage:['Voyage','Transport','Tourisme','Ville','Navigation'],Loisirs:['Loisirs','Sport','Culture','Cinéma','Musique'], 'Vie quotidienne':['Personnes','Famille','Routines','Sommeil','Vie','Relations']};
+ let tokens=maps[theme]||[];
+ return (state.vocab?.words||[]).filter(w=>theme==='all'||w.categories.some(c=>tokens.some(t=>norm(c).includes(norm(t)))));
+}
+function selectWords(){
+ let list=themeWords(state.preferences.theme);
+ if(list.length<10)list=state.vocab?.words||[];
+ let weighted=list.map(w=>{let bars=(w.assimilation_indicator||[]).map(x=>x.bar_width_percent).filter(Number.isFinite);let score=bars.length?Math.min(...bars):70;
+ let mistakes=state.history.reduce((a,h)=>a+(h.verdict!=='correct'&&(h.targets||[]).map(norm).includes(norm(w.it))?1:0),0);
+ return {w,weight:Math.random()*(state.preferences.review?100-score+10*mistakes:70)}
+ });
+ return weighted.sort((a,b)=>b.weight-a.weight).slice(0,72).map(({w})=>({it:w.it,fr:w.fr}));
+}
+function grammarForAI(){return (state.grammar?.concepts||[]).filter(c=>!c.categories.some(k=>/passato|futuro|condizionale|imperfetto/i.test(k))).map(c=>c.title).slice(0,500)}
+function validEndpoint(input){try{const u=new URL(input);return u.protocol==='https:'||(u.protocol==='http:'&&['localhost','127.0.0.1'].includes(u.hostname))}catch{return false}}
+async function callAI(body,config=state.preferences,token=getToken()){
+ if(!config.endpoint||!validEndpoint(config.endpoint)||!token)throw Error("Serveur ou code d’accès manquant.");
+ const controller=new AbortController();const timer=setTimeout(()=>controller.abort(),30000);
+ try{const r=await fetch(config.endpoint,{method:'POST',headers:{'Content-Type':'application/json','Authorization':'Bearer '+token},body:JSON.stringify(body),signal:controller.signal});
+ let data;try{data=await r.json()}catch{throw Error("Le serveur n’a pas renvoyé de JSON.")}
+ if(!r.ok||data.error)throw Error(data.error||"Erreur serveur "+r.status);return data;
+ }finally{clearTimeout(timer)}
+}
+function aiReady(){return Boolean(state.preferences.ai&&state.preferences.endpoint&&getToken())}
+async function nextExercise(){
+ if(busy)return; stopVoice();
+ setBusy(true);$('feedback').hidden=true;lastResult=null;setText('prompt','Préparation de la phrase…');
+ try{
+ if(aiReady()&&state.vocab&&state.grammar){
+   try{const words=selectWords();if(words.length<4)throw Error('Vocabulaire insuffisant');
+      const data=await callAI({action:'generate',words,grammar:grammarForAI(),theme:state.preferences.theme,difficulty:state.preferences.difficulty,recent:state.history.slice(-8).map(h=>h.fr)});
+      const known=new Set(state.vocab.words.map(w=>norm(w.it)));
+      if(typeof data.fr!=='string'||typeof data.it!=='string'||!Array.isArray(data.targets)||!data.targets.length||!data.targets.every(t=>known.has(norm(t))))throw Error("Phrase IA non conforme au lexique.");
+      current={id:'ai:'+norm(data.fr),fr:data.fr,it:data.it,variants:[],targets:data.targets,theme:data.theme||'Varié',difficulty:data.difficulty==='long'?'long':'simple',grammar:'Présent',source:'ai'};renderExercise(current);return;
+   }catch(e){toast("IA indisponible : une phrase locale est proposée. "+e.message)}
+ }
+ let pool=getLocalPool();renderExercise(chooseExercise(pool,state.history,state.preferences.review?'review':'mixed'));
+ }finally{setBusy(false);$('correctButton').disabled=!current}
+}
+async function submitAnswer(){
+ if(busy||!current||lastResult)return;
+ stopVoice();const answer=$('answer').value.trim();if(!answer){toast('Écris ou dicte une traduction.');$('answer').focus();return;}
+ setBusy(true);let result;
+ try{
+   if(aiReady()){
+     try{result=await callAI({action:'correct',fr:current.fr,reference:current.it,answer,targets:current.targets});
+       if(!['correct','minor','incorrect'].includes(result.verdict)||typeof result.corrected!=='string'||typeof result.explanation!=='string'||!Array.isArray(result.errors))throw Error('Réponse IA incomplète');
+       result.method='ai';
+     }catch(e){toast('IA indisponible : comparaison locale. '+e.message);result={...compareOffline(answer,current),method:'local'}}
+   }else result={...compareOffline(answer,current),method:'local'};
+   const record={id:current.id,fr:current.fr,it:result.corrected,answer,targets:current.targets,verdict:result.verdict,method:result.method,time:new Date().toISOString(),date:dateKey(),mode:state.preferences.input};
+   state.history.push(record);if(state.history.length>2500)state.history=state.history.slice(-2500);save();lastResult={...result,record};renderFeedback(result);renderStats();
+ }finally{setBusy(false);$('correctButton').hidden=true;$('skipButton').hidden=true;$('answer').disabled=true}
+}
+function renderFeedback(result){
+ const good=result.verdict==='correct',local=result.method==='local';
+ $('feedback').classList.toggle('good',good);$('feedback').hidden=false;
+ setText('verdict',good?'✓ Correct !':result.verdict==='minor'?'Presque correct':result.verdict==='incorrect'?'À corriger':'À comparer');
+ setText('solution',result.corrected);setText('explanation',result.explanation+(local?' (comparaison locale)':''));
+ const errors=$('errorList');clear(errors);
+ for(const err of (result.errors||[]).slice(0,12)){const box=el('div',null,'error-item');const line=el('div');line.append(el('del',String(err.original??'—')),document.createTextNode(' → '),el('strong',String(err.correction??'—')));box.append(line,el('p',String(err.reason??'')));errors.append(box)}
+ $('selfCorrect').hidden=!(local&&!good);$('listenButton').hidden=!('speechSynthesis' in window);$('feedback').scrollIntoView({block:'nearest',behavior:'smooth'});
+}
+function renderStats(){
+ const hist=state.history,today=hist.filter(h=>h.date===dateKey()),acc=ratio(hist),a=ratio(today);let streak=0;for(let i=hist.length-1;i>=0&&hist[i].verdict==='correct';i--)streak++;
+ setText('todayAttempts',today.length);setText('todaySuccess',a===null?'—':a+' %');setText('streak',streak);
+ setText('totalAttempts',hist.length);setText('totalAccuracy',acc===null?'—':acc+' %');setText('totalReview',hist.filter(h=>h.verdict!=='correct').length);$('accuracyFill').style.width=(acc||0)+'%';
+ const weak=new Map();for(const h of hist){for(const t of h.targets||[]){let k=norm(t),r=weak.get(k)||{it:t,score:0};r.score+=h.verdict==='correct'?-1:2;weak.set(k,r)}}
+ const words=[...weak.values()].filter(x=>x.score>0).sort((a,b)=>b.score-a.score).slice(0,10);clear($('weakList'));
+ if(!words.length)$('weakList').append(el('p','Aucun mot à revoir pour le moment.','empty'));
+ for(const w of words){let row=el('div',null,'listrow');row.append(el('strong',w.it),el('span','À réviser','tag'));$('weakList').append(row)}
+ clear($('historyList'));if(!hist.length)$('historyList').append(el('p','Tes résultats apparaîtront ici.','empty'));
+ for(const h of hist.slice(-15).reverse()){const row=el('div',null,'listrow');const left=el('div');left.append(el('strong',h.fr),el('p',h.answer),el('small','Référence : '+h.it));row.append(left,el('span',h.verdict==='correct'?'Correct':'À revoir',h.verdict==='correct'?'tag good':'tag'));$('historyList').append(row)}
+}
+function renderLexicon(){
+ let words=state.vocab?.words||[],q=norm($('lexSearch').value),category=$('catFilter').value,level=$('levelFilter').value;
+ setText('lexSummary',state.vocab?words.length.toLocaleString('fr-CH')+' paires étudiées':'Importe ton vocabulaire dans Réglages');
+ words=words.filter(w=>{let vals=(w.assimilation_indicator||[]).map(x=>x.bar_width_percent).filter(Number.isFinite),r=vals.length?Math.min(...vals):null;return(!q||norm(w.it+' '+w.fr).includes(q))&&(!category||w.categories.includes(category))&&(!level||r!=null&&(level==='low'?r<=48:level==='mid'?r>48&&r<=77:r>77))});
+ setText('lexCount',words.length+' résultat'+(words.length!==1?'s':'')+(words.length>lexLimit?' · '+lexLimit+' affichés':''));
+ clear($('lexList'));if(!words.length)$('lexList').append(el('p','Aucun mot trouvé.','empty'));
+ for(const w of words.slice(0,lexLimit)){const row=el('div',null,'listrow');const left=el('div');left.append(el('strong',w.it),el('p',w.fr),el('small',w.categories.join(' · ')));row.append(left);
+ let vals=(w.assimilation_indicator||[]).map(x=>x.bar_width_percent).filter(Number.isFinite);if(vals.length){const bar=el('div',null,'assimilation'),fill=el('i');fill.style.width=Math.min(...vals)+'%';bar.append(fill);bar.title='Indicateur graphique observé : '+Math.min(...vals)+' %';row.append(bar)}
+ $('lexList').append(row)}
+ $('lexMore').hidden=words.length<=lexLimit;
+}
+function nav(screen){for(const node of document.querySelectorAll('.screen'))node.hidden=node.id!==screen;for(const b of document.querySelectorAll('.nav-item')){const active=b.dataset.screen===screen;b.classList.toggle('active',active);b.setAttribute('aria-current',active?'page':'false')}if(screen==='stats')renderStats();if(screen==='lexicon')renderLexicon();if(screen==='settings')settingsStatus();window.scrollTo({top:0,behavior:'instant'})}
+function setInputMode(mode){state.preferences.input=mode;save();$('writeMode').setAttribute('aria-pressed',String(mode==='write'));$('speakMode').setAttribute('aria-pressed',String(mode==='speak'));$('micButton').hidden=mode!=='speak';$('voiceStatus').hidden=mode!=='speak';if(mode==='speak'){setText('voiceStatus',window.SpeechRecognition||window.webkitSpeechRecognition?'Dicte ta phrase en italien, puis vérifie le texte avant correction.':'Reconnaissance du navigateur indisponible. Tu peux utiliser la dictée italienne de ton clavier.')}else stopVoice()}
+function stopVoice(){try{rec?.stop()}catch{}isListening=false;$('micButton').classList.remove('recording');setText('micButton','● Démarrer le micro')}
+function voice(){
+ const Recognition=window.SpeechRecognition||window.webkitSpeechRecognition;if(!Recognition){toast('Utilise la dictée italienne du clavier : reconnaissance non prise en charge.');return;}
+ if(isListening){stopVoice();return;}
+ try{rec=new Recognition();rec.lang='it-IT';rec.interimResults=true;rec.continuous=false;let prefix=$('answer').value.trim();
+ rec.onstart=()=>{isListening=true;$('micButton').classList.add('recording');setText('micButton','■ Arrêter le micro');setText('voiceStatus','Écoute en italien…')};
+ rec.onresult=e=>{let text='';for(let i=0;i<e.results.length;i++)text+=e.results[i][0].transcript+' ';$('answer').value=(prefix?prefix+' ':'')+text.trim()};
+ rec.onerror=e=>{setText('voiceStatus','Reconnaissance vocale : '+e.error+'. Tu peux corriger ou écrire le texte.');stopVoice()};
+ rec.onend=()=>{isListening=false;$('micButton').classList.remove('recording');setText('micButton','● Démarrer le micro');if($('answer').value.trim())setText('voiceStatus','Vérifie la transcription puis appuie sur Corriger.')};rec.start();
+ }catch(e){toast('Impossible de démarrer le micro.')}
+}
+function speakResult(){if(!lastResult||!('speechSynthesis'in window))return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(lastResult.corrected);u.lang='it-IT';u.rate=.88;speechSynthesis.speak(u)}catch{toast('Lecture audio non disponible.')}}
+function validateVocab(d){if(!d||!Array.isArray(d.words)||!d.words.length||d.words.length>15000)throw Error('Fichier de vocabulaire invalide.');return {schema_version:1,source:String(d.source||'Import'),snapshot_date:String(d.snapshot_date||''),lesson:Number(d.lesson)||0,words:d.words.map(w=>{if(typeof w.it!=='string'||typeof w.fr!=='string'||!w.it.trim()||!w.fr.trim()||w.it.length>250||w.fr.length>500)throw Error('Entrée de vocabulaire invalide');return {it:w.it.trim(),fr:w.fr.trim(),categories:Array.isArray(w.categories)?w.categories.filter(x=>typeof x==='string').slice(0,20):[],assimilation_indicator:Array.isArray(w.assimilation_indicator)?w.assimilation_indicator.filter(x=>x&&typeof x.category==='string'&&Number.isFinite(x.bar_width_percent)&&x.bar_width_percent>=0&&x.bar_width_percent<=100).slice(0,30):[]}})}}
+function validateGrammar(d){if(!d||!Array.isArray(d.concepts)||!d.concepts.length||d.concepts.length>5000)throw Error('Fichier de grammaire invalide.');return {schema_version:1,source:String(d.source||'Import'),snapshot_date:String(d.snapshot_date||''),lesson:Number(d.lesson)||0,concepts:d.concepts.map(c=>{if(typeof c.title!=='string'||!c.title.trim()||c.title.length>800)throw Error('Notion grammaticale invalide');return {title:c.title.trim(),categories:Array.isArray(c.categories)?c.categories.filter(x=>typeof x==='string').slice(0,30):[]}})}}
+async function readJSON(file){if(!file)return null;if(file.size>8*1024*1024)throw Error('Fichier trop volumineux.');return JSON.parse(await file.text())}
+async function importData(type,file){try{const raw=await readJSON(file);if(!raw)return;const data=type==='vocab'?validateVocab(raw):validateGrammar(raw);let old=state[type];state[type]=data;if(!save()){state[type]=old;return}rebuild();await nextExercise();toast(type==='vocab'?'Vocabulaire importé : '+data.words.length+' paires.':'Grammaire importée : '+data.concepts.length+' notions.')}catch(e){toast(e.message||'Impossible de lire le fichier.')}finally{$(type==='vocab'?'vocabFile':'grammarFile').value=''}}
+function exportBackup(){let snapshot={...state,preferences:{...state.preferences,ai:false,endpoint:''}};const blob=new Blob([JSON.stringify(snapshot,null,2)],{type:'application/json'});let a=el('a');let url=URL.createObjectURL(blob);a.href=url;a.download='MyItalian-sauvegarde-'+dateKey()+'.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+async function restoreBackup(file){try{const raw=await readJSON(file);if(!raw)return;if(raw.schema!==1||!Array.isArray(raw.history))throw Error('Sauvegarde MyItalian non valide.');const candidate=fresh();candidate.vocab=raw.vocab?validateVocab(raw.vocab):null;candidate.grammar=raw.grammar?validateGrammar(raw.grammar):null;candidate.history=raw.history.filter(h=>h&&typeof h.fr==='string'&&typeof h.answer==='string'&&typeof h.it==='string'&&typeof h.id==='string'&&['correct','review','minor','incorrect'].includes(h.verdict)).slice(-2500).map(h=>({...h,targets:Array.isArray(h.targets)?h.targets.filter(t=>typeof t==='string'):[]}));if(!confirm('Remplacer le vocabulaire, la grammaire et les résultats locaux par cette sauvegarde ?'))return;let old=state;state=candidate;if(!save()){state=old;return}rebuild();await nextExercise();toast('Sauvegarde restaurée.')}catch(e){toast(e.message)}finally{$('backupFile').value=''}}
+function configFromForm(){return {ai:$('aiEnabled').checked,endpoint:$('endpoint').value.trim()}}
+function saveConfig(){const p=configFromForm(),token=$('accessToken').value.trim();if(p.ai&&(!validEndpoint(p.endpoint)||!token)){setText('aiMessage','Renseigne une adresse HTTPS et le code personnel du serveur.');return;}state.preferences={...state.preferences,...p};setToken(token);save();settingsStatus();setText('aiMessage',p.ai?'Configuration enregistrée. Teste le serveur avant de commencer.':'Mode local activé.');}
+async function testConfig(){let p=configFromForm(),token=$('accessToken').value.trim();$('testAI').disabled=true;setText('aiMessage','Vérification…');try{let r=await callAI({action:'status'},p,token);setText('aiMessage',r.ok?'Serveur accessible. Aucune requête IA facturée.':'Réponse inattendue.')}catch(e){setText('aiMessage','Échec : '+e.message)}finally{$('testAI').disabled=false}}
+document.querySelectorAll('.nav-item').forEach(b=>b.addEventListener('click',()=>nav(b.dataset.screen)));
+for(const [id,key] of [['themeSelect','theme'],['difficulty','difficulty'],['reviewMode','review']])$(id).addEventListener('change',()=>{state.preferences[key]=$(id).type==='checkbox'?$(id).checked:$(id).value;save();nextExercise()});
+$('writeMode').addEventListener('click',()=>setInputMode('write'));$('speakMode').addEventListener('click',()=>setInputMode('speak'));$('micButton').addEventListener('click',voice);
+$('correctButton').addEventListener('click',submitAnswer);$('skipButton').addEventListener('click',nextExercise);$('nextButton').addEventListener('click',nextExercise);$('listenButton').addEventListener('click',speakResult);$('answer').addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key==='Enter')submitAnswer()});
+$('selfCorrect').addEventListener('click',()=>{if(!lastResult||lastResult.method!=='local')return;lastResult.record.verdict='correct';lastResult.record.selfAssessed=true;save();lastResult.verdict='correct';lastResult.explanation='Variante marquée correcte par toi (auto-évaluation).';lastResult.errors=[];renderFeedback(lastResult);renderStats()});
+for(const id of ['lexSearch','catFilter','levelFilter'])$(id).addEventListener(id==='lexSearch'?'input':'change',()=>{lexLimit=50;renderLexicon()});$('lexMore').addEventListener('click',()=>{lexLimit+=50;renderLexicon()});
+$('vocabFile').addEventListener('change',e=>importData('vocab',e.target.files[0]));$('grammarFile').addEventListener('change',e=>importData('grammar',e.target.files[0]));$('backupFile').addEventListener('change',e=>restoreBackup(e.target.files[0]));$('exportBackup').addEventListener('click',exportBackup);$('saveAI').addEventListener('click',saveConfig);$('testAI').addEventListener('click',testConfig);
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e;$('installButton').hidden=false});$('installButton').addEventListener('click',async()=>{if(installPrompt){installPrompt.prompt();await installPrompt.userChoice;installPrompt=null;$('installButton').hidden=true}});
+rebuild();setInputMode(state.preferences.input);nextExercise();
+if('serviceWorker'in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('./sw.js').catch(()=>{});
