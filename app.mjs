@@ -136,7 +136,30 @@ function voice(){
  rec.onend=()=>{isListening=false;$('micButton').classList.remove('recording');setText('micButton','● Démarrer le micro');if($('answer').value.trim())setText('voiceStatus','Vérifie la transcription puis appuie sur Corriger.')};rec.start();
  }catch(e){toast('Impossible de démarrer le micro.')}
 }
-function speakResult(){if(!lastResult||!('speechSynthesis'in window))return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(lastResult.corrected);u.lang='it-IT';u.rate=.88;speechSynthesis.speak(u)}catch{toast('Lecture audio non disponible.')}}
+function speakResult() {
+    if (!lastResult || !('speechSynthesis' in window)) return;
+
+    const voices = speechSynthesis.getVoices();
+
+    const voice =
+        voices.find(v => v.lang.toLowerCase() === 'it-it') ||
+        voices.find(v => /^it(?:[-_]|$)/i.test(v.lang));
+
+    if (!voice) {
+        toast('Aucune voix italienne disponible.');
+        return;
+    }
+
+    speechSynthesis.cancel();
+
+    const u = new SpeechSynthesisUtterance(lastResult.corrected);
+
+    u.voice = voice;
+    u.lang = voice.lang;
+    u.rate = 0.88;
+
+    speechSynthesis.speak(u);
+}
 function validateVocab(d){if(!d||!Array.isArray(d.words)||!d.words.length||d.words.length>15000)throw Error('Fichier de vocabulaire invalide.');return {schema_version:1,source:String(d.source||'Import'),snapshot_date:String(d.snapshot_date||''),lesson:Number(d.lesson)||0,words:d.words.map(w=>{if(typeof w.it!=='string'||typeof w.fr!=='string'||!w.it.trim()||!w.fr.trim()||w.it.length>250||w.fr.length>500)throw Error('Entrée de vocabulaire invalide');return {it:w.it.trim(),fr:w.fr.trim(),categories:Array.isArray(w.categories)?w.categories.filter(x=>typeof x==='string').slice(0,20):[],assimilation_indicator:Array.isArray(w.assimilation_indicator)?w.assimilation_indicator.filter(x=>x&&typeof x.category==='string'&&Number.isFinite(x.bar_width_percent)&&x.bar_width_percent>=0&&x.bar_width_percent<=100).slice(0,30):[]}})}}
 function validateGrammar(d){if(!d||!Array.isArray(d.concepts)||!d.concepts.length||d.concepts.length>5000)throw Error('Fichier de grammaire invalide.');return {schema_version:1,source:String(d.source||'Import'),snapshot_date:String(d.snapshot_date||''),lesson:Number(d.lesson)||0,concepts:d.concepts.map(c=>{if(typeof c.title!=='string'||!c.title.trim()||c.title.length>800)throw Error('Notion grammaticale invalide');return {title:c.title.trim(),categories:Array.isArray(c.categories)?c.categories.filter(x=>typeof x==='string').slice(0,30):[]}})}}
 async function readJSON(file){if(!file)return null;if(file.size>8*1024*1024)throw Error('Fichier trop volumineux.');return JSON.parse(await file.text())}
