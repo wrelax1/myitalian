@@ -1,80 +1,312 @@
 <!doctype html>
 <html lang="fr">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#143b31"><meta name="description" content="Traduction active et pratique de l'italien à ton rythme.">
-<title>MyItalian</title><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" type="image/png" href="./assets/icon-192.png"><link rel="apple-touch-icon" href="./assets/icon-192.png"><link rel="stylesheet" href="./style.css">
-</head>
-<body>
-<header class="topbar"><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><div><h1>MyItalian</h1><p id="profileLabel">Ton entraînement d’italien</p></div></div><span class="version">v1.2</span></header>
-<main>
-<section id="practice" class="screen">
-  <div class="section-title"><div><h2>Traduire</h2><p id="practiceDirection">Français → Italien · Présent</p></div><div class="status-pill" id="connectionStatus">Hors ligne</div></div>
-  <div class="quickstats" aria-label="Progression du jour"><div><strong id="todayAttempts">0</strong><span>Aujourd’hui</span></div><div><strong id="todaySuccess">—</strong><span>Réussite</span></div><div><strong id="streak">0</strong><span>Série</span></div></div>
-  <div class="controls card"><label>Thème<select id="themeSelect"></select></label><label>Difficulté<select id="difficulty"><option value="mixed">Variée</option><option value="simple">Simple</option><option value="long">Un peu plus longue</option></select></label><label class="tense-control">Temps
-  <select id="tenseSelect" aria-label="Temps verbal">
-    <option value="present">Présent</option>
-  </select>
-</label><label class="reviewcheck"><input type="checkbox" id="reviewMode"> Priorité aux mots à revoir</label></div>
-  <div class="exercise card">
-    <div class="exercise-top"><span class="language"><span class="flag flag-fr" aria-hidden="true"></span> FR</span><span id="exerciseTheme" class="muted"></span><span class="language"><span class="flag flag-it" aria-hidden="true"></span> IT</span></div>
-    <p class="prompt" id="prompt" aria-live="polite">Chargement…</p>
-    <div class="mode" role="group" aria-label="Mode de réponse"><button type="button" id="writeMode" aria-pressed="true">Écrire</button><button type="button" id="speakMode" aria-pressed="false">Parler</button></div>
-    <label class="answer-label" for="answer">Ta traduction en italien</label>
-    <textarea id="answer" lang="it" spellcheck="false" autocomplete="off" autocapitalize="sentences" rows="3" placeholder="Scrivi qui…"></textarea>
-    <button type="button" class="outline mic" id="micButton" hidden><span aria-hidden="true">●</span> Démarrer le micro</button>
-    <p id="voiceStatus" class="hint" hidden aria-live="polite"></p>
-	<select id="voiceAlternatives" aria-label="Transcriptions possibles" hidden></select>
-    <div class="action-row"><button id="correctButton" class="primary" type="button">Corriger</button><button id="skipButton" class="outline" type="button">Passer</button></div>
-    <div id="feedback" class="feedback" hidden aria-live="polite">
-      <div class="feedback-head"><h3 id="verdict"></h3><button id="listenButton" class="icon-btn" type="button" aria-label="Écouter la solution">Écouter ♫</button></div>
-      <p id="solution" class="solution" lang="it"></p><p id="explanation"></p>
-      <div id="errorList"></div><button type="button" id="selfCorrect" class="outline" hidden>Ma variante est correcte</button>
-      <button type="button" id="nextButton" class="primary wide">Phrase suivante</button>
-    </div>
-  </div>
-  <p id="practiceInfo" class="hint"></p>
-</section>
-<section id="lexicon" class="screen" hidden>
- <div class="section-title"><div><h2>Mon lexique</h2><p id="lexSummary">Importe ton vocabulaire Wlingua</p></div></div>
- <div class="card"><label for="lexSearch">Rechercher en italien ou en français</label><input id="lexSearch" type="search" placeholder="Ex. ristorante, manger"><label for="catFilter">Catégorie</label><select id="catFilter"><option value="">Toutes les catégories</option></select><label for="levelFilter">Assimilation (barre observée)</label><select id="levelFilter"><option value="">Toutes</option><option value="low">Faible (≤ 48 %)</option><option value="mid">Moyenne (49–77 %)</option><option value="high">Élevée (> 77 %)</option></select></div>
- <p class="hint" id="lexCount"></p><div id="lexList" class="list card"></div><button id="lexMore" type="button" class="outline wide" hidden>Afficher plus</button>
-</section>
-<section id="stats" class="screen" hidden>
- <div class="section-title"><div><h2>Ma progression</h2><p>Historique enregistré sur cet appareil</p></div></div>
- <div class="card"><div class="stats-grid"><div><span>Exercices</span><strong id="totalAttempts">0</strong></div><div><span>Réussite</span><strong id="totalAccuracy">—</strong></div><div><span>À revoir</span><strong id="totalReview">0</strong></div></div><div class="progressbar"><div id="accuracyFill"></div></div></div>
- <h3 class="subhead">Mots à revoir</h3><div class="list card" id="weakList"></div>
- <h3 class="subhead">Dernières traductions</h3><div class="list card" id="historyList"></div>
-</section>
-<section id="settings" class="screen" hidden>
- <div class="section-title"><div><h2>Réglages</h2><p>Personnaliser MyItalian</p></div></div>
- <div class="card settings-card">
-  <h3>Mes données Wlingua</h3><p id="dataInfo" class="hint"></p>
-  <div class="upload"><label class="outline file-btn" for="vocabFile">Importer le vocabulaire</label><input type="file" id="vocabFile" accept=".json,application/json" class="file-input"></div>
-  <div class="upload"><label class="outline file-btn" for="grammarFile">Importer la grammaire</label><input type="file" id="grammarFile" accept=".json,application/json" class="file-input"></div>
-  <p class="hint">Ces fichiers restent sur ton appareil. Un nouvel import remplace la base correspondante sans effacer tes résultats.</p>
- </div>
- <div class="card settings-card">
-  <h3>Correction et génération</h3>
-  <label class="switch-label"><input id="aiEnabled" type="checkbox"> Activer l’IA en ligne</label>
-  <p class="hint">Sans IA, MyItalian compare ta traduction à des variantes préparées. L’IA peut proposer d’autres formulations et expliquer les erreurs. L’accès au serveur, la traduction et les mots sélectionnés sont transmis uniquement lorsque tu l’actives.</p>
-  <label for="endpoint">Adresse du serveur sécurisé</label><input id="endpoint" type="url" placeholder="https://myitalian…workers.dev" autocomplete="off">
-  <label for="accessToken">Code d’accès personnel (session uniquement)</label><input id="accessToken" type="password" autocomplete="off" placeholder="Code du serveur, pas la clé OpenAI">
-  <div class="action-row"><button class="outline" id="testAI" type="button">Tester</button><button class="primary" id="saveAI" type="button">Enregistrer</button></div>
-  <p id="aiMessage" class="hint" aria-live="polite"></p>
-  <p class="hint">Le serveur IA doit d’abord être déployé. Voir le README du projet.</p>
- </div>
- <div class="card settings-card"><h3>Sauvegarde</h3><button type="button" id="exportBackup" class="outline wide">Exporter ma sauvegarde JSON</button><label for="backupFile" class="outline file-btn">Restaurer une sauvegarde</label><input type="file" id="backupFile" accept=".json,application/json" class="file-input"><p class="hint">La restauration remplace les données locales. Garde une copie de ta sauvegarde.</p></div>
- <div class="card settings-card"><h3>Installation</h3><button type="button" id="installButton" class="outline wide" hidden>Installer MyItalian</button><p class="hint">Sur Android, utilise le menu du navigateur puis « Installer l’application » ou « Ajouter à l’écran d’accueil » quand l’option est disponible. Le micro nécessite un navigateur compatible et une autorisation.</p></div>
-</section>
-<div id="toast" role="status" class="toast" hidden></div>
-</main>
-<nav class="bottomnav" aria-label="Navigation principale">
- <button class="nav-item active" data-screen="practice" type="button"><span aria-hidden="true">↔</span>Traduire</button>
- <button class="nav-item" data-screen="lexicon" type="button"><span aria-hidden="true">≡</span>Lexique</button>
- <button class="nav-item" data-screen="stats" type="button"><span aria-hidden="true">▥</span>Stats</button>
- <button class="nav-item" data-screen="settings" type="button"><span aria-hidden="true">⚙</span>Réglages</button>
-</nav>
-<noscript>Active JavaScript pour utiliser MyItalian.</noscript>
-<script type="module" src="./app.mjs"></script>
-</body></html>
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#143b31" />
+    <meta
+      name="description"
+      content="Traduction active et pratique de l'italien à ton rythme."
+    />
+    <title>MyItalian</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/png" href="./assets/icon-192.png" />
+    <link rel="apple-touch-icon" href="./assets/icon-192.png" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <div>
+          <h1>MyItalian</h1>
+          <p id="profileLabel">Ton entraînement d’italien</p>
+        </div>
+      </div>
+      <span class="version">v1.2</span>
+    </header>
+    <main>
+      <section id="practice" class="screen">
+        <div class="section-title">
+          <div>
+            <h2>Traduire</h2>
+            <p id="practiceDirection">Français → Italien · Présent</p>
+          </div>
+          <div class="status-pill" id="connectionStatus">Hors ligne</div>
+        </div>
+        <div class="quickstats" aria-label="Progression du jour">
+          <div>
+            <strong id="todayAttempts">0</strong><span>Aujourd’hui</span>
+          </div>
+          <div><strong id="todaySuccess">—</strong><span>Réussite</span></div>
+          <div><strong id="streak">0</strong><span>Série</span></div>
+        </div>
+        <div class="exercise card">
+          <div class="exercise-top">
+            <span class="language"
+              ><span class="flag flag-fr" aria-hidden="true"></span> FR</span
+            ><span id="exerciseTheme" class="muted"></span
+            ><span class="language"
+              ><span class="flag flag-it" aria-hidden="true"></span> IT</span
+            >
+          </div>
+          <p class="prompt" id="prompt" aria-live="polite">Chargement…</p>
+          <div class="mode" role="group" aria-label="Mode de réponse">
+            <button type="button" id="writeMode" aria-pressed="true">
+              Écrire</button
+            ><button type="button" id="speakMode" aria-pressed="false">
+              Parler
+            </button>
+          </div>
+          <label class="answer-label" for="answer"
+            >Ta traduction en italien</label
+          >
+          <textarea
+            id="answer"
+            lang="it"
+            spellcheck="false"
+            autocomplete="off"
+            autocapitalize="sentences"
+            rows="3"
+            placeholder="Scrivi qui…"
+          ></textarea>
+          <button type="button" class="outline mic" id="micButton" hidden>
+            <span aria-hidden="true">●</span> Démarrer le micro
+          </button>
+          <p id="voiceStatus" class="hint" hidden aria-live="polite"></p>
+          <select
+            id="voiceAlternatives"
+            aria-label="Transcriptions possibles"
+            hidden
+          ></select>
+          <div class="action-row">
+            <button id="correctButton" class="primary" type="button">
+              Corriger</button
+            ><button id="skipButton" class="outline" type="button">
+              Passer
+            </button>
+          </div>
+          <div id="feedback" class="feedback" hidden aria-live="polite">
+            <div class="feedback-head">
+              <h3 id="verdict"></h3>
+              <button
+                id="listenButton"
+                class="icon-btn"
+                type="button"
+                aria-label="Écouter la solution"
+              >
+                Écouter ♫
+              </button>
+            </div>
+            <p id="solution" class="solution" lang="it"></p>
+            <p id="explanation"></p>
+            <div id="errorList"></div>
+            <button type="button" id="selfCorrect" class="outline" hidden>
+              Ma variante est correcte
+            </button>
+            <button type="button" id="nextButton" class="primary wide">
+              Phrase suivante
+            </button>
+          </div>
+        </div>
+        <p id="practiceInfo" class="hint"></p>
+      </section>
+      <section id="lexicon" class="screen" hidden>
+        <div class="section-title">
+          <div>
+            <h2>Mon lexique</h2>
+            <p id="lexSummary">Importe ton vocabulaire Wlingua</p>
+          </div>
+        </div>
+        <div class="card">
+          <label for="lexSearch">Rechercher en italien ou en français</label
+          ><input
+            id="lexSearch"
+            type="search"
+            placeholder="Ex. ristorante, manger"
+          /><label for="catFilter">Catégorie</label
+          ><select id="catFilter">
+            <option value="">Toutes les catégories</option></select
+          ><label for="levelFilter">Assimilation (barre observée)</label
+          ><select id="levelFilter">
+            <option value="">Toutes</option>
+            <option value="low">Faible (≤ 48 %)</option>
+            <option value="mid">Moyenne (49–77 %)</option>
+            <option value="high">Élevée (> 77 %)</option>
+          </select>
+        </div>
+        <p class="hint" id="lexCount"></p>
+        <div id="lexList" class="list card"></div>
+        <button id="lexMore" type="button" class="outline wide" hidden>
+          Afficher plus
+        </button>
+      </section>
+      <section id="stats" class="screen" hidden>
+        <div class="section-title">
+          <div>
+            <h2>Ma progression</h2>
+            <p>Historique enregistré sur cet appareil</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="stats-grid">
+            <div>
+              <span>Exercices</span><strong id="totalAttempts">0</strong>
+            </div>
+            <div>
+              <span>Réussite</span><strong id="totalAccuracy">—</strong>
+            </div>
+            <div><span>À revoir</span><strong id="totalReview">0</strong></div>
+          </div>
+          <div class="progressbar"><div id="accuracyFill"></div></div>
+        </div>
+        <h3 class="subhead">Mots à revoir</h3>
+        <div class="list card" id="weakList"></div>
+        <h3 class="subhead">Dernières traductions</h3>
+        <div class="list card" id="historyList"></div>
+      </section>
+      <section id="settings" class="screen" hidden>
+        <div class="section-title">
+          <div>
+            <h2>Réglages</h2>
+            <p>Personnaliser MyItalian</p>
+          </div>
+        </div>
+        <div class="controls card">
+          <h3 class="exercise-settings-title">Paramètres des exercices</h3>
+          <label>Thème<select id="themeSelect"></select></label
+          ><label
+            >Difficulté<select id="difficulty">
+              <option value="mixed">Variée</option>
+              <option value="simple">Simple</option>
+              <option value="long">Un peu plus longue</option>
+            </select></label
+          ><label class="tense-control"
+            >Temps
+            <select id="tenseSelect" aria-label="Temps verbal">
+              <option value="present">Présent</option>
+            </select> </label
+          ><label class="reviewcheck"
+            ><input type="checkbox" id="reviewMode" /> Priorité aux mots à
+            revoir</label
+          >
+        </div>
+        <div class="card settings-card">
+          <h3>Mes données Wlingua</h3>
+          <p id="dataInfo" class="hint"></p>
+          <div class="upload">
+            <label class="outline file-btn" for="vocabFile"
+              >Importer le vocabulaire</label
+            ><input
+              type="file"
+              id="vocabFile"
+              accept=".json,application/json"
+              class="file-input"
+            />
+          </div>
+          <div class="upload">
+            <label class="outline file-btn" for="grammarFile"
+              >Importer la grammaire</label
+            ><input
+              type="file"
+              id="grammarFile"
+              accept=".json,application/json"
+              class="file-input"
+            />
+          </div>
+          <p class="hint">
+            Ces fichiers restent sur ton appareil. Un nouvel import remplace la
+            base correspondante sans effacer tes résultats.
+          </p>
+        </div>
+        <div class="card settings-card">
+          <h3>Correction et génération</h3>
+          <label class="switch-label"
+            ><input id="aiEnabled" type="checkbox" /> Activer l’IA en
+            ligne</label
+          >
+          <p class="hint">
+            Sans IA, MyItalian compare ta traduction à des variantes préparées.
+            L’IA peut proposer d’autres formulations et expliquer les erreurs.
+            L’accès au serveur, la traduction et les mots sélectionnés sont
+            transmis uniquement lorsque tu l’actives.
+          </p>
+          <label for="endpoint">Adresse du serveur sécurisé</label
+          ><input
+            id="endpoint"
+            type="url"
+            placeholder="https://myitalian…workers.dev"
+            autocomplete="off"
+          />
+          <label for="accessToken"
+            >Code d’accès personnel (session uniquement)</label
+          ><input
+            id="accessToken"
+            type="password"
+            autocomplete="off"
+            placeholder="Code du serveur, pas la clé OpenAI"
+          />
+          <div class="action-row">
+            <button class="outline" id="testAI" type="button">Tester</button
+            ><button class="primary" id="saveAI" type="button">
+              Enregistrer
+            </button>
+          </div>
+          <p id="aiMessage" class="hint" aria-live="polite"></p>
+          <p class="hint">
+            Le serveur IA doit d’abord être déployé. Voir le README du projet.
+          </p>
+        </div>
+        <div class="card settings-card">
+          <h3>Sauvegarde</h3>
+          <button type="button" id="exportBackup" class="outline wide">
+            Exporter ma sauvegarde JSON</button
+          ><label for="backupFile" class="outline file-btn"
+            >Restaurer une sauvegarde</label
+          ><input
+            type="file"
+            id="backupFile"
+            accept=".json,application/json"
+            class="file-input"
+          />
+          <p class="hint">
+            La restauration remplace les données locales. Garde une copie de ta
+            sauvegarde.
+          </p>
+        </div>
+        <div class="card settings-card">
+          <h3>Installation</h3>
+          <button type="button" id="installButton" class="outline wide" hidden>
+            Installer MyItalian
+          </button>
+          <p class="hint">
+            Sur Android, utilise le menu du navigateur puis « Installer
+            l’application » ou « Ajouter à l’écran d’accueil » quand l’option
+            est disponible. Le micro nécessite un navigateur compatible et une
+            autorisation.
+          </p>
+        </div>
+      </section>
+      <div id="toast" role="status" class="toast" hidden></div>
+    </main>
+    <nav class="bottomnav" aria-label="Navigation principale">
+      <button class="nav-item active" data-screen="practice" type="button">
+        <span aria-hidden="true">↔</span>Traduire
+      </button>
+      <button class="nav-item" data-screen="lexicon" type="button">
+        <span aria-hidden="true">≡</span>Lexique
+      </button>
+      <button class="nav-item" data-screen="stats" type="button">
+        <span aria-hidden="true">▥</span>Stats
+      </button>
+      <button class="nav-item" data-screen="settings" type="button">
+        <span aria-hidden="true">⚙</span>Réglages
+      </button>
+    </nav>
+    <noscript>Active JavaScript pour utiliser MyItalian.</noscript>
+    <script type="module" src="./app.mjs"></script>
+  </body>
+</html>
