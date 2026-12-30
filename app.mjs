@@ -1,4 +1,4 @@
-import {buildExercises,compareOffline,chooseExercise,norm} from './engine.mjs';
+import {buildExercises,compareOffline,chooseExercise,foldReviewHistory,norm} from './engine.mjs';
 const $=id=>document.getElementById(id), KEY='myitalian.v1';
 const fresh=()=>({schema:1,vocab:null,grammar:null,history:[],preferences:{theme:"all",difficulty:"mixed",review:false,input:"write",ai:false,endpoint:""}});
 let state=load(), exercises=[], current=null, lastResult=null, busy=false, rec=null, isListening=false, lexLimit=50, toastTimer, installPrompt;
@@ -74,7 +74,7 @@ async function nextExercise(){
       current={id:'ai:'+norm(data.fr),fr:data.fr,it:data.it,variants:[],targets:data.targets,theme:data.theme||'Varié',difficulty:data.difficulty==='long'?'long':'simple',grammar:'Présent',source:'ai'};renderExercise(current);return;
    }catch(e){toast("IA indisponible : une phrase locale est proposée. "+e.message)}
  }
- let pool=getLocalPool();renderExercise(chooseExercise(pool,state.history,state.preferences.review?'review':'mixed'));
+ let pool=getLocalPool();renderExercise(chooseExercise(pool,state.history,state.preferences.review?'review':'mixed',Math.random,state.reviewArchive,current?.id));
  }finally{setBusy(false);$('correctButton').disabled=!current}
 }
 async function submitAnswer(){
@@ -89,7 +89,13 @@ async function submitAnswer(){
      }catch(e){toast('IA indisponible : comparaison locale. '+e.message);result={...compareOffline(answer,current),method:'local'}}
    }else result={...compareOffline(answer,current),method:'local'};
    const record={id:current.id,fr:current.fr,it:result.corrected,answer,targets:current.targets,verdict:result.verdict,method:result.method,time:new Date().toISOString(),date:dateKey(),mode:state.preferences.input};
-   state.history.push(record);if(state.history.length>2500)state.history=state.history.slice(-2500);save();lastResult={...result,record};renderFeedback(result);renderStats();
+   state.history.push(record);if(state.history.length>2500){
+    state.reviewArchive=foldReviewHistory(
+        state.history.slice(0,-2500),
+        state.reviewArchive
+    );
+    state.history=state.history.slice(-2500);
+}save();lastResult={...result,record};renderFeedback(result);renderStats();
  }finally{setBusy(false);$('correctButton').hidden=true;$('skipButton').hidden=true;$('answer').disabled=true}
 }
 function renderFeedback(result){
@@ -165,7 +171,9 @@ function validateGrammar(d){if(!d||!Array.isArray(d.concepts)||!d.concepts.lengt
 async function readJSON(file){if(!file)return null;if(file.size>8*1024*1024)throw Error('Fichier trop volumineux.');return JSON.parse(await file.text())}
 async function importData(type,file){try{const raw=await readJSON(file);if(!raw)return;const data=type==='vocab'?validateVocab(raw):validateGrammar(raw);let old=state[type];state[type]=data;if(!save()){state[type]=old;return}rebuild();await nextExercise();toast(type==='vocab'?'Vocabulaire importé : '+data.words.length+' paires.':'Grammaire importée : '+data.concepts.length+' notions.')}catch(e){toast(e.message||'Impossible de lire le fichier.')}finally{$(type==='vocab'?'vocabFile':'grammarFile').value=''}}
 function exportBackup(){let snapshot={...state,preferences:{...state.preferences,ai:false,endpoint:''}};const blob=new Blob([JSON.stringify(snapshot,null,2)],{type:'application/json'});let a=el('a');let url=URL.createObjectURL(blob);a.href=url;a.download='MyItalian-sauvegarde-'+dateKey()+'.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)}
-async function restoreBackup(file){try{const raw=await readJSON(file);if(!raw)return;if(raw.schema!==1||!Array.isArray(raw.history))throw Error('Sauvegarde MyItalian non valide.');const candidate=fresh();candidate.vocab=raw.vocab?validateVocab(raw.vocab):null;candidate.grammar=raw.grammar?validateGrammar(raw.grammar):null;candidate.history=raw.history.filter(h=>h&&typeof h.fr==='string'&&typeof h.answer==='string'&&typeof h.it==='string'&&typeof h.id==='string'&&['correct','review','minor','incorrect'].includes(h.verdict)).slice(-2500).map(h=>({...h,targets:Array.isArray(h.targets)?h.targets.filter(t=>typeof t==='string'):[]}));if(!confirm('Remplacer le vocabulaire, la grammaire et les résultats locaux par cette sauvegarde ?'))return;let old=state;state=candidate;if(!save()){state=old;return}rebuild();await nextExercise();toast('Sauvegarde restaurée.')}catch(e){toast(e.message)}finally{$('backupFile').value=''}}
+async function restoreBackup(file){try{const raw=await readJSON(file);if(!raw)return;if(raw.schema!==1||!Array.isArray(raw.history))throw Error('Sauvegarde MyItalian non valide.');const candidate=fresh();candidate.vocab=raw.vocab?validateVocab(raw.vocab):null;candidate.grammar=raw.grammar?validateGrammar(raw.grammar):null;candidate.history=raw.history.filter(h=>h&&typeof h.fr==='string'&&typeof h.answer==='string'&&typeof h.it==='string'&&typeof h.id==='string'&&['correct','review','minor','incorrect'].includes(h.verdict)).slice(-2500).map(h=>({...h,targets:Array.isArray(h.targets)?h.targets.filter(t=>typeof t==='string'):[]}));candidate.reviewArchive=foldReviewHistory([],raw.reviewArchive);
+
+if(!confirm('Remplacer le vocabulaire, la grammaire et les résultats locaux par cette sauvegarde ?'))return;let old=state;state=candidate;if(!save()){state=old;return}rebuild();await nextExercise();toast('Sauvegarde restaurée.')}catch(e){toast(e.message)}finally{$('backupFile').value=''}}
 function configFromForm(){return {ai:$('aiEnabled').checked,endpoint:$('endpoint').value.trim()}}
 function saveConfig(){const p=configFromForm(),token=$('accessToken').value.trim();if(p.ai&&(!validEndpoint(p.endpoint)||!token)){setText('aiMessage','Renseigne une adresse HTTPS et le code personnel du serveur.');return;}state.preferences={...state.preferences,...p};setToken(token);save();settingsStatus();setText('aiMessage',p.ai?'Configuration enregistrée. Teste le serveur avant de commencer.':'Mode local activé.');}
 async function testConfig(){let p=configFromForm(),token=$('accessToken').value.trim();$('testAI').disabled=true;setText('aiMessage','Vérification…');try{let r=await callAI({action:'status'},p,token);setText('aiMessage',r.ok?'Serveur accessible. Aucune requête IA facturée.':'Réponse inattendue.')}catch(e){setText('aiMessage','Échec : '+e.message)}finally{$('testAI').disabled=false}}

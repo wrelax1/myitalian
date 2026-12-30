@@ -168,11 +168,97 @@ export function compareOffline(answer,exercise){
  }
  return {verdict:"review",corrected:exercise.it,explanation:"Ta réponse diffère des variantes reconnues hors ligne. Compare-la à la référence : une autre traduction peut aussi être valable.",errors:diff.slice(0,8)};
 }
-export function chooseExercise(items,history=[],mode="mixed",random=Math.random){
- if(!items.length)return null;
- const last=new Set(history.slice(-8).map(h=>h.id));
- const recent=items.filter(e=>!last.has(e.id));const pool=recent.length?recent:items;
- const by=new Map();for(const h of history){for(const t of h.targets||[])by.set(norm(t),(by.get(norm(t))||0)+(h.verdict==="correct"?-1:2));}
- const weights=pool.map(e=>mode==="review"?Math.max(1,1+e.targets.reduce((s,t)=>s+Math.max(0,by.get(norm(t))||0),0)):1);
- let r=random()*weights.reduce((a,b)=>a+b,0);for(let i=0;i<pool.length;i++){r-=weights[i];if(r<=0)return pool[i]}return pool.at(-1);
+const REVIEW_DELAYS = [1, 3, 7, 14, 30, 90];
+const DAY_MS = 86400000;
+
+export function foldReviewHistory(history = [], archive = {}, now = Date.now()) {
+ const stepValue = archive?.step;
+ let step = Number.isSafeInteger(stepValue) && stepValue >= 0 ? stepValue : 0;
+ const cards = Object.create(null);
+
+ for (const [id, c] of Object.entries(archive?.cards || {})) {
+   if (c && Number.isInteger(c.level) && c.level >= 0 && c.level <= 6 &&
+       Number.isFinite(c.due) && Number.isSafeInteger(c.step) &&
+       c.step >= 0 && c.step <= step) {
+     cards[id] = {level:c.level, due:c.due, step:c.step};
+   }
+ }
+
+ for (const h of history) {
+   step++;
+   if (!h || typeof h.id !== "string" || !h.id) continue;
+
+   const old = cards[h.id];
+   const stamp = Date.parse(h.time || h.date || "");
+   const at = Number.isFinite(stamp) ? Math.min(stamp, now) : now;
+
+   if (h.verdict === "correct") {
+     if (old?.level > 0 && at < old.due) {
+       cards[h.id] = {...old, step};
+     } else {
+       const level = Math.min(6, (old?.level || 0) + 1);
+       cards[h.id] = {
+         level,
+         due:at + REVIEW_DELAYS[level-1]*DAY_MS,
+         step
+       };
+     }
+   } else {
+     cards[h.id] = {level:0, due:at + DAY_MS, step};
+   }
+ }
+
+ return {step, cards};
+}
+
+export function chooseExercise(items, history = [], mode = "mixed",
+ random = Math.random, archive = {}, currentId = null, now = Date.now()) {
+
+ if (!items.length) return null;
+
+ const {step, cards} = foldReviewHistory(history, archive, now);
+ const other = items.filter(e => e.id !== currentId);
+ const pool = other.length ? other : items;
+
+ const errors = pool.filter(e => {
+   const c = cards[e.id];
+   return c?.level === 0 && (step - c.step >= 5 || c.due <= now);
+ });
+
+ const reviews = pool.filter(e => {
+   const c = cards[e.id];
+   return c?.level > 0 && c.due <= now;
+ });
+
+ const fresh = pool.filter(e => !cards[e.id]);
+
+ let choices = errors.length ? errors : reviews.length ? reviews : fresh;
+
+ if (!choices.length) {
+   return pool.reduce((a,b) =>
+     cards[b.id].step < cards[a.id].step ? b : a);
+ }
+
+ const by = new Map();
+
+ if (mode === "review") {
+   for (const h of history) {
+     for (const t of h.targets || []) {
+       const k = norm(t);
+       by.set(k, (by.get(k)||0) + (h.verdict === "correct" ? -1 : 2));
+     }
+   }
+ }
+
+ const weights = choices.map(e => 1 + (e.targets || []).reduce(
+   (sum,t) => sum + Math.max(0,by.get(norm(t))||0), 0));
+
+ let r = random()*weights.reduce((a,b)=>a+b,0);
+
+ for (let i=0; i<choices.length; i++) {
+   r -= weights[i];
+   if (r < 0) return choices[i];
+ }
+
+ return choices.at(-1);
 }
