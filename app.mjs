@@ -131,16 +131,136 @@ function renderLexicon(){
 }
 function nav(screen){for(const node of document.querySelectorAll('.screen'))node.hidden=node.id!==screen;for(const b of document.querySelectorAll('.nav-item')){const active=b.dataset.screen===screen;b.classList.toggle('active',active);b.setAttribute('aria-current',active?'page':'false')}if(screen==='stats')renderStats();if(screen==='lexicon')renderLexicon();if(screen==='settings')settingsStatus();window.scrollTo({top:0,behavior:'instant'})}
 function setInputMode(mode){state.preferences.input=mode;save();$('writeMode').setAttribute('aria-pressed',String(mode==='write'));$('speakMode').setAttribute('aria-pressed',String(mode==='speak'));$('micButton').hidden=mode!=='speak';$('voiceStatus').hidden=mode!=='speak';if(mode==='speak'){setText('voiceStatus',window.SpeechRecognition||window.webkitSpeechRecognition?'Dicte ta phrase en italien, puis vérifie le texte avant correction.':'Reconnaissance du navigateur indisponible. Tu peux utiliser la dictée italienne de ton clavier.')}else stopVoice()}
-function stopVoice(){try{rec?.stop()}catch{}isListening=false;$('micButton').classList.remove('recording');setText('micButton','● Démarrer le micro')}
-function voice(){
- const Recognition=window.SpeechRecognition||window.webkitSpeechRecognition;if(!Recognition){toast('Utilise la dictée italienne du clavier : reconnaissance non prise en charge.');return;}
- if(isListening){stopVoice();return;}
- try{rec=new Recognition();rec.lang='it-IT';rec.interimResults=true;rec.continuous=false;let prefix=$('answer').value.trim();
- rec.onstart=()=>{isListening=true;$('micButton').classList.add('recording');setText('micButton','■ Arrêter le micro');setText('voiceStatus','Écoute en italien…')};
- rec.onresult=e=>{let text='';for(let i=0;i<e.results.length;i++)text+=e.results[i][0].transcript+' ';$('answer').value=(prefix?prefix+' ':'')+text.trim()};
- rec.onerror=e=>{setText('voiceStatus','Reconnaissance vocale : '+e.error+'. Tu peux corriger ou écrire le texte.');stopVoice()};
- rec.onend=()=>{isListening=false;$('micButton').classList.remove('recording');setText('micButton','● Démarrer le micro');if($('answer').value.trim())setText('voiceStatus','Vérifie la transcription puis appuie sur Corriger.')};rec.start();
- }catch(e){toast('Impossible de démarrer le micro.')}
+function clearVoiceChoices() {
+ const menu = $('voiceAlternatives');
+ menu.replaceChildren();
+ menu.hidden = true;
+}
+
+function voiceTranscripts(results, prefix) {
+ let choices = [{text:prefix, rank:0}];
+
+ for (const result of Array.from(results)) {
+   const next = [];
+
+   for (const choice of choices) {
+     for (let j=0; j<Math.min(result.length,5); j++) {
+       const word = result[j]?.transcript?.trim();
+       if (word) next.push({
+         text:[choice.text,word].filter(Boolean).join(' '),
+         rank:choice.rank+j
+       });
+     }
+   }
+
+   if (next.length) {
+     const seen = new Set();
+     choices = next.sort((a,b)=>a.rank-b.rank).filter(c=>{
+       const key = norm(c.text);
+       if (seen.has(key)) return false;
+       seen.add(key);
+       return true;
+     }).slice(0,5);
+   }
+ }
+
+ return choices.map(c=>c.text).filter(Boolean);
+}
+
+$('voiceAlternatives').addEventListener('change',()=>{
+ const menu = $('voiceAlternatives');
+ if (menu.value) $('answer').value = menu.value;
+ menu.value = '';
+ setText('voiceStatus','Vérifie la transcription puis appuie sur Corriger.');
+});
+
+$('answer').addEventListener('input',clearVoiceChoices);
+
+function stopVoice() {
+ const active = rec;
+ rec = null;
+ try { active?.abort(); } catch {}
+ isListening = false;
+ $('micButton').classList.remove('recording');
+ setText('micButton','● Démarrer le micro');
+ $('voiceStatus').hidden = true;
+ clearVoiceChoices();
+}
+
+function voice() {
+ if (busy || lastResult || !current) return;
+
+ const Recognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+ if (!Recognition) {
+   toast('Utilise la dictée italienne du clavier : reconnaissance non prise en charge.');
+   return;
+ }
+
+ if (rec) {
+   try { rec.stop(); } catch { stopVoice(); }
+   return;
+ }
+
+ clearVoiceChoices();
+ const prefix = $('answer').value.trim();
+ let choices = [];
+
+ try {
+   const recognition = new Recognition();
+   rec = recognition;
+   recognition.lang = 'it-IT';
+   recognition.maxAlternatives = 5;
+   recognition.interimResults = true;
+   recognition.continuous = false;
+
+   recognition.onstart = ()=>{
+     if (rec !== recognition) return;
+     isListening = true;
+     $('micButton').classList.add('recording');
+     setText('micButton','■ Arrêter le micro');
+     $('voiceStatus').hidden = false;
+     setText('voiceStatus','Écoute en italien…');
+   };
+
+   recognition.onresult = e=>{
+     if (rec !== recognition) return;
+     choices = voiceTranscripts(e.results,prefix);
+     if (choices.length) $('answer').value = choices[0];
+   };
+
+   recognition.onerror = e=>{
+     if (rec !== recognition) return;
+     stopVoice();
+     $('voiceStatus').hidden = false;
+     setText('voiceStatus','Reconnaissance vocale : '+e.error+'. Tu peux corriger ou écrire le texte.');
+   };
+
+   recognition.onend = ()=>{
+     if (rec !== recognition) return;
+     rec = null;
+     isListening = false;
+     $('micButton').classList.remove('recording');
+     setText('micButton','● Démarrer le micro');
+     $('voiceStatus').hidden = false;
+
+     if (choices.length>1) {
+       const menu = $('voiceAlternatives');
+       menu.append(new Option('Choisir la transcription…',''));
+       for (const text of choices) menu.append(new Option(text,text));
+       menu.value = '';
+       menu.hidden = false;
+       setText('voiceStatus','Plusieurs transcriptions possibles. Choisis ou modifie le texte.');
+     } else {
+       setText('voiceStatus','Vérifie la transcription puis appuie sur Corriger.');
+     }
+   };
+
+   recognition.start();
+ } catch {
+   stopVoice();
+   toast('Impossible de démarrer le micro.');
+ }
 }
 function speakResult() {
     if (!lastResult || !('speechSynthesis' in window)) return;
