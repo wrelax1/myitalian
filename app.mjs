@@ -26,7 +26,7 @@ function rebuild(){
  theme.value=state.preferences.theme; $('difficulty').value=state.preferences.difficulty;$('reviewMode').checked=state.preferences.review;
  const cat=$('catFilter');clear(cat);cat.append(new Option('Toutes les catégories',''));
  [...new Set(state.vocab?.words.flatMap(w=>w.categories)||[])].sort((a,b)=>a.localeCompare(b,'fr')).forEach(c=>cat.append(new Option(c,c)));
- setText('practiceInfo',state.vocab?(state.grammar?exercises.length.toLocaleString('fr-CH')+' combinaisons locales au présent. L’IA en ligne élargit les thèmes et les formulations.':'Vocabulaire importé. Importe aussi la grammaire pour affiner le filtrage.'):'Mode découverte : importe tes deux fichiers Wlingua dans Réglages pour personnaliser les phrases.');
+ setText('practiceInfo',state.vocab?(state.grammar?exercises.length.toLocaleString('fr-CH')+' phrases locales · '+new Set(exercises.map(x=>x.theme)).size+' thèmes · Présent · Sans IA':'Vocabulaire importé. Importe aussi la grammaire pour affiner le filtrage.'):'Mode découverte : importe tes deux fichiers Wlingua dans Réglages pour personnaliser les phrases.');
  settingsStatus();renderLexicon();renderStats();
 }
 function getLocalPool(){let p=state.preferences;return exercises.filter(x=>(p.theme==='all'||x.theme===p.theme)&&(p.difficulty==='mixed'||x.difficulty===p.difficulty))}

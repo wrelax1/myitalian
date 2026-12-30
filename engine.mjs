@@ -1,3 +1,4 @@
+import {expandOffline} from './offline-expansion.mjs';
 // Original sentences generated from curated, grammatical combinations at the present tense.
 const subjects=[
  {fr:"Je",it:"io",i:0},{fr:"Tu",it:"tu",i:1},{fr:"Il",it:"lui",i:2},
@@ -151,6 +152,17 @@ export function buildExercises(vocab=null,grammar=null){
    const exist=[["un livre sur la table","un libro sul tavolo",["il libro","il tavolo"]],["une chaise dans la chambre","una sedia nella camera",["la sedia","la camera"]],["un verre sur la table","un bicchiere sul tavolo",["il bicchiere","il tavolo"]],["une clé dans le tiroir","una chiave nel cassetto",["la chiave","il cassetto"]]];
    for(const [fr,it,keys] of exist){if(!keys.every(hasWord))continue;let ref="C'è "+it+".";out.push({id:"exist:"+keys.join(":"),fr:"Il y a "+fr+".",it:ref,variants:[ref],theme:"Maison",targets:keys,difficulty:"long",grammar:"Présent",source:"local",tip:"C'è exprime l'existence d'une chose au singulier."})}
  }
+ const existing = new Set(out.map(e=>norm(e.fr)+'|'+norm(e.it)));
+
+ for (const e of expandOffline(vocab,grammar)) {
+   const key = norm(e.fr)+'|'+norm(e.it);
+
+   if (!existing.has(key)) {
+     existing.add(key);
+     out.push(e);
+   }
+ }
+
  return out;
 }
 export function compareOffline(answer,exercise){
@@ -252,6 +264,17 @@ export function chooseExercise(items, history = [], mode = "mixed",
 
  const weights = choices.map(e => 1 + (e.targets || []).reduce(
    (sum,t) => sum + Math.max(0,by.get(norm(t))||0), 0));
+
+ const themePool = typeof choices !== 'undefined' ? choices : pool;
+ const themeCounts = new Map();
+
+ for (const e of themePool) {
+   themeCounts.set(e.theme,(themeCounts.get(e.theme)||0)+1);
+ }
+
+ for (let i=0; i<weights.length; i++) {
+   weights[i] /= themeCounts.get(themePool[i].theme) || 1;
+ }
 
  let r = random()*weights.reduce((a,b)=>a+b,0);
 
