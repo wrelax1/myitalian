@@ -1,4 +1,4 @@
-const CACHE = "myitalian-v1.2-answer-1";
+const CACHE = "myitalian-v1.2-grammar-1";
 const APP = [
   "./",
   "./index.html",

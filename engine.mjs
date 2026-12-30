@@ -643,6 +643,128 @@ export function buildExercises(vocab = null, grammar = null) {
 
   return out;
 }
+
+function explainLocalDifference(original, correction, exercise, index) {
+  const a = norm(original), b = norm(correction);
+  const words = norm(exercise.it).split(" ");
+  const next = words[index + 1] || "";
+  const prev = words[index - 1] || "";
+  const prefix = s => s.includes("'")
+    ? s.slice(0, s.indexOf("'") + 1)
+    : s;
+  const form = prefix(b);
+
+  const articles = ["il", "lo", "la", "l'", "i", "gli", "le"];
+
+  const contracted = {
+    in: ["nel", "nello", "nella", "nell'", "nei", "negli", "nelle"],
+    a: ["al", "allo", "alla", "all'", "ai", "agli", "alle"],
+    di: ["del", "dello", "della", "dell'", "dei", "degli", "delle"],
+    da: ["dal", "dallo", "dalla", "dall'", "dai", "dagli", "dalle"],
+    su: ["sul", "sullo", "sulla", "sull'", "sui", "sugli", "sulle"],
+  };
+
+  for (const [prep, forms] of Object.entries(contracted)) {
+    const i = forms.indexOf(form);
+
+    if (
+      i >= 0 &&
+      (a === prep ||
+        a === "—" ||
+        forms.includes(prefix(a)) ||
+        articles.includes(prefix(a)) ||
+        (form.endsWith("'") && a === b.slice(form.length)))
+    ) {
+      const article = articles[i];
+      const noun = form.endsWith("'") ? b.slice(form.length) : next;
+      const withArticle = article + (article.endsWith("'") ? "" : " ") + noun;
+      const phrase = form.endsWith("'")
+        ? b
+        : [b, next].filter(Boolean).join(" ");
+
+      return form + " = " + prep + " + " + article +
+        ". Dans la référence : " + withArticle.trim() + " → " + phrase + "." +
+        (prep === "in"
+          ? " In peut rester seul dans certaines expressions : in treno, in Italia."
+          : "");
+    }
+  }
+
+  const accents = {
+    "e|è": "È est une forme du verbe essere. E sans accent signifie « et ».",
+    "è|e": "E signifie « et ». È avec accent est une forme du verbe essere.",
+    "a|ha": "Ha, avec h, est une forme du verbe avere. A sans h est une préposition.",
+    "o|ho": "Ho signifie « j'ai ». O sans h signifie « ou ».",
+    "ai|hai": "Hai signifie « tu as ». Ai est la contraction de a + i.",
+    "anno|hanno": "Hanno signifie « ils/elles ont ». Anno signifie « année ».",
+    "si|sì": "Sì, avec accent, signifie « oui ». Si sans accent est un pronom.",
+    "da|dà": "Dà signifie « il/elle donne ». Da est une préposition.",
+    "comprò|compro": "Compro signifie « j'achète ». Comprò signifie « il/elle acheta ».",
+    "caminato|camminato": "Camminato est le participe passé de camminare : le double m est conservé.",
+  };
+
+  if (accents[a + "|" + b]) return accents[a + "|" + b];
+
+  if (exercise.tense === "passato-prossimo") {
+    const essere = ["sono", "sei", "è", "siamo", "siete"];
+    const avere = ["ho", "hai", "ha", "abbiamo", "avete", "hanno"];
+
+    if (essere.includes(b) && avere.includes(a))
+      return "Dans cette phrase, le passato prossimo se forme avec essere. Le participe s'accorde avec le sujet.";
+
+    if (avere.includes(b) && essere.includes(a))
+      return "Dans cette phrase, le passato prossimo se forme avec avere. Le participe reste généralement invariable.";
+
+    if (
+      essere.includes(prev) &&
+      a.slice(0, -1) === b.slice(0, -1) &&
+      /[oaei]$/.test(a) &&
+      /(?:at|ut|it)[oaie]$/.test(b)
+    )
+      return "Avec essere, le participe passé s'accorde en genre et en nombre avec le sujet : " + a + " → " + b + ".";
+  }
+
+  const nominal = {
+    il: "masculin singulier",
+    lo: "masculin singulier, notamment devant z ou s + consonne",
+    la: "féminin singulier",
+    i: "masculin pluriel",
+    gli: "masculin pluriel, notamment devant voyelle",
+    le: "féminin pluriel",
+    "l'": "singulier devant voyelle",
+    un: "masculin singulier",
+    uno: "masculin singulier, notamment devant z ou s + consonne",
+    una: "féminin singulier",
+    "un'": "féminin singulier devant voyelle",
+  };
+
+  const noun = form.endsWith("'") ? b.slice(form.length) : next;
+  const knownNoun = (exercise.targets || []).some(t =>
+    norm(t)
+      .replace(/^(?:il|lo|la|i|gli|le)\s+|^l'/, "")
+      .split(" ")[0] === noun
+  );
+
+  if (
+    knownNoun &&
+    nominal[form] &&
+    (nominal[prefix(a)] || a === "—" || a === noun)
+  ) {
+    return "Dans la référence, " + form + " est un article " +
+      nominal[form] + " : " +
+      (form.endsWith("'") ? b : b + " " + noun) + ".";
+  }
+
+  const single = s => s.replace(/([a-z])\1+/g, "$1");
+
+  if (a !== b && a !== "—" && b !== "—" && single(a) === single(b)) {
+    return "Attention aux consonnes simples et doubles : la forme de référence est « " +
+      b + " ». En italien, une consonne double peut changer le sens du mot.";
+  }
+
+  return "";
+}
+
 export function compareOffline(answer, exercise) {
   const a = norm(answer),
     valid = [exercise.it, ...(exercise.variants || [])].map(norm);
@@ -681,7 +803,12 @@ export function compareOffline(answer, exercise) {
       diff.unshift({
         original: actual[i - 1],
         correction: target[j - 1],
-        reason: "Différence avec la réponse de référence.",
+        reason: explainLocalDifference(
+		  actual[i - 1],
+		  target[j - 1],
+		  exercise,
+		  j - 1
+		) || "Différence avec la réponse de référence.",
       });
       i--;
       j--;
@@ -689,7 +816,12 @@ export function compareOffline(answer, exercise) {
       diff.unshift({
         original: "—",
         correction: target[j - 1],
-        reason: "Mot présent dans la référence.",
+        reason: explainLocalDifference(
+		  "—",
+		  target[j - 1],
+		  exercise,
+		  j - 1
+		) || "Mot présent dans la référence.",
       });
       j--;
     } else {
