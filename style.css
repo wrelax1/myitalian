@@ -806,7 +806,9 @@ textarea {
   margin: 0;
 }
 #settings .controls .reviewcheck {
-  grid-column: 1/-1;
+  grid-column: 2;
+  align-self: end;
+  min-height: 44px;
 }
 #settings .controls .tense-control {
   min-width: 0;
