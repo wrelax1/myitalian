@@ -197,6 +197,8 @@ function setBusy(yes) {
     "selfCorrect",
   ])
     $(id).disabled = yes;
+  $("clearButton").disabled = yes || !current || Boolean(lastResult);
+  $("clearButton").hidden = Boolean(lastResult);
 }
 function renderExercise(item) {
   setText(
@@ -418,15 +420,19 @@ async function submitAnswer() {
   if (busy || !current || lastResult) return;
   stopVoice();
   const answer = $("answer").value.trim();
-  if (!answer) {
-    toast("Écris ou dicte une traduction.");
-    $("answer").focus();
-    return;
-  }
   setBusy(true);
   let result;
   try {
-    if (aiReady()) {
+    if (!answer) {
+      result = {
+        verdict: "incorrect",
+        corrected: current.it,
+        explanation:
+          "Tu n'as pas proposé de traduction. Cette non-réponse est comptée comme une erreur.",
+        errors: [],
+        method: "local",
+      };
+    } else if (aiReady()) {
       try {
         result = await callAI({
           action: "correct",
@@ -512,7 +518,7 @@ function renderFeedback(result) {
     box.append(line, el("p", String(err.reason ?? "")));
     errors.append(box);
   }
-  $("selfCorrect").hidden = !(local && !good);
+  $("selfCorrect").hidden = !(local && !good && lastResult?.record?.answer);
   $("listenButton").hidden = !("speechSynthesis" in window);
   $("feedback").scrollIntoView({ block: "nearest", behavior: "smooth" });
 }
@@ -564,7 +570,7 @@ function renderStats() {
     const left = el("div");
     left.append(
       el("strong", h.fr),
-      el("p", h.answer),
+      el("p", h.answer || "Aucune réponse"),
       el("small", "Référence : " + h.it),
     );
     row.append(
@@ -1079,6 +1085,12 @@ $("writeMode").addEventListener("click", () => setInputMode("write"));
 $("speakMode").addEventListener("click", () => setInputMode("speak"));
 $("micButton").addEventListener("click", voice);
 $("correctButton").addEventListener("click", submitAnswer);
+$("clearButton").addEventListener("click", () => {
+  if (busy || lastResult || !current) return;
+  stopVoice();
+  $("answer").value = "";
+  if (state.preferences.input === "write") $("answer").focus();
+});
 $("skipButton").addEventListener("click", nextExercise);
 $("nextButton").addEventListener("click", nextExercise);
 $("listenButton").addEventListener("click", speakResult);
@@ -1107,7 +1119,7 @@ document.addEventListener("keydown", async (e) => {
 });
 
 $("selfCorrect").addEventListener("click", () => {
-  if (!lastResult || lastResult.method !== "local") return;
+  if (!lastResult || lastResult.method !== "local" || !lastResult.record.answer) return;
   lastResult.record.verdict = "correct";
   lastResult.record.selfAssessed = true;
   save();
