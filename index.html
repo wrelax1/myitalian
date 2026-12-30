@@ -6,12 +6,16 @@
 <title>MyItalian</title><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" type="image/png" href="./assets/icon-192.png"><link rel="apple-touch-icon" href="./assets/icon-192.png"><link rel="stylesheet" href="./style.css">
 </head>
 <body>
-<header class="topbar"><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><div><h1>MyItalian</h1><p id="profileLabel">Ton entraînement d’italien</p></div></div><span class="version">v1.1</span></header>
+<header class="topbar"><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><div><h1>MyItalian</h1><p id="profileLabel">Ton entraînement d’italien</p></div></div><span class="version">v1.2</span></header>
 <main>
 <section id="practice" class="screen">
-  <div class="section-title"><div><h2>Traduire</h2><p>Français → Italien · Présent</p></div><div class="status-pill" id="connectionStatus">Hors ligne</div></div>
+  <div class="section-title"><div><h2>Traduire</h2><p id="practiceDirection">Français → Italien · Présent</p></div><div class="status-pill" id="connectionStatus">Hors ligne</div></div>
   <div class="quickstats" aria-label="Progression du jour"><div><strong id="todayAttempts">0</strong><span>Aujourd’hui</span></div><div><strong id="todaySuccess">—</strong><span>Réussite</span></div><div><strong id="streak">0</strong><span>Série</span></div></div>
-  <div class="controls card"><label>Thème<select id="themeSelect"></select></label><label>Difficulté<select id="difficulty"><option value="mixed">Variée</option><option value="simple">Simple</option><option value="long">Un peu plus longue</option></select></label><label class="reviewcheck"><input type="checkbox" id="reviewMode"> Priorité aux mots à revoir</label></div>
+  <div class="controls card"><label>Thème<select id="themeSelect"></select></label><label>Difficulté<select id="difficulty"><option value="mixed">Variée</option><option value="simple">Simple</option><option value="long">Un peu plus longue</option></select></label><label class="tense-control">Temps
+  <select id="tenseSelect" aria-label="Temps verbal">
+    <option value="present">Présent</option>
+  </select>
+</label><label class="reviewcheck"><input type="checkbox" id="reviewMode"> Priorité aux mots à revoir</label></div>
   <div class="exercise card">
     <div class="exercise-top"><span class="language"><span class="flag flag-fr" aria-hidden="true"></span> FR</span><span id="exerciseTheme" class="muted"></span><span class="language"><span class="flag flag-it" aria-hidden="true"></span> IT</span></div>
     <p class="prompt" id="prompt" aria-live="polite">Chargement…</p>

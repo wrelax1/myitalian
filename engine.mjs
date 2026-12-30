@@ -1,4 +1,5 @@
 import {expandOffline} from './offline-expansion.mjs';
+import {expandTenses} from './offline-tenses.mjs';
 // Original sentences generated from curated, grammatical combinations at the present tense.
 const subjects=[
  {fr:"Je",it:"io",i:0},{fr:"Tu",it:"tu",i:1},{fr:"Il",it:"lui",i:2},
@@ -154,7 +155,7 @@ export function buildExercises(vocab=null,grammar=null){
  }
  const existing = new Set(out.map(e=>norm(e.fr)+'|'+norm(e.it)));
 
- for (const e of expandOffline(vocab,grammar)) {
+ for (const e of [...expandOffline(vocab,grammar),...expandTenses(vocab,grammar)]) {
    const key = norm(e.fr)+'|'+norm(e.it);
 
    if (!existing.has(key)) {

@@ -1,6 +1,7 @@
 import {buildExercises,compareOffline,chooseExercise,foldReviewHistory,norm} from './engine.mjs';
+import {TENSE_LABELS,exerciseTense,matchesTense,syncTenseFilters} from './offline-tenses.mjs';
 const $=id=>document.getElementById(id), KEY='myitalian.v1';
-const fresh=()=>({schema:1,vocab:null,grammar:null,history:[],preferences:{theme:"all",difficulty:"mixed",review:false,input:"write",ai:false,endpoint:""}});
+const fresh=()=>({schema:1,vocab:null,grammar:null,history:[],preferences:{theme:"all",tense:"present",difficulty:"mixed",review:false,input:"write",ai:false,endpoint:""}});
 let state=load(), exercises=[], current=null, lastResult=null, busy=false, rec=null, isListening=false, lexLimit=50, toastTimer, installPrompt;
 function load(){try{let s=JSON.parse(localStorage.getItem(KEY)||'null');if(!s||s.schema!==1)return fresh();return {...fresh(),...s,preferences:{...fresh().preferences,...s.preferences},history:Array.isArray(s.history)?s.history:[]};}catch{return fresh()}}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(state));return true}catch{toast("Impossible d'enregistrer localement : espace de stockage insuffisant.");return false}}
@@ -18,20 +19,26 @@ function settingsStatus(){const p=state.preferences, active=p.ai&&p.endpoint&&ge
  setText('profileLabel',state.vocab?'Leçon '+(state.vocab.lesson||'—')+' · '+state.vocab.words.length.toLocaleString('fr-CH')+' paires':'Mode découverte');
  setText('dataInfo',(state.vocab?state.vocab.words.length.toLocaleString('fr-CH')+' paires importées':'Aucun vocabulaire importé')+' · '+(state.grammar?state.grammar.concepts.length+' notions':'Aucune grammaire importée'));
 }
+function refreshPracticeFilters(){
+ syncTenseFilters(exercises,state.preferences,$('tenseSelect'),$('themeSelect'),$('difficulty'),$('reviewMode'));
+}
 function rebuild(){
  exercises=buildExercises(state.vocab,state.grammar);
- const theme=$('themeSelect');clear(theme);theme.append(new Option('Tous les thèmes','all'));
- [...new Set(exercises.map(x=>x.theme))].sort((a,b)=>a.localeCompare(b,'fr')).forEach(t=>theme.append(new Option(t,t)));
- if(![...theme.options].some(o=>o.value===state.preferences.theme))state.preferences.theme='all';
- theme.value=state.preferences.theme; $('difficulty').value=state.preferences.difficulty;$('reviewMode').checked=state.preferences.review;
- const cat=$('catFilter');clear(cat);cat.append(new Option('Toutes les catégories',''));
+ refreshPracticeFilters();const cat=$('catFilter');clear(cat);cat.append(new Option('Toutes les catégories',''));
  [...new Set(state.vocab?.words.flatMap(w=>w.categories)||[])].sort((a,b)=>a.localeCompare(b,'fr')).forEach(c=>cat.append(new Option(c,c)));
- setText('practiceInfo',state.vocab?(state.grammar?exercises.length.toLocaleString('fr-CH')+' phrases locales · '+new Set(exercises.map(x=>x.theme)).size+' thèmes · Présent · Sans IA':'Vocabulaire importé. Importe aussi la grammaire pour affiner le filtrage.'):'Mode découverte : importe tes deux fichiers Wlingua dans Réglages pour personnaliser les phrases.');
+ setText('practiceInfo',state.vocab?(state.grammar?exercises.length.toLocaleString('fr-CH')+' phrases locales · '+new Set(exercises.map(x=>x.theme)).size+' thèmes · '+new Set(exercises.map(exerciseTense)).size+' temps · Sans IA':'Vocabulaire importé. Importe aussi la grammaire pour affiner le filtrage.'):'Mode découverte : importe tes deux fichiers Wlingua dans Réglages pour personnaliser les phrases.');
  settingsStatus();renderLexicon();renderStats();
 }
-function getLocalPool(){let p=state.preferences;return exercises.filter(x=>(p.theme==='all'||x.theme===p.theme)&&(p.difficulty==='mixed'||x.difficulty===p.difficulty))}
-function setBusy(yes){busy=yes;for(const id of ['correctButton','skipButton','nextButton','themeSelect','difficulty','reviewMode','writeMode','speakMode','micButton','selfCorrect'])$(id).disabled=yes}
-function renderExercise(item){
+function getLocalPool(){
+ const p=state.preferences;
+ return exercises.filter(x=>
+   matchesTense(x,p.tense)&&
+   (p.theme==='all'||x.theme===p.theme)&&
+   (p.difficulty==='mixed'||x.difficulty===p.difficulty)
+ );
+}
+function setBusy(yes){busy=yes;for(const id of ['correctButton','skipButton','nextButton','themeSelect','tenseSelect','difficulty','reviewMode','writeMode','speakMode','micButton','selfCorrect'])$(id).disabled=yes}
+function renderExercise(item){ setText('practiceDirection','Français → Italien · '+(TENSE_LABELS[item?exerciseTense(item):state.preferences.tense]||'Présent'));
  current=item;lastResult=null;$('answer').value='';$('feedback').hidden=true;$('correctButton').hidden=false;$('skipButton').hidden=false;$('answer').disabled=false;
  setText('prompt',item?.fr||'Aucune phrase disponible. Importe le vocabulaire ou change de thème.');setText('exerciseTheme',item?.theme||'');
  $('correctButton').disabled=!item;$('skipButton').disabled=false;
@@ -66,7 +73,7 @@ async function nextExercise(){
  if(busy)return; stopVoice();
  setBusy(true);$('feedback').hidden=true;lastResult=null;setText('prompt','Préparation de la phrase…');
  try{
- if(aiReady()&&state.vocab&&state.grammar){
+ if(aiReady()&&state.vocab&&state.grammar&&state.preferences.tense==='present'){
    try{const words=selectWords();if(words.length<4)throw Error('Vocabulaire insuffisant');
       const data=await callAI({action:'generate',words,grammar:grammarForAI(),theme:state.preferences.theme,difficulty:state.preferences.difficulty,recent:state.history.slice(-8).map(h=>h.fr)});
       const known=new Set(state.vocab.words.map(w=>norm(w.it)));
@@ -298,7 +305,12 @@ function configFromForm(){return {ai:$('aiEnabled').checked,endpoint:$('endpoint
 function saveConfig(){const p=configFromForm(),token=$('accessToken').value.trim();if(p.ai&&(!validEndpoint(p.endpoint)||!token)){setText('aiMessage','Renseigne une adresse HTTPS et le code personnel du serveur.');return;}state.preferences={...state.preferences,...p};setToken(token);save();settingsStatus();setText('aiMessage',p.ai?'Configuration enregistrée. Teste le serveur avant de commencer.':'Mode local activé.');}
 async function testConfig(){let p=configFromForm(),token=$('accessToken').value.trim();$('testAI').disabled=true;setText('aiMessage','Vérification…');try{let r=await callAI({action:'status'},p,token);setText('aiMessage',r.ok?'Serveur accessible. Aucune requête IA facturée.':'Réponse inattendue.')}catch(e){setText('aiMessage','Échec : '+e.message)}finally{$('testAI').disabled=false}}
 document.querySelectorAll('.nav-item').forEach(b=>b.addEventListener('click',()=>nav(b.dataset.screen)));
-for(const [id,key] of [['themeSelect','theme'],['difficulty','difficulty'],['reviewMode','review']])$(id).addEventListener('change',()=>{state.preferences[key]=$(id).type==='checkbox'?$(id).checked:$(id).value;save();nextExercise()});
+for(const [id,key] of [['tenseSelect','tense'],['themeSelect','theme'],['difficulty','difficulty'],['reviewMode','review']])$(id).addEventListener('change',()=>{
+ state.preferences[key]=$(id).type==='checkbox'?$(id).checked:$(id).value;
+ refreshPracticeFilters();
+ save();
+ nextExercise();
+});
 $('writeMode').addEventListener('click',()=>setInputMode('write'));$('speakMode').addEventListener('click',()=>setInputMode('speak'));$('micButton').addEventListener('click',voice);
 $('correctButton').addEventListener('click',submitAnswer);$('skipButton').addEventListener('click',nextExercise);$('nextButton').addEventListener('click',nextExercise);$('listenButton').addEventListener('click',speakResult);$('answer').addEventListener('keydown', e => {
     if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) {

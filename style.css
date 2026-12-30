@@ -75,8 +75,29 @@
     font-size: 11px;
     line-height: 1.3;
     margin-top: 4px;
-  }
-
+  /* MyItalian 1.2 — filtre de temps compact */
+#practice .controls .tense-control{
+ min-width:0;
+ margin:0;
+}
+#practice .controls .reviewcheck{
+ grid-column:auto;
+ align-self:end;
+ min-height:44px;
+ font-size:.88rem;
+}
+@media(max-width:600px){
+ #practice .controls .reviewcheck{
+  font-size:.78rem;
+  line-height:1.2;
+  gap:6px;
+  min-height:40px;
+ }
+ #practice .controls .tense-control select{
+  min-width:0;
+  width:100%;
+ }
+}
   #practice .action-row { gap: 7px; margin-top: 6px; }
   #practice .action-row button {
     padding: 7px 10px;
