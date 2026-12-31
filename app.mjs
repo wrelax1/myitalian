@@ -165,19 +165,23 @@ function rebuild() {
   [...new Set(state.vocab?.words.flatMap((w) => w.categories) || [])]
     .sort((a, b) => a.localeCompare(b, "fr"))
     .forEach((c) => cat.append(new Option(c, c)));
-  setText(
-    "practiceInfo",
-    state.vocab
-      ? state.grammar
-        ? exercises.length.toLocaleString("fr-CH") +
-          " phrases locales · " +
-          new Set(exercises.map((x) => x.theme)).size +
-          " thèmes · " +
-          new Set(exercises.map(exerciseTense)).size +
-          " temps · Sans IA"
-        : "Vocabulaire importé. Importe aussi la grammaire pour affiner le filtrage."
-      : "Mode découverte : importe tes deux fichiers Wlingua dans Réglages pour personnaliser les phrases.",
-  );
+  const importedWords = new Set(
+  (state.vocab?.words || []).map((w) => norm(w.it)).filter(Boolean)
+);
+
+const targetedWords = new Set(
+  exercises
+    .flatMap((e) => e.targets || [])
+    .map(norm)
+    .filter((word) => importedWords.has(word))
+);
+
+setText(
+  "practiceInfo",
+  state.vocab
+    ? `${targetedWords.size} / ${importedWords.size} mots ciblés · ${exercises.length} phrases actives · Sans IA`
+    : "Importe ton vocabulaire Wlingua dans Réglages."
+);
   settingsStatus();
   renderLexicon();
   renderStats();
