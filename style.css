@@ -813,3 +813,42 @@ textarea {
 #settings .controls .tense-control {
   min-width: 0;
 }
+
+@media (max-width: 600px) and (min-height: 620px) {
+  #practice:has(#feedback[hidden]) {
+    --space: clamp(0px, calc((100dvh - 600px) / 9), 12px);
+  }
+
+  #practice:has(#feedback[hidden]) .section-title {
+    margin-bottom: calc(7px + var(--space));
+  }
+
+  #practice:has(#feedback[hidden]) .quickstats {
+    margin-bottom: calc(8px + var(--space));
+  }
+
+  #practice:has(#feedback[hidden]) .prompt {
+    margin-top: calc(8px + var(--space));
+    margin-bottom: calc(9px + var(--space));
+  }
+
+  #practice:has(#feedback[hidden]) .mode {
+    margin-bottom: calc(6px + var(--space));
+  }
+
+  #practice:has(#feedback[hidden]) #answer {
+    height: calc(58px + 2 * var(--space));
+  }
+
+  #practice:has(#feedback[hidden]) .mic {
+    margin-top: calc(6px + var(--space));
+  }
+
+  #practice:has(#feedback[hidden]) .action-row {
+    margin-top: calc(6px + var(--space));
+  }
+
+  #practice:has(#feedback[hidden]) #practiceInfo {
+    margin-top: calc(5px + var(--space));
+  }
+}

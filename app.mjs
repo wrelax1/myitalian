@@ -1,5 +1,6 @@
 import {
   buildExercises,
+  compactExercises,
   compareOffline,
   chooseExercise,
   foldReviewHistory,
@@ -147,7 +148,16 @@ function refreshPracticeFilters() {
   );
 }
 function rebuild() {
-  exercises = buildExercises(state.vocab, state.grammar);
+  const now = Date.now();
+
+  exercises = compactExercises(
+    buildExercises(state.vocab, state.grammar),
+    state.history,
+    state.reviewArchive,
+    now,
+  );
+
+  rebuild.poolDay = Math.floor(now / 86400000);
   refreshPracticeFilters();
   const cat = $("catFilter");
   clear(cat);
@@ -173,6 +183,9 @@ function rebuild() {
   renderStats();
 }
 function getLocalPool() {
+  if (rebuild.poolDay !== Math.floor(Date.now() / 86400000)) {
+    rebuild();
+  }
   const p = state.preferences;
   return exercises.filter(
     (x) =>
@@ -1119,7 +1132,8 @@ document.addEventListener("keydown", async (e) => {
 });
 
 $("selfCorrect").addEventListener("click", () => {
-  if (!lastResult || lastResult.method !== "local" || !lastResult.record.answer) return;
+  if (!lastResult || lastResult.method !== "local" || !lastResult.record.answer)
+    return;
   lastResult.record.verdict = "correct";
   lastResult.record.selfAssessed = true;
   save();

@@ -1,4 +1,4 @@
-const CACHE = "myitalian-v1.2-feedback-1";
+const CACHE = "myitalian-v1.3-coverage-1";
 const APP = [
   "./",
   "./index.html",
@@ -7,6 +7,7 @@ const APP = [
   "./engine.mjs",
   "./offline-expansion.mjs",
   "./offline-tenses.mjs",
+  "./offline-coverage.mjs",
   "./manifest.webmanifest",
   "./assets/icon-192.png",
   "./assets/icon-512.png",

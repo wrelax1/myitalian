@@ -1,5 +1,6 @@
 import { expandOffline } from "./offline-expansion.mjs";
 import { expandTenses } from "./offline-tenses.mjs";
+import { expandCoverage } from "./offline-coverage.mjs";
 // Original sentences generated from curated, grammatical combinations at the present tense.
 const subjects = [
   { fr: "Je", it: "io", i: 0 },
@@ -387,6 +388,79 @@ const grammarOptions = [
   { id: "oggi", fr: "aujourd'hui", it: "oggi", requires: "Oggi" },
   { id: "spesso", fr: "souvent", it: "spesso", requires: "Spesso" },
   { id: "stasera", fr: "ce soir", it: "stasera", requires: "Stasera" },
+
+  {
+    id: "sempre",
+    fr: "toujours",
+    it: "sempre",
+    requires: "Sempre",
+    position: "afterVerb",
+    extra: true,
+  },
+  {
+    id: "avolte",
+    fr: "Parfois",
+    it: "A volte",
+    requires: "A volte",
+    position: "front",
+    extra: true,
+  },
+  {
+    id: "qualchevolta",
+    fr: "Quelquefois",
+    it: "Qualche volta",
+    requires: "Qualche volta",
+    position: "front",
+    extra: true,
+  },
+  {
+    id: "disolito",
+    fr: "D'habitude",
+    it: "Di solito",
+    requires: "Di solito",
+    position: "front",
+    extra: true,
+  },
+  {
+    id: "ora",
+    fr: "Maintenant",
+    it: "Ora",
+    requires: "Ora",
+    position: "front",
+    extra: true,
+  },
+  {
+    id: "mattina",
+    fr: "Le matin",
+    it: "La mattina",
+    requires: "La mattina",
+    position: "front",
+    extra: true,
+  },
+  {
+    id: "pomeriggio",
+    fr: "L'après-midi",
+    it: "Il pomeriggio",
+    requires: "Il pomeriggio",
+    position: "front",
+    extra: true,
+  },
+  {
+    id: "sera",
+    fr: "Le soir",
+    it: "La sera",
+    requires: "La sera",
+    position: "front",
+    extra: true,
+  },
+  {
+    id: "stamattina",
+    fr: "Ce matin",
+    it: "Stamattina",
+    requires: "Stamattina",
+    position: "front",
+    extra: true,
+  },
 ];
 export const norm = (s) =>
   String(s ?? "")
@@ -442,28 +516,58 @@ export function buildExercises(vocab = null, grammar = null) {
             continue;
           const vfr = verb.fr[s.i],
             vit = verb.it[s.i];
-          // Natural French placement: time adverbs after the complement except often.
-          const f =
-            adv.id === "spesso"
-              ? frenchSubject(s, vfr) + " souvent " + o.fr
-              : frenchSubject(s, vfr) +
-                " " +
-                o.fr +
-                (adv.fr ? " " + adv.fr : "");
+          const subjectFR = frenchSubject(s, vfr);
+          const afterVerb = adv.id === "spesso" || adv.position === "afterVerb";
+          const front = adv.position === "front";
+
+          const f = front
+            ? adv.fr + ", " + subjectFR.toLocaleLowerCase("fr") + " " + o.fr
+            : afterVerb
+              ? subjectFR + " " + adv.fr + " " + o.fr
+              : subjectFR + " " + o.fr + (adv.fr ? " " + adv.fr : "");
+
+          const adverbsIT = [adv.it];
+
+          if (adv.id === "avolte" && hasGrammar("Qualche volta"))
+            adverbsIT.push("Qualche volta");
+
+          if (adv.id === "qualchevolta" && hasGrammar("A volte"))
+            adverbsIT.push("A volte");
+
           const variants = [];
+
           for (const c of [o.it, ...o.alts]) {
             const base = vit + " " + c;
-            const italian =
-              adv.id === "spesso"
-                ? vit + " spesso " + c
-                : base + (adv.it ? " " + adv.it : "");
-            variants.push(italian, s.it + " " + italian);
-            if (adv.it && adv.id !== "spesso")
-              variants.push(
-                adv.it + " " + base,
-                adv.it + " " + s.it + " " + base,
-              );
+
+            for (const adverb of adverbsIT) {
+              const word = adverb.toLocaleLowerCase("it");
+
+              if (front) {
+                variants.push(
+                  word + " " + base,
+                  word + " " + s.it + " " + base,
+                  s.it + " " + word + " " + base,
+                  base + " " + word,
+                  s.it + " " + base + " " + word,
+                  vit + " " + word + " " + c,
+                  s.it + " " + vit + " " + word + " " + c,
+                );
+              } else {
+                const italian = afterVerb
+                  ? vit + " " + word + " " + c
+                  : base + (word ? " " + word : "");
+
+                variants.push(italian, s.it + " " + italian);
+
+                if (word && !afterVerb)
+                  variants.push(
+                    word + " " + base,
+                    word + " " + s.it + " " + base,
+                  );
+              }
+            }
           }
+
           const ref = cap(variants[0]) + ".";
           const id = [group.theme, group.verb, objIndex, s.it, adv.id].join(
             ":",
@@ -627,7 +731,17 @@ export function buildExercises(vocab = null, grammar = null) {
       });
     }
   }
-  const existing = new Set(out.map((e) => norm(e.fr) + "|" + norm(e.it)));
+  const extraIds = grammarOptions
+    .filter((option) => option.extra)
+    .map((option) => option.id);
+
+  const extraIdSet = new Set(extraIds);
+
+  const isExtra = (e) => extraIdSet.has(e.id.split(":").at(-1));
+  const original = out.filter((e) => !isExtra(e));
+  const extras = out.filter(isExtra);
+
+  const existing = new Set(original.map((e) => norm(e.fr) + "|" + norm(e.it)));
 
   for (const e of [
     ...expandOffline(vocab, grammar),
@@ -637,21 +751,54 @@ export function buildExercises(vocab = null, grammar = null) {
 
     if (!existing.has(key)) {
       existing.add(key);
-      out.push(e);
+      original.push(e);
     }
   }
 
-  return out;
+  const existingPrompts = new Set(original.map((e) => norm(e.fr)));
+
+  for (const e of extras) {
+    const parts = e.id.split(":");
+    const adverbId = parts.pop();
+    const baseId = parts.join(":");
+
+    const hash = Array.from(baseId).reduce(
+      (h, ch) => (Math.imul(h, 31) + ch.codePointAt(0)) >>> 0,
+      0,
+    );
+
+    const start = hash % extraIds.length;
+
+    const selected = [0, 3, 6].map(
+      (offset) => extraIds[(start + offset) % extraIds.length],
+    );
+
+    if (!selected.includes(adverbId)) continue;
+
+    const prompt = norm(e.fr);
+    if (existingPrompts.has(prompt)) continue;
+
+    existingPrompts.add(prompt);
+    original.push(e);
+  }
+  for (const e of expandCoverage(vocab, grammar)) {
+    const prompt = norm(e.fr);
+
+    if (existingPrompts.has(prompt)) continue;
+
+    existingPrompts.add(prompt);
+    original.push(e);
+  }
+  return original;
 }
 
 function explainLocalDifference(original, correction, exercise, index) {
-  const a = norm(original), b = norm(correction);
+  const a = norm(original),
+    b = norm(correction);
   const words = norm(exercise.it).split(" ");
   const next = words[index + 1] || "";
   const prev = words[index - 1] || "";
-  const prefix = s => s.includes("'")
-    ? s.slice(0, s.indexOf("'") + 1)
-    : s;
+  const prefix = (s) => (s.includes("'") ? s.slice(0, s.indexOf("'") + 1) : s);
   const form = prefix(b);
 
   const articles = ["il", "lo", "la", "l'", "i", "gli", "le"];
@@ -682,25 +829,38 @@ function explainLocalDifference(original, correction, exercise, index) {
         ? b
         : [b, next].filter(Boolean).join(" ");
 
-      return form + " = " + prep + " + " + article +
-        ". Dans la référence : " + withArticle.trim() + " → " + phrase + "." +
+      return (
+        form +
+        " = " +
+        prep +
+        " + " +
+        article +
+        ". Dans la référence : " +
+        withArticle.trim() +
+        " → " +
+        phrase +
+        "." +
         (prep === "in"
           ? " In peut rester seul dans certaines expressions : in treno, in Italia."
-          : "");
+          : "")
+      );
     }
   }
 
   const accents = {
     "e|è": "È est une forme du verbe essere. E sans accent signifie « et ».",
     "è|e": "E signifie « et ». È avec accent est une forme du verbe essere.",
-    "a|ha": "Ha, avec h, est une forme du verbe avere. A sans h est une préposition.",
+    "a|ha":
+      "Ha, avec h, est une forme du verbe avere. A sans h est une préposition.",
     "o|ho": "Ho signifie « j'ai ». O sans h signifie « ou ».",
     "ai|hai": "Hai signifie « tu as ». Ai est la contraction de a + i.",
     "anno|hanno": "Hanno signifie « ils/elles ont ». Anno signifie « année ».",
     "si|sì": "Sì, avec accent, signifie « oui ». Si sans accent est un pronom.",
     "da|dà": "Dà signifie « il/elle donne ». Da est une préposition.",
-    "comprò|compro": "Compro signifie « j'achète ». Comprò signifie « il/elle acheta ».",
-    "caminato|camminato": "Camminato est le participe passé de camminare : le double m est conservé.",
+    "comprò|compro":
+      "Compro signifie « j'achète ». Comprò signifie « il/elle acheta ».",
+    "caminato|camminato":
+      "Camminato est le participe passé de camminare : le double m est conservé.",
   };
 
   if (accents[a + "|" + b]) return accents[a + "|" + b];
@@ -721,7 +881,13 @@ function explainLocalDifference(original, correction, exercise, index) {
       /[oaei]$/.test(a) &&
       /(?:at|ut|it)[oaie]$/.test(b)
     )
-      return "Avec essere, le participe passé s'accorde en genre et en nombre avec le sujet : " + a + " → " + b + ".";
+      return (
+        "Avec essere, le participe passé s'accorde en genre et en nombre avec le sujet : " +
+        a +
+        " → " +
+        b +
+        "."
+      );
   }
 
   const nominal = {
@@ -739,10 +905,11 @@ function explainLocalDifference(original, correction, exercise, index) {
   };
 
   const noun = form.endsWith("'") ? b.slice(form.length) : next;
-  const knownNoun = (exercise.targets || []).some(t =>
-    norm(t)
-      .replace(/^(?:il|lo|la|i|gli|le)\s+|^l'/, "")
-      .split(" ")[0] === noun
+  const knownNoun = (exercise.targets || []).some(
+    (t) =>
+      norm(t)
+        .replace(/^(?:il|lo|la|i|gli|le)\s+|^l'/, "")
+        .split(" ")[0] === noun,
   );
 
   if (
@@ -750,16 +917,25 @@ function explainLocalDifference(original, correction, exercise, index) {
     nominal[form] &&
     (nominal[prefix(a)] || a === "—" || a === noun)
   ) {
-    return "Dans la référence, " + form + " est un article " +
-      nominal[form] + " : " +
-      (form.endsWith("'") ? b : b + " " + noun) + ".";
+    return (
+      "Dans la référence, " +
+      form +
+      " est un article " +
+      nominal[form] +
+      " : " +
+      (form.endsWith("'") ? b : b + " " + noun) +
+      "."
+    );
   }
 
-  const single = s => s.replace(/([a-z])\1+/g, "$1");
+  const single = (s) => s.replace(/([a-z])\1+/g, "$1");
 
   if (a !== b && a !== "—" && b !== "—" && single(a) === single(b)) {
-    return "Attention aux consonnes simples et doubles : la forme de référence est « " +
-      b + " ». En italien, une consonne double peut changer le sens du mot.";
+    return (
+      "Attention aux consonnes simples et doubles : la forme de référence est « " +
+      b +
+      " ». En italien, une consonne double peut changer le sens du mot."
+    );
   }
 
   return "";
@@ -803,12 +979,13 @@ export function compareOffline(answer, exercise) {
       diff.unshift({
         original: actual[i - 1],
         correction: target[j - 1],
-        reason: explainLocalDifference(
-		  actual[i - 1],
-		  target[j - 1],
-		  exercise,
-		  j - 1
-		) || "Différence avec la réponse de référence.",
+        reason:
+          explainLocalDifference(
+            actual[i - 1],
+            target[j - 1],
+            exercise,
+            j - 1,
+          ) || "Différence avec la réponse de référence.",
       });
       i--;
       j--;
@@ -816,12 +993,9 @@ export function compareOffline(answer, exercise) {
       diff.unshift({
         original: "—",
         correction: target[j - 1],
-        reason: explainLocalDifference(
-		  "—",
-		  target[j - 1],
-		  exercise,
-		  j - 1
-		) || "Mot présent dans la référence.",
+        reason:
+          explainLocalDifference("—", target[j - 1], exercise, j - 1) ||
+          "Mot présent dans la référence.",
       });
       j--;
     } else {
@@ -895,6 +1069,64 @@ export function foldReviewHistory(
   return { step, cards };
 }
 
+export function compactExercises(
+  items,
+  history = [],
+  archive = {},
+  now = Date.now(),
+) {
+  const { cards } = foldReviewHistory(history, archive, now);
+  const selected = new Set();
+  const buckets = new Map();
+  const day = Math.floor(now / 86400000);
+
+  const rank = (id) => {
+    let hash = 2166136261;
+
+    for (const c of day + "|" + id)
+      hash = Math.imul(hash ^ c.codePointAt(0), 16777619);
+
+    hash ^= hash >>> 16;
+    hash = Math.imul(hash, 0x85ebca6b);
+
+    return (hash ^ (hash >>> 13)) >>> 0;
+  };
+
+  for (const e of items) {
+    if (cards[e.id]) {
+      selected.add(e.id);
+      continue;
+    }
+
+    const key = JSON.stringify([e.theme, e.tense || "present", e.difficulty]);
+
+    if (!buckets.has(key)) buckets.set(key, []);
+    buckets.get(key).push(e);
+  }
+
+  for (const candidates of buckets.values()) {
+    const covered = new Set();
+
+    candidates.sort((a, b) => rank(a.id) - rank(b.id));
+
+    for (const e of candidates) {
+      const targets = [...new Set((e.targets || []).map(norm).filter(Boolean))];
+
+      if (!targets.length) continue;
+      if (targets.every((t) => covered.has(t))) continue;
+
+      selected.add(e.id);
+
+      for (const t of targets) covered.add(t);
+    }
+
+    if (!candidates.some((e) => selected.has(e.id)))
+      selected.add(candidates[0].id);
+  }
+
+  return items.filter((e) => selected.has(e.id));
+}
+
 export function chooseExercise(
   items,
   history = [],
@@ -926,6 +1158,100 @@ export function chooseExercise(
 
   if (!choices.length) {
     return pool.reduce((a, b) => (cards[b.id].step < cards[a.id].step ? b : a));
+  }
+
+  if (!errors.length && !reviews.length && mode !== "review") {
+    const visits = new Map();
+    const recorded = new Set();
+
+    const addVisit = (targets) => {
+      for (const word of new Set((targets || []).map(norm).filter(Boolean))) {
+        visits.set(word, (visits.get(word) || 0) + 1);
+      }
+    };
+
+    for (const h of history) {
+      recorded.add(h.id);
+      addVisit(h.targets);
+    }
+
+    for (const e of pool) {
+      if (cards[e.id] && !recorded.has(e.id)) addVisit(e.targets);
+    }
+
+    const recent = new Set(
+      history.slice(-5).flatMap((h) => (h.targets || []).map(norm)),
+    );
+
+    const previous = items.find((e) => e.id === currentId);
+    for (const t of previous?.targets || []) recent.add(norm(t));
+
+    const byWord = new Map();
+
+    for (const e of choices) {
+      for (const word of new Set((e.targets || []).map(norm).filter(Boolean))) {
+        if (!byWord.has(word)) byWord.set(word, []);
+        byWord.get(word).push(e);
+      }
+    }
+
+    if (byWord.size) {
+      const least = Math.min(
+        ...Array.from(byWord.keys(), (k) => visits.get(k) || 0),
+      );
+
+      let words = Array.from(byWord.keys()).filter(
+        (k) => (visits.get(k) || 0) === least,
+      );
+
+      const varied = words.filter((k) => !recent.has(k));
+      if (varied.length) words = varied;
+
+      const target = words[Math.floor(random() * words.length)];
+      const candidates = byWord.get(target);
+
+      const family = (e) =>
+        [...new Set((e.targets || []).map(norm))].sort().join("|");
+
+      const familyCounts = new Map();
+
+      for (const e of candidates) {
+        const key = family(e);
+        familyCounts.set(key, (familyCounts.get(key) || 0) + 1);
+      }
+
+      const marker = (e) =>
+        norm(e.fr).match(
+          /\b(souvent|aujourd'hui|ce soir|ce matin|hier|avant-hier|toujours|parfois|quelquefois|d'habitude|maintenant|le matin|le soir|l'après-midi|il y a deux jours|il y a une semaine)\b/,
+        )?.[0] || "";
+
+      const recentMarkers = new Set(
+        history.slice(-4).map(marker).filter(Boolean),
+      );
+
+      if (previous && marker(previous)) recentMarkers.add(marker(previous));
+
+      const weights = candidates.map((e) => {
+        const overlap = [...new Set((e.targets || []).map(norm))].filter((k) =>
+          recent.has(k),
+        ).length;
+
+        const repetition = recentMarkers.has(marker(e)) ? 0.2 : 1;
+
+        return (
+          (repetition * Math.pow(0.3, overlap)) / familyCounts.get(family(e))
+        );
+      });
+
+      let r = random() * weights.reduce((sum, w) => sum + w, 0);
+
+      for (let i = 0; i < candidates.length; i++) {
+        r -= weights[i];
+        if (r < 0) return candidates[i];
+      }
+
+      return candidates.at(-1);
+    }
   }
 
   const by = new Map();
