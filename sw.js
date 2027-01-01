@@ -1,4 +1,4 @@
-const CACHE = "myitalian-v1.3-discovery-1";
+const CACHE = "myitalian-v1.4-shared-data-1";
 const APP = [
   "./",
   "./index.html",

@@ -1,0 +1,9141 @@
+{
+  "schema_version": 1,
+  "shared_revision": 1,
+  "source": "Wlingua — vocabulaire personnel étudié",
+  "snapshot_date": "2026-12-29",
+  "lesson": 111,
+  "words": [
+    {
+      "it": "abbracciare",
+      "fr": "étreindre, prendre dans les bras",
+      "categories": [
+        "Actions interactives et sociales"
+      ]
+    },
+    {
+      "it": "abitare",
+      "fr": "vivre, habiter",
+      "categories": [
+        "Les données personnelles"
+      ]
+    },
+    {
+      "it": "accettare",
+      "fr": "accepter",
+      "categories": [
+        "Interaction sociale et courtoisie"
+      ]
+    },
+    {
+      "it": "accogliere",
+      "fr": "accueillir, recevoir",
+      "categories": [
+        "Conversation et expressions sociales",
+        "Interaction sociale et courtoisie"
+      ]
+    },
+    {
+      "it": "accompagnare",
+      "fr": "accompagner",
+      "categories": [
+        "Locomotion et mouvement de base"
+      ]
+    },
+    {
+      "it": "accusare",
+      "fr": "accuser",
+      "categories": [
+        "Crime et châtiment"
+      ]
+    },
+    {
+      "it": "acido",
+      "fr": "acide",
+      "categories": [
+        "Condiments et épices"
+      ]
+    },
+    {
+      "it": "adulto",
+      "fr": "adulte",
+      "categories": [
+        "Étapes de la vie et âge"
+      ]
+    },
+    {
+      "it": "affittare",
+      "fr": "louer",
+      "categories": [
+        "Choisir une maison (recherche de logement)"
+      ]
+    },
+    {
+      "it": "aggiungere",
+      "fr": "ajouter",
+      "categories": [
+        "Concepts généraux de communication"
+      ]
+    },
+    {
+      "it": "aggiustare",
+      "fr": "réparer",
+      "categories": [
+        "Tâches ménagères et bricolage"
+      ]
+    },
+    {
+      "it": "agosto",
+      "fr": "août",
+      "categories": [
+        "Mois et saisons"
+      ]
+    },
+    {
+      "it": "aiutare",
+      "fr": "aider",
+      "categories": [
+        "Actions relationnelles et de soutien"
+      ]
+    },
+    {
+      "it": "allergico",
+      "fr": "allergique",
+      "categories": [
+        "Maladies et symptômes"
+      ]
+    },
+    {
+      "it": "alto",
+      "fr": "grand, haut",
+      "categories": [
+        "Taille et dimensions"
+      ]
+    },
+    {
+      "it": "alzare",
+      "fr": "lever",
+      "categories": [
+        "Activités et routines quotidiennes"
+      ]
+    },
+    {
+      "it": "amare",
+      "fr": "aimer, adorer",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "amaro",
+      "fr": "amer",
+      "categories": [
+        "Condiments et épices"
+      ]
+    },
+    {
+      "it": "amichevole",
+      "fr": "aimable, gentil",
+      "categories": [
+        "Personnalité et caractère"
+      ]
+    },
+    {
+      "it": "annoiare",
+      "fr": "ennuyer",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "annoiato",
+      "fr": "qui s'ennuie",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "annotare",
+      "fr": "noter, prendre note",
+      "categories": [
+        "Communication écrite"
+      ]
+    },
+    {
+      "it": "annusare",
+      "fr": "sentir, renifler",
+      "categories": [
+        "Sens et perception"
+      ]
+    },
+    {
+      "it": "antico",
+      "fr": "ancien",
+      "categories": [
+        "États et conditions physiques"
+      ]
+    },
+    {
+      "it": "aperto",
+      "fr": "ouvert",
+      "categories": [
+        "États et conditions physiques"
+      ]
+    },
+    {
+      "it": "applicare",
+      "fr": "appliquer",
+      "categories": [
+        "Actions des mains et des bras"
+      ]
+    },
+    {
+      "it": "approfittare",
+      "fr": "profiter",
+      "categories": [
+        "Autogestion et décisions"
+      ]
+    },
+    {
+      "it": "aprile",
+      "fr": "avril",
+      "categories": [
+        "Mois et saisons"
+      ]
+    },
+    {
+      "it": "aprire",
+      "fr": "ouvrir",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "arrabbiato",
+      "fr": "fâché, en colère",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "arrestare",
+      "fr": "arrêter",
+      "categories": [
+        "Actions interactives et sociales",
+        "Crime et châtiment"
+      ]
+    },
+    {
+      "it": "asciugare",
+      "fr": "sécher",
+      "categories": [
+        "États et conditions physiques"
+      ]
+    },
+    {
+      "it": "ascoltare",
+      "fr": "écouter",
+      "categories": [
+        "Sens et perception"
+      ]
+    },
+    {
+      "it": "aspettare",
+      "fr": "attendre",
+      "categories": [
+        "Périodes de temps"
+      ]
+    },
+    {
+      "it": "assaggiare",
+      "fr": "goûter",
+      "categories": [
+        "Sens et perception"
+      ]
+    },
+    {
+      "it": "attaccare",
+      "fr": "fixer",
+      "categories": [
+        "Manipulation et placement d'objets"
+      ]
+    },
+    {
+      "it": "attento",
+      "fr": "prudent, attentif, soigneux",
+      "categories": [
+        "Perception et attention"
+      ]
+    },
+    {
+      "it": "attrarre",
+      "fr": "attirer",
+      "categories": [
+        "Actions relationnelles et de soutien"
+      ]
+    },
+    {
+      "it": "attraversare",
+      "fr": "traverser",
+      "categories": [
+        "Locomotion et mouvement de base"
+      ]
+    },
+    {
+      "it": "attuale",
+      "fr": "actuel",
+      "categories": [
+        "Périodes de temps"
+      ]
+    },
+    {
+      "it": "avanzare",
+      "fr": "avancer",
+      "categories": [
+        "Locomotion et mouvement de base"
+      ]
+    },
+    {
+      "it": "avventuroso",
+      "fr": "aventureux",
+      "categories": [
+        "Personnalité et caractère"
+      ]
+    },
+    {
+      "it": "avvicinare",
+      "fr": "rapprocher",
+      "categories": [
+        "Manipulation et placement d'objets"
+      ]
+    },
+    {
+      "it": "avvisare",
+      "fr": "prévenir",
+      "categories": [
+        "Communication verbale"
+      ]
+    },
+    {
+      "it": "baciare",
+      "fr": "embrasser",
+      "categories": [
+        "Actions interactives et sociales"
+      ]
+    },
+    {
+      "it": "bagnare",
+      "fr": "mouiller",
+      "categories": [
+        "Manipulation et placement d'objets"
+      ]
+    },
+    {
+      "it": "ballare",
+      "fr": "danser",
+      "categories": [
+        "Activités physiques complexes",
+        "Théâtre et arts du spectacle"
+      ]
+    },
+    {
+      "it": "basso",
+      "fr": "bas",
+      "categories": [
+        "Sens et perception"
+      ]
+    },
+    {
+      "it": "basso",
+      "fr": "bas, petit",
+      "categories": [
+        "Taille et dimensions"
+      ]
+    },
+    {
+      "it": "bello",
+      "fr": "beau, joli",
+      "categories": [
+        "L'apparence physique"
+      ]
+    },
+    {
+      "it": "bere",
+      "fr": "boire",
+      "categories": [
+        "Boissons"
+      ]
+    },
+    {
+      "it": "bianco",
+      "fr": "blanc",
+      "categories": [
+        "Les couleurs"
+      ]
+    },
+    {
+      "it": "biondo",
+      "fr": "blond",
+      "categories": [
+        "L'apparence physique"
+      ]
+    },
+    {
+      "it": "bollire",
+      "fr": "cuire, bouillir",
+      "categories": [
+        "Cuisine et préparation des aliments"
+      ]
+    },
+    {
+      "it": "breve",
+      "fr": "bref",
+      "categories": [
+        "Périodes de temps"
+      ]
+    },
+    {
+      "it": "brillante",
+      "fr": "brillant",
+      "categories": [
+        "Propriétés visuelles"
+      ]
+    },
+    {
+      "it": "bruno",
+      "fr": "brun",
+      "categories": [
+        "L'apparence physique"
+      ]
+    },
+    {
+      "it": "buono",
+      "fr": "aimable, gentil",
+      "categories": [
+        "Personnalité et caractère"
+      ]
+    },
+    {
+      "it": "cadere",
+      "fr": "tomber",
+      "categories": [
+        "Locomotion et mouvement de base"
+      ]
+    },
+    {
+      "it": "calcolare",
+      "fr": "calculer",
+      "categories": [
+        "Opérations et symboles de base"
+      ]
+    },
+    {
+      "it": "calmare",
+      "fr": "calmer",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "cambiare",
+      "fr": "changer",
+      "categories": [
+        "Manipulation et placement d'objets"
+      ]
+    },
+    {
+      "it": "cambiare",
+      "fr": "changer, modifier",
+      "categories": [
+        "Manipulation et placement d'objets"
+      ]
+    },
+    {
+      "it": "camminare",
+      "fr": "marcher",
+      "categories": [
+        "Locomotion et mouvement de base"
+      ]
+    },
+    {
+      "it": "cantare",
+      "fr": "chanter",
+      "categories": [
+        "Musique"
+      ]
+    },
+    {
+      "it": "capire",
+      "fr": "comprendre",
+      "categories": [
+        "Processus mentaux et cognition"
+      ]
+    },
+    {
+      "it": "caricare",
+      "fr": "charger",
+      "categories": [
+        "Ordinateurs et internet",
+        "Conduite et véhicules"
+      ]
+    },
+    {
+      "it": "caro",
+      "fr": "cher",
+      "categories": [
+        "Au supermarché"
+      ]
+    },
+    {
+      "it": "celebrare",
+      "fr": "célébrer, fêter",
+      "categories": [
+        "Fêtes et célébrations"
+      ]
+    },
+    {
+      "it": "cenare",
+      "fr": "dîner",
+      "categories": [
+        "Plats et repas"
+      ]
+    },
+    {
+      "it": "cento",
+      "fr": "100",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "cercare",
+      "fr": "chercher, rechercher",
+      "categories": [
+        "Perception et attention"
+      ]
+    },
+    {
+      "it": "certo",
+      "fr": "certain",
+      "categories": [
+        "Personnalité et caractère"
+      ]
+    },
+    {
+      "it": "chiacchierare",
+      "fr": "bavarder",
+      "categories": [
+        "Communication verbale"
+      ]
+    },
+    {
+      "it": "chiamare",
+      "fr": "appeler, téléphoner",
+      "categories": [
+        "Le téléphone"
+      ]
+    },
+    {
+      "it": "chiaro",
+      "fr": "clair",
+      "categories": [
+        "Concepts généraux de communication",
+        "Les couleurs"
+      ]
+    },
+    {
+      "it": "chiudere",
+      "fr": "fermer",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "chiuso",
+      "fr": "fermé",
+      "categories": [
+        "États et conditions physiques"
+      ]
+    },
+    {
+      "it": "cinquanta",
+      "fr": "50",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "cinque",
+      "fr": "5",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "cinquecento",
+      "fr": "500",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "classico",
+      "fr": "classique",
+      "categories": [
+        "Musique"
+      ]
+    },
+    {
+      "it": "collegare",
+      "fr": "assembler",
+      "categories": [
+        "Manipulation et placement d'objets"
+      ]
+    },
+    {
+      "it": "collezionare",
+      "fr": "collectionner",
+      "categories": [
+        "Loisirs et jeux"
+      ]
+    },
+    {
+      "it": "commentare",
+      "fr": "commenter",
+      "categories": [
+        "Communication verbale"
+      ]
+    },
+    {
+      "it": "competere",
+      "fr": "rivaliser, concourir",
+      "categories": [
+        "Activités physiques complexes",
+        "Événements sportifs"
+      ]
+    },
+    {
+      "it": "complicato",
+      "fr": "compliqué",
+      "categories": [
+        "Personnalité et caractère"
+      ]
+    },
+    {
+      "it": "comprare",
+      "fr": "acheter",
+      "categories": [
+        "Au supermarché"
+      ]
+    },
+    {
+      "it": "concentrato",
+      "fr": "concentré",
+      "categories": [
+        "Processus mentaux et cognition",
+        "Perception et attention"
+      ]
+    },
+    {
+      "it": "concordare",
+      "fr": "être d'accord",
+      "categories": [
+        "Interaction sociale et courtoisie"
+      ]
+    },
+    {
+      "it": "confuso",
+      "fr": "perdu",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "contare",
+      "fr": "compter",
+      "categories": [
+        "Opérations et symboles de base"
+      ]
+    },
+    {
+      "it": "contento",
+      "fr": "content",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "copiare",
+      "fr": "copier",
+      "categories": [
+        "Communication écrite"
+      ]
+    },
+    {
+      "it": "coprire",
+      "fr": "couvrir, recouvrir",
+      "categories": [
+        "Manipulation et placement d'objets"
+      ]
+    },
+    {
+      "it": "correre",
+      "fr": "courir",
+      "categories": [
+        "Locomotion et mouvement de base"
+      ]
+    },
+    {
+      "it": "corretto",
+      "fr": "correct",
+      "categories": [
+        "Processus d'étude"
+      ]
+    },
+    {
+      "it": "corto",
+      "fr": "court",
+      "categories": [
+        "Taille et dimensions"
+      ]
+    },
+    {
+      "it": "cosmopolita",
+      "fr": "cosmopolite",
+      "categories": [
+        "Concepts urbains et gouvernance"
+      ]
+    },
+    {
+      "it": "costruire",
+      "fr": "construire",
+      "categories": [
+        "Manipulation et placement d'objets"
+      ]
+    },
+    {
+      "it": "creativo",
+      "fr": "créatif",
+      "categories": [
+        "Personnalité et caractère"
+      ]
+    },
+    {
+      "it": "credere",
+      "fr": "croire",
+      "categories": [
+        "Processus mentaux et cognition"
+      ]
+    },
+    {
+      "it": "crescere",
+      "fr": "grandir",
+      "categories": [
+        "Étapes de la vie et âge"
+      ]
+    },
+    {
+      "it": "critico",
+      "fr": "critique",
+      "categories": [
+        "Personnalité et caractère"
+      ]
+    },
+    {
+      "it": "cucinare",
+      "fr": "cuire, cuisiner, préparer",
+      "categories": [
+        "Cuisine et préparation des aliments"
+      ]
+    },
+    {
+      "it": "cucire",
+      "fr": "coudre",
+      "categories": [
+        "Manipulation et placement d'objets"
+      ]
+    },
+    {
+      "it": "cuocere",
+      "fr": "cuire, cuisiner",
+      "categories": [
+        "Cuisine et préparation des aliments"
+      ]
+    },
+    {
+      "it": "curare",
+      "fr": "guérir",
+      "categories": [
+        "Hôpital et clinique"
+      ]
+    },
+    {
+      "it": "curare",
+      "fr": "prendre soin",
+      "categories": [
+        "Actions relationnelles et de soutien"
+      ]
+    },
+    {
+      "it": "curioso",
+      "fr": "curieux",
+      "categories": [
+        "Personnalité et caractère"
+      ]
+    },
+    {
+      "it": "decidere",
+      "fr": "décider",
+      "categories": [
+        "Autogestion et décisions"
+      ]
+    },
+    {
+      "it": "decimo",
+      "fr": "dixième",
+      "categories": [
+        "Nombres ordinaux"
+      ]
+    },
+    {
+      "it": "decorare",
+      "fr": "décorer",
+      "categories": [
+        "Tâches ménagères et bricolage"
+      ]
+    },
+    {
+      "it": "delizioso",
+      "fr": "délicieux",
+      "categories": [
+        "Condiments et épices"
+      ]
+    },
+    {
+      "it": "depresso",
+      "fr": "déprimé",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "descrivere",
+      "fr": "décrire",
+      "categories": [
+        "Communication verbale"
+      ]
+    },
+    {
+      "it": "dicembre",
+      "fr": "décembre",
+      "categories": [
+        "Mois et saisons"
+      ]
+    },
+    {
+      "it": "diciannove",
+      "fr": "19",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "diciassette",
+      "fr": "17",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "diciotto",
+      "fr": "18",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "dieci",
+      "fr": "10",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "difficile",
+      "fr": "difficile",
+      "categories": [
+        "Personnalité et caractère"
+      ]
+    },
+    {
+      "it": "dimagrire",
+      "fr": "maigrir",
+      "categories": [
+        "Santé et fonctions corporelles"
+      ]
+    },
+    {
+      "it": "dimenticare",
+      "fr": "oublier",
+      "categories": [
+        "Processus mentaux et cognition"
+      ]
+    },
+    {
+      "it": "dipingere",
+      "fr": "peindre",
+      "categories": [
+        "Beaux-arts et musées"
+      ]
+    },
+    {
+      "it": "dire",
+      "fr": "dire, conter, raconter",
+      "categories": [
+        "Communication verbale"
+      ]
+    },
+    {
+      "it": "discutere",
+      "fr": "discuter",
+      "categories": [
+        "Concepts généraux de communication"
+      ]
+    },
+    {
+      "it": "disegnare",
+      "fr": "dessiner",
+      "categories": [
+        "Beaux-arts et musées"
+      ]
+    },
+    {
+      "it": "disegnare",
+      "fr": "dessiner, concevoir",
+      "categories": [
+        "Professions techniques et d'ingénierie"
+      ]
+    },
+    {
+      "it": "dispiaciuto",
+      "fr": "désolé, qui regrette",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "distrarre",
+      "fr": "distraire",
+      "categories": [
+        "Perception et attention"
+      ]
+    },
+    {
+      "it": "diventare",
+      "fr": "devenir",
+      "categories": [
+        "Étapes de la vie et âge"
+      ]
+    },
+    {
+      "it": "diverso",
+      "fr": "différent",
+      "categories": [
+        "Langue et linguistique"
+      ]
+    },
+    {
+      "it": "divertente",
+      "fr": "amusant, drôle",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "divertire",
+      "fr": "divertir",
+      "categories": [
+        "Théâtre et arts du spectacle"
+      ]
+    },
+    {
+      "it": "dividere",
+      "fr": "diviser",
+      "categories": [
+        "Opérations et symboles de base"
+      ]
+    },
+    {
+      "it": "divorziato",
+      "fr": "divorcé",
+      "categories": [
+        "Famille et relations",
+        "Les données personnelles"
+      ]
+    },
+    {
+      "it": "docile",
+      "fr": "docile",
+      "categories": [
+        "Concepts et caractéristiques"
+      ]
+    },
+    {
+      "it": "dodici",
+      "fr": "12",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "dolce",
+      "fr": "sucré",
+      "categories": [
+        "Condiments et épices"
+      ]
+    },
+    {
+      "it": "domandare",
+      "fr": "demander",
+      "categories": [
+        "Concepts généraux de communication"
+      ]
+    },
+    {
+      "it": "dormire",
+      "fr": "dormir",
+      "categories": [
+        "Activités et routines quotidiennes"
+      ]
+    },
+    {
+      "it": "due",
+      "fr": "2",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "duecento",
+      "fr": "200",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "duro",
+      "fr": "dur",
+      "categories": [
+        "États et conditions physiques",
+        "Texture et surface"
+      ]
+    },
+    {
+      "it": "economico",
+      "fr": "bon marché, pas cher",
+      "categories": [
+        "Au supermarché"
+      ]
+    },
+    {
+      "it": "educato",
+      "fr": "poli",
+      "categories": [
+        "Étiquette et conduite",
+        "Interaction sociale et courtoisie"
+      ]
+    },
+    {
+      "it": "egoista",
+      "fr": "égoïste",
+      "categories": [
+        "Personnalité et caractère"
+      ]
+    },
+    {
+      "it": "elettronico",
+      "fr": "électronique",
+      "categories": [
+        "Ordinateurs et internet"
+      ]
+    },
+    {
+      "it": "emozionato",
+      "fr": "enthousiaste, excité",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "entrare",
+      "fr": "entrer",
+      "categories": [
+        "Locomotion et mouvement de base"
+      ]
+    },
+    {
+      "it": "entusiasta",
+      "fr": "enthousiaste",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "esaurito",
+      "fr": "épuisé",
+      "categories": [
+        "Événements sportifs"
+      ]
+    },
+    {
+      "it": "esplorare",
+      "fr": "explorer",
+      "categories": [
+        "Tourisme et visites"
+      ]
+    },
+    {
+      "it": "esprimere",
+      "fr": "exprimer",
+      "categories": [
+        "Communication verbale"
+      ]
+    },
+    {
+      "it": "estroverso",
+      "fr": "extraverti",
+      "categories": [
+        "Personnalité et caractère"
+      ]
+    },
+    {
+      "it": "evitare",
+      "fr": "éviter",
+      "categories": [
+        "Autogestion et décisions"
+      ]
+    },
+    {
+      "it": "facile",
+      "fr": "facile",
+      "categories": [
+        "Concepts généraux de communication"
+      ]
+    },
+    {
+      "it": "falso",
+      "fr": "faux, erroné",
+      "categories": [
+        "Concepts généraux de communication"
+      ]
+    },
+    {
+      "it": "familiare",
+      "fr": "familier",
+      "categories": [
+        "Perception et attention"
+      ]
+    },
+    {
+      "it": "famoso",
+      "fr": "célèbre",
+      "categories": [
+        "Les médias (presse, TV et radio)"
+      ]
+    },
+    {
+      "it": "fantastico",
+      "fr": "fantastique",
+      "categories": [
+        "Personnalité et caractère"
+      ]
+    },
+    {
+      "it": "febbraio",
+      "fr": "février",
+      "categories": [
+        "Mois et saisons"
+      ]
+    },
+    {
+      "it": "felice",
+      "fr": "heureux",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "fermare",
+      "fr": "s'arrêter",
+      "categories": [
+        "Locomotion et mouvement de base"
+      ]
+    },
+    {
+      "it": "festeggiare",
+      "fr": "célébrer, fêter",
+      "categories": [
+        "Fêtes et célébrations"
+      ]
+    },
+    {
+      "it": "finire",
+      "fr": "terminer, finir",
+      "categories": [
+        "Autogestion et décisions"
+      ]
+    },
+    {
+      "it": "forte",
+      "fr": "fort, bruyant",
+      "categories": [
+        "Sens et perception"
+      ]
+    },
+    {
+      "it": "frenetico",
+      "fr": "animé, fréquenté",
+      "categories": [
+        "Concepts urbains et gouvernance"
+      ]
+    },
+    {
+      "it": "fresco",
+      "fr": "frais",
+      "categories": [
+        "États et conditions physiques"
+      ]
+    },
+    {
+      "it": "friggere",
+      "fr": "frire",
+      "categories": [
+        "Cuisine et préparation des aliments"
+      ]
+    },
+    {
+      "it": "fuggire",
+      "fr": "fuir, s'échapper",
+      "categories": [
+        "Locomotion et mouvement de base"
+      ]
+    },
+    {
+      "it": "furioso",
+      "fr": "furieux",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "gennaio",
+      "fr": "janvier",
+      "categories": [
+        "Mois et saisons"
+      ]
+    },
+    {
+      "it": "gentile",
+      "fr": "aimable, gentil",
+      "categories": [
+        "Personnalité et caractère"
+      ]
+    },
+    {
+      "it": "giallo",
+      "fr": "jaune",
+      "categories": [
+        "Les couleurs"
+      ]
+    },
+    {
+      "it": "giocare",
+      "fr": "jouer",
+      "categories": [
+        "Loisirs et jeux"
+      ]
+    },
+    {
+      "it": "giovane",
+      "fr": "jeune",
+      "categories": [
+        "Étapes de la vie et âge"
+      ]
+    },
+    {
+      "it": "giugno",
+      "fr": "juin",
+      "categories": [
+        "Mois et saisons"
+      ]
+    },
+    {
+      "it": "gli auricolari",
+      "fr": "écouteurs",
+      "categories": [
+        "Le téléphone"
+      ]
+    },
+    {
+      "it": "gli occhiali",
+      "fr": "lunettes",
+      "categories": [
+        "Accessoires"
+      ]
+    },
+    {
+      "it": "gli scacchi",
+      "fr": "échecs",
+      "categories": [
+        "Loisirs et jeux"
+      ]
+    },
+    {
+      "it": "gli spaghetti",
+      "fr": "spaghettis",
+      "categories": [
+        "Plats et repas",
+        "Produits laitiers et céréales"
+      ]
+    },
+    {
+      "it": "gli spinaci",
+      "fr": "épinards",
+      "categories": [
+        "Légumes"
+      ]
+    },
+    {
+      "it": "godere",
+      "fr": "apprécier, profiter, jouir, s'amuser",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "gonfio",
+      "fr": "gonflé",
+      "categories": [
+        "Maladies et symptômes"
+      ]
+    },
+    {
+      "it": "grande",
+      "fr": "grand, gros",
+      "categories": [
+        "Taille et dimensions"
+      ]
+    },
+    {
+      "it": "grasso",
+      "fr": "gros",
+      "categories": [
+        "L'apparence physique"
+      ]
+    },
+    {
+      "it": "grattugiare",
+      "fr": "râper",
+      "categories": [
+        "Cuisine et préparation des aliments"
+      ]
+    },
+    {
+      "it": "guidare",
+      "fr": "conduire, rouler",
+      "categories": [
+        "Conduite et véhicules"
+      ]
+    },
+    {
+      "it": "guidare",
+      "fr": "guider",
+      "categories": [
+        "Navigation et directions"
+      ]
+    },
+    {
+      "it": "gustoso",
+      "fr": "savoureux",
+      "categories": [
+        "Condiments et épices"
+      ]
+    },
+    {
+      "it": "i capelli",
+      "fr": "cheveux",
+      "categories": [
+        "L'apparence physique",
+        "Parties du corps et anatomie"
+      ]
+    },
+    {
+      "it": "i compiti",
+      "fr": "devoirs",
+      "categories": [
+        "En classe"
+      ]
+    },
+    {
+      "it": "i cosmetici",
+      "fr": "cosmétiques",
+      "categories": [
+        "Salle de bain et articles de toilette"
+      ]
+    },
+    {
+      "it": "i jeans",
+      "fr": "jean",
+      "categories": [
+        "Vêtements"
+      ]
+    },
+    {
+      "it": "i mobili",
+      "fr": "meubles",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "i nipoti",
+      "fr": "petits-enfants",
+      "categories": [
+        "Famille et relations"
+      ]
+    },
+    {
+      "it": "i nonni",
+      "fr": "grands-parents",
+      "categories": [
+        "Famille et relations"
+      ]
+    },
+    {
+      "it": "i pantaloni",
+      "fr": "pantalon",
+      "categories": [
+        "Vêtements"
+      ]
+    },
+    {
+      "it": "i soldi",
+      "fr": "argent",
+      "categories": [
+        "Économie et finance"
+      ]
+    },
+    {
+      "it": "i vestiti",
+      "fr": "habits, vêtements",
+      "categories": [
+        "Vêtements"
+      ]
+    },
+    {
+      "it": "identico",
+      "fr": "identique",
+      "categories": [
+        "Propriétés visuelles"
+      ]
+    },
+    {
+      "it": "il bagno",
+      "fr": "salle de bain",
+      "categories": [
+        "Salle de bain et articles de toilette"
+      ]
+    },
+    {
+      "it": "il ballerino",
+      "fr": "danseur",
+      "categories": [
+        "Théâtre et arts du spectacle",
+        "Professions artistiques et du divertissement"
+      ]
+    },
+    {
+      "it": "il balletto",
+      "fr": "ballet",
+      "categories": [
+        "Théâtre et arts du spectacle"
+      ]
+    },
+    {
+      "it": "il balsamo",
+      "fr": "après-shampooing",
+      "categories": [
+        "Salle de bain et articles de toilette"
+      ]
+    },
+    {
+      "it": "il bambino",
+      "fr": "garçon",
+      "categories": [
+        "Étapes de la vie et âge"
+      ]
+    },
+    {
+      "it": "il banchiere",
+      "fr": "banquier",
+      "categories": [
+        "Professions commerciales et financières"
+      ]
+    },
+    {
+      "it": "il bar",
+      "fr": "café",
+      "categories": [
+        "Au restaurant"
+      ]
+    },
+    {
+      "it": "il barbiere",
+      "fr": "coiffeur pour hommes",
+      "categories": [
+        "Professions du service client",
+        "Magasins et boutiques"
+      ]
+    },
+    {
+      "it": "il baseball",
+      "fr": "baseball",
+      "categories": [
+        "Le sport"
+      ]
+    },
+    {
+      "it": "il bebè",
+      "fr": "bébé",
+      "categories": [
+        "Étapes de la vie et âge"
+      ]
+    },
+    {
+      "it": "il bicchiere",
+      "fr": "verre",
+      "categories": [
+        "Boissons"
+      ]
+    },
+    {
+      "it": "il biglietto",
+      "fr": "billet, ticket",
+      "categories": [
+        "Film et cinéma",
+        "Transports en commun (bus et trains)"
+      ]
+    },
+    {
+      "it": "il bikini",
+      "fr": "bikini",
+      "categories": [
+        "Vêtements"
+      ]
+    },
+    {
+      "it": "il biliardo",
+      "fr": "billard",
+      "categories": [
+        "Le sport",
+        "Loisirs et jeux"
+      ]
+    },
+    {
+      "it": "il biologo",
+      "fr": "biologiste",
+      "categories": [
+        "Professions éducatives et académiques"
+      ]
+    },
+    {
+      "it": "il biscotto",
+      "fr": "biscuit",
+      "categories": [
+        "Sucreries et desserts"
+      ]
+    },
+    {
+      "it": "il borsone",
+      "fr": "sac de sport",
+      "categories": [
+        "Le sport"
+      ]
+    },
+    {
+      "it": "il braccio",
+      "fr": "bras",
+      "categories": [
+        "Parties du corps et anatomie"
+      ]
+    },
+    {
+      "it": "il budino",
+      "fr": "pudding",
+      "categories": [
+        "Sucreries et desserts"
+      ]
+    },
+    {
+      "it": "il burro",
+      "fr": "beurre",
+      "categories": [
+        "Produits laitiers et céréales"
+      ]
+    },
+    {
+      "it": "il caffè",
+      "fr": "café",
+      "categories": [
+        "Boissons"
+      ]
+    },
+    {
+      "it": "il calcio",
+      "fr": "football",
+      "categories": [
+        "Le sport"
+      ]
+    },
+    {
+      "it": "il calendario",
+      "fr": "calendrier",
+      "categories": [
+        "Lieu de travail et responsabilités"
+      ]
+    },
+    {
+      "it": "il calzino",
+      "fr": "chaussette",
+      "categories": [
+        "Vêtements"
+      ]
+    },
+    {
+      "it": "il cambiamento",
+      "fr": "changement",
+      "categories": [
+        "Autogestion et décisions"
+      ]
+    },
+    {
+      "it": "il camino",
+      "fr": "cheminée",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "il campionato",
+      "fr": "championnat",
+      "categories": [
+        "Événements sportifs"
+      ]
+    },
+    {
+      "it": "il campus",
+      "fr": "campus",
+      "categories": [
+        "Étapes éducatives et établissements"
+      ]
+    },
+    {
+      "it": "il canale",
+      "fr": "chaîne",
+      "categories": [
+        "Les médias (presse, TV et radio)"
+      ]
+    },
+    {
+      "it": "il cane",
+      "fr": "chien",
+      "categories": [
+        "Animaux de compagnie"
+      ]
+    },
+    {
+      "it": "il cantante",
+      "fr": "chanteur",
+      "categories": [
+        "Musique",
+        "Professions artistiques et du divertissement"
+      ]
+    },
+    {
+      "it": "il capitano",
+      "fr": "capitaine",
+      "categories": [
+        "Professions sportives et athlétiques"
+      ]
+    },
+    {
+      "it": "il capitolo",
+      "fr": "chapitre",
+      "categories": [
+        "Littérature"
+      ]
+    },
+    {
+      "it": "il capo",
+      "fr": "patron, chef",
+      "categories": [
+        "Professions commerciales et financières"
+      ]
+    },
+    {
+      "it": "il capolavoro",
+      "fr": "chef d'œuvre",
+      "categories": [
+        "Beaux-arts et musées"
+      ]
+    },
+    {
+      "it": "il cappello",
+      "fr": "chapeau, bonnet",
+      "categories": [
+        "Accessoires"
+      ]
+    },
+    {
+      "it": "il cappotto",
+      "fr": "manteau",
+      "categories": [
+        "Vêtements"
+      ]
+    },
+    {
+      "it": "il cappuccino",
+      "fr": "cappuccino",
+      "categories": [
+        "Boissons"
+      ]
+    },
+    {
+      "it": "il carpentiere",
+      "fr": "menuisier",
+      "categories": [
+        "Construction et métiers du bâtiment"
+      ]
+    },
+    {
+      "it": "il cartone",
+      "fr": "carton, brique",
+      "categories": [
+        "Boissons"
+      ]
+    },
+    {
+      "it": "il casinò",
+      "fr": "casino",
+      "categories": [
+        "Loisirs et jeux"
+      ]
+    },
+    {
+      "it": "il cassetto",
+      "fr": "tiroir",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "il castello",
+      "fr": "château",
+      "categories": [
+        "Espaces et bâtiments publics"
+      ]
+    },
+    {
+      "it": "il cellulare",
+      "fr": "mobile, portable",
+      "categories": [
+        "Le téléphone"
+      ]
+    },
+    {
+      "it": "il centesimo",
+      "fr": "cent, centime",
+      "categories": [
+        "Économie et finance"
+      ]
+    },
+    {
+      "it": "il centro",
+      "fr": "centre-ville",
+      "categories": [
+        "Concepts urbains et gouvernance"
+      ]
+    },
+    {
+      "it": "il centro commerciale",
+      "fr": "centre commercial",
+      "categories": [
+        "Magasins et boutiques"
+      ]
+    },
+    {
+      "it": "il cestino",
+      "fr": "corbeille",
+      "categories": [
+        "En classe"
+      ]
+    },
+    {
+      "it": "il chilo",
+      "fr": "kilo",
+      "categories": [
+        "Mesures et quantités"
+      ]
+    },
+    {
+      "it": "il chilogrammo",
+      "fr": "kilo",
+      "categories": [
+        "Mesures et quantités"
+      ]
+    },
+    {
+      "it": "il chilometro",
+      "fr": "kilomètre",
+      "categories": [
+        "Mesures et quantités"
+      ]
+    },
+    {
+      "it": "il chiosco",
+      "fr": "kiosque",
+      "categories": [
+        "Magasins et boutiques"
+      ]
+    },
+    {
+      "it": "il cibo",
+      "fr": "plats, nourriture, aliment",
+      "categories": [
+        "Plats et repas"
+      ]
+    },
+    {
+      "it": "il cinema",
+      "fr": "cinéma",
+      "categories": [
+        "Film et cinéma"
+      ]
+    },
+    {
+      "it": "il cioccolatino",
+      "fr": "chocolat (pièce)",
+      "categories": [
+        "Sucreries et desserts"
+      ]
+    },
+    {
+      "it": "il cioccolato",
+      "fr": "chocolat",
+      "categories": [
+        "Sucreries et desserts"
+      ]
+    },
+    {
+      "it": "il cliente",
+      "fr": "client",
+      "categories": [
+        "Affaires et commerce"
+      ]
+    },
+    {
+      "it": "il cognome",
+      "fr": "nom de famille",
+      "categories": [
+        "Les données personnelles"
+      ]
+    },
+    {
+      "it": "il collezionista",
+      "fr": "collectionneur",
+      "categories": [
+        "Loisirs et jeux"
+      ]
+    },
+    {
+      "it": "il collo",
+      "fr": "cou",
+      "categories": [
+        "Parties du corps et anatomie"
+      ]
+    },
+    {
+      "it": "il colloquio",
+      "fr": "entretien d'embauche",
+      "categories": [
+        "Recherche d'emploi et carrière"
+      ]
+    },
+    {
+      "it": "il coltello",
+      "fr": "couteau",
+      "categories": [
+        "Cuisine et préparation des aliments"
+      ]
+    },
+    {
+      "it": "il commesso",
+      "fr": "vendeur",
+      "categories": [
+        "Professions du service client"
+      ]
+    },
+    {
+      "it": "il compagno",
+      "fr": "camarade (homme)",
+      "categories": [
+        "Famille et relations"
+      ]
+    },
+    {
+      "it": "il compagno",
+      "fr": "conjoint",
+      "categories": [
+        "Famille et relations"
+      ]
+    },
+    {
+      "it": "il compagno di scuola",
+      "fr": "camarade de classe",
+      "categories": [
+        "Étapes éducatives et établissements"
+      ]
+    },
+    {
+      "it": "il compasso",
+      "fr": "compas",
+      "categories": [
+        "En classe"
+      ]
+    },
+    {
+      "it": "il compleanno",
+      "fr": "anniversaire",
+      "categories": [
+        "Fêtes et célébrations"
+      ]
+    },
+    {
+      "it": "il completo",
+      "fr": "costume",
+      "categories": [
+        "Vêtements"
+      ]
+    },
+    {
+      "it": "il compositore",
+      "fr": "compositeur",
+      "categories": [
+        "Musique",
+        "Professions artistiques et du divertissement"
+      ]
+    },
+    {
+      "it": "il compratore",
+      "fr": "acheteur",
+      "categories": [
+        "Au supermarché"
+      ]
+    },
+    {
+      "it": "il computer",
+      "fr": "ordinateur",
+      "categories": [
+        "Ordinateurs et internet"
+      ]
+    },
+    {
+      "it": "il comune",
+      "fr": "mairie",
+      "categories": [
+        "Espaces et bâtiments publics"
+      ]
+    },
+    {
+      "it": "il concerto",
+      "fr": "concert",
+      "categories": [
+        "Musique"
+      ]
+    },
+    {
+      "it": "il concorso",
+      "fr": "concours",
+      "categories": [
+        "Événements sportifs"
+      ]
+    },
+    {
+      "it": "il condominio",
+      "fr": "immeuble (en copropriété)",
+      "categories": [
+        "Choisir une maison (recherche de logement)"
+      ]
+    },
+    {
+      "it": "il conoscente",
+      "fr": "connaissance",
+      "categories": [
+        "Famille et relations"
+      ]
+    },
+    {
+      "it": "il conto",
+      "fr": "addition",
+      "categories": [
+        "Au supermarché"
+      ]
+    },
+    {
+      "it": "il contratto",
+      "fr": "contrat",
+      "categories": [
+        "Affaires et commerce"
+      ]
+    },
+    {
+      "it": "il coro",
+      "fr": "chœur, chorale",
+      "categories": [
+        "Musique"
+      ]
+    },
+    {
+      "it": "il corpo",
+      "fr": "corps",
+      "categories": [
+        "Parties du corps et anatomie"
+      ]
+    },
+    {
+      "it": "il corridore",
+      "fr": "coureur",
+      "categories": [
+        "Le sport",
+        "Professions sportives et athlétiques"
+      ]
+    },
+    {
+      "it": "il corso",
+      "fr": "cours",
+      "categories": [
+        "Étapes éducatives et établissements"
+      ]
+    },
+    {
+      "it": "il cotone",
+      "fr": "coton",
+      "categories": [
+        "Matériaux"
+      ]
+    },
+    {
+      "it": "il cristallo",
+      "fr": "cristal",
+      "categories": [
+        "Matériaux"
+      ]
+    },
+    {
+      "it": "il cucchiaio",
+      "fr": "cuillère",
+      "categories": [
+        "Cuisine et préparation des aliments"
+      ]
+    },
+    {
+      "it": "il cugino",
+      "fr": "cousin",
+      "categories": [
+        "Famille et relations"
+      ]
+    },
+    {
+      "it": "il cuoco",
+      "fr": "cuisinier",
+      "categories": [
+        "Professions du service client"
+      ]
+    },
+    {
+      "it": "il cuoio",
+      "fr": "cuir",
+      "categories": [
+        "Matériaux"
+      ]
+    },
+    {
+      "it": "il cuore",
+      "fr": "cœur",
+      "categories": [
+        "Parties du corps et anatomie"
+      ]
+    },
+    {
+      "it": "il cuscino",
+      "fr": "oreiller, coussin",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "il custode",
+      "fr": "gardien",
+      "categories": [
+        "Professions de services généraux"
+      ]
+    },
+    {
+      "it": "il delfino",
+      "fr": "dauphin",
+      "categories": [
+        "Animaux aquatiques"
+      ]
+    },
+    {
+      "it": "il designer",
+      "fr": "designer",
+      "categories": [
+        "Professions artistiques et du divertissement"
+      ]
+    },
+    {
+      "it": "il destinatario",
+      "fr": "destinataire",
+      "categories": [
+        "Courrier et services postaux"
+      ]
+    },
+    {
+      "it": "il detective",
+      "fr": "inspecteur, détective",
+      "categories": [
+        "Professions du service public et de la sécurité"
+      ]
+    },
+    {
+      "it": "il dettaglio",
+      "fr": "détail",
+      "categories": [
+        "Concepts généraux de communication"
+      ]
+    },
+    {
+      "it": "il dibattito",
+      "fr": "débat",
+      "categories": [
+        "Concepts généraux de communication"
+      ]
+    },
+    {
+      "it": "il dipinto",
+      "fr": "peinture",
+      "categories": [
+        "Beaux-arts et musées"
+      ]
+    },
+    {
+      "it": "il direttore",
+      "fr": "directeur",
+      "categories": [
+        "Professions artistiques et du divertissement"
+      ]
+    },
+    {
+      "it": "il direttore d'orchestra",
+      "fr": "chef d'orchestre",
+      "categories": [
+        "Musique",
+        "Professions artistiques et du divertissement"
+      ]
+    },
+    {
+      "it": "il disegno",
+      "fr": "création, motif, dessin",
+      "categories": [
+        "Beaux-arts et musées"
+      ]
+    },
+    {
+      "it": "il disegno",
+      "fr": "dessin",
+      "categories": [
+        "Beaux-arts et musées"
+      ]
+    },
+    {
+      "it": "il disoccupato",
+      "fr": "chômeur",
+      "categories": [
+        "Recherche d'emploi et carrière"
+      ]
+    },
+    {
+      "it": "il divano",
+      "fr": "sofa, canapé",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "il dizionario",
+      "fr": "dictionnaire",
+      "categories": [
+        "Communication écrite"
+      ]
+    },
+    {
+      "it": "il dolce",
+      "fr": "dessert",
+      "categories": [
+        "Sucreries et desserts"
+      ]
+    },
+    {
+      "it": "il dollaro",
+      "fr": "dollar",
+      "categories": [
+        "Économie et finance"
+      ]
+    },
+    {
+      "it": "il dolore",
+      "fr": "douleur",
+      "categories": [
+        "Maladies et symptômes"
+      ]
+    },
+    {
+      "it": "il dormitorio",
+      "fr": "résidence universitaire",
+      "categories": [
+        "Choisir une maison (recherche de logement)"
+      ]
+    },
+    {
+      "it": "il dottore",
+      "fr": "docteur, médecin",
+      "categories": [
+        "Services personnels et de santé",
+        "Hôpital et clinique"
+      ]
+    },
+    {
+      "it": "il farmaco",
+      "fr": "médicament",
+      "categories": [
+        "Pharmacie et médicaments"
+      ]
+    },
+    {
+      "it": "il faro",
+      "fr": "phare",
+      "categories": [
+        "Espaces et bâtiments publics"
+      ]
+    },
+    {
+      "it": "il ferro",
+      "fr": "fer",
+      "categories": [
+        "Matériaux"
+      ]
+    },
+    {
+      "it": "il figlio",
+      "fr": "fils",
+      "categories": [
+        "Famille et relations"
+      ]
+    },
+    {
+      "it": "il film",
+      "fr": "film",
+      "categories": [
+        "Film et cinéma"
+      ]
+    },
+    {
+      "it": "il filo",
+      "fr": "fil",
+      "categories": [
+        "Matériaux"
+      ]
+    },
+    {
+      "it": "il fine settimana",
+      "fr": "week-end",
+      "categories": [
+        "Jours de la semaine"
+      ]
+    },
+    {
+      "it": "il fiore",
+      "fr": "fleur",
+      "categories": [
+        "Plantes et arbres"
+      ]
+    },
+    {
+      "it": "il fiume",
+      "fr": "rivière, fleuve",
+      "categories": [
+        "Reliefs et paysages"
+      ]
+    },
+    {
+      "it": "il flamenco",
+      "fr": "flamenco",
+      "categories": [
+        "Musique"
+      ]
+    },
+    {
+      "it": "il foglio",
+      "fr": "feuille",
+      "categories": [
+        "Communication écrite",
+        "En classe"
+      ]
+    },
+    {
+      "it": "il formaggio",
+      "fr": "fromage",
+      "categories": [
+        "Produits laitiers et céréales"
+      ]
+    },
+    {
+      "it": "il forno",
+      "fr": "four",
+      "categories": [
+        "Cuisine et préparation des aliments"
+      ]
+    },
+    {
+      "it": "il fotografo",
+      "fr": "photographe",
+      "categories": [
+        "Photographie",
+        "Professions des médias et de la communication"
+      ]
+    },
+    {
+      "it": "il francobollo",
+      "fr": "timbre",
+      "categories": [
+        "Courrier et services postaux"
+      ]
+    },
+    {
+      "it": "il fratello",
+      "fr": "frère",
+      "categories": [
+        "Famille et relations"
+      ]
+    },
+    {
+      "it": "il frigo",
+      "fr": "frigidaire, réfrigérateur",
+      "categories": [
+        "Cuisine et préparation des aliments"
+      ]
+    },
+    {
+      "it": "il frullato",
+      "fr": "milk-shake; smoothie",
+      "categories": [
+        "Boissons"
+      ]
+    },
+    {
+      "it": "il fruttivendolo",
+      "fr": "vendeur de fruits",
+      "categories": [
+        "Professions du service client"
+      ]
+    },
+    {
+      "it": "il furgone",
+      "fr": "camionnette",
+      "categories": [
+        "Conduite et véhicules"
+      ]
+    },
+    {
+      "it": "il gate",
+      "fr": "porte",
+      "categories": [
+        "Voyages aériens et aéroports"
+      ]
+    },
+    {
+      "it": "il gatto",
+      "fr": "chat",
+      "categories": [
+        "Animaux de compagnie"
+      ]
+    },
+    {
+      "it": "il gelato",
+      "fr": "glace",
+      "categories": [
+        "Sucreries et desserts"
+      ]
+    },
+    {
+      "it": "il genio",
+      "fr": "génie",
+      "categories": [
+        "Personnalité et caractère"
+      ]
+    },
+    {
+      "it": "il gesso",
+      "fr": "craie",
+      "categories": [
+        "En classe"
+      ]
+    },
+    {
+      "it": "il giardiniere",
+      "fr": "jardinier",
+      "categories": [
+        "Travailleurs agricoles"
+      ]
+    },
+    {
+      "it": "il giardino",
+      "fr": "jardin",
+      "categories": [
+        "Jardinage et agriculture"
+      ]
+    },
+    {
+      "it": "il gilet",
+      "fr": "gilet",
+      "categories": [
+        "Vêtements"
+      ]
+    },
+    {
+      "it": "il ginocchio",
+      "fr": "genou",
+      "categories": [
+        "Parties du corps et anatomie"
+      ]
+    },
+    {
+      "it": "il giocattolo",
+      "fr": "jouet",
+      "categories": [
+        "Loisirs et jeux"
+      ]
+    },
+    {
+      "it": "il gioco",
+      "fr": "jeu",
+      "categories": [
+        "Loisirs et jeux"
+      ]
+    },
+    {
+      "it": "il giornale",
+      "fr": "journal",
+      "categories": [
+        "Les médias (presse, TV et radio)"
+      ]
+    },
+    {
+      "it": "il giornalista",
+      "fr": "journaliste",
+      "categories": [
+        "Les médias (presse, TV et radio)",
+        "Professions des médias et de la communication"
+      ]
+    },
+    {
+      "it": "il giorno",
+      "fr": "jour",
+      "categories": [
+        "Périodes de temps"
+      ]
+    },
+    {
+      "it": "il giovedì",
+      "fr": "jeudi",
+      "categories": [
+        "Jours de la semaine"
+      ]
+    },
+    {
+      "it": "il giudice",
+      "fr": "juge",
+      "categories": [
+        "Droit et justice"
+      ]
+    },
+    {
+      "it": "il grammo",
+      "fr": "gramme",
+      "categories": [
+        "Mesures et quantités"
+      ]
+    },
+    {
+      "it": "il gruppo",
+      "fr": "groupe",
+      "categories": [
+        "Concepts généraux de communication"
+      ]
+    },
+    {
+      "it": "il guanto",
+      "fr": "gant",
+      "categories": [
+        "Accessoires"
+      ]
+    },
+    {
+      "it": "il jazz",
+      "fr": "jazz",
+      "categories": [
+        "Musique"
+      ]
+    },
+    {
+      "it": "il laboratorio",
+      "fr": "laboratoire",
+      "categories": [
+        "Recherche scientifique"
+      ]
+    },
+    {
+      "it": "il lago",
+      "fr": "lac",
+      "categories": [
+        "Reliefs et paysages"
+      ]
+    },
+    {
+      "it": "il latte",
+      "fr": "lait",
+      "categories": [
+        "Boissons",
+        "Produits laitiers et céréales"
+      ]
+    },
+    {
+      "it": "il lavoro",
+      "fr": "travail",
+      "categories": [
+        "Lieu de travail et responsabilités"
+      ]
+    },
+    {
+      "it": "il lavoro",
+      "fr": "travail, lieu de travail",
+      "categories": [
+        "Lieu de travail et responsabilités"
+      ]
+    },
+    {
+      "it": "il legale",
+      "fr": "avocat",
+      "categories": [
+        "Droit et justice"
+      ]
+    },
+    {
+      "it": "il legno",
+      "fr": "bois",
+      "categories": [
+        "Matériaux"
+      ]
+    },
+    {
+      "it": "il letto",
+      "fr": "lit",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "il libro",
+      "fr": "livre",
+      "categories": [
+        "Littérature"
+      ]
+    },
+    {
+      "it": "il libro di testo",
+      "fr": "manuel scolaire",
+      "categories": [
+        "En classe"
+      ]
+    },
+    {
+      "it": "il litro",
+      "fr": "litre",
+      "categories": [
+        "Mesures et quantités"
+      ]
+    },
+    {
+      "it": "il lunedì",
+      "fr": "lundi",
+      "categories": [
+        "Jours de la semaine"
+      ]
+    },
+    {
+      "it": "il luogo",
+      "fr": "endroit",
+      "categories": [
+        "Navigation et directions"
+      ]
+    },
+    {
+      "it": "il lupo",
+      "fr": "loup",
+      "categories": [
+        "Mammifères terrestres"
+      ]
+    },
+    {
+      "it": "il maestro",
+      "fr": "instituteur",
+      "categories": [
+        "Professions éducatives et académiques"
+      ]
+    },
+    {
+      "it": "il maglione",
+      "fr": "pull",
+      "categories": [
+        "Vêtements"
+      ]
+    },
+    {
+      "it": "il mago",
+      "fr": "magicien",
+      "categories": [
+        "Théâtre et arts du spectacle",
+        "Professions artistiques et du divertissement"
+      ]
+    },
+    {
+      "it": "il manichino",
+      "fr": "mannequin",
+      "categories": [
+        "Mode et design vestimentaire"
+      ]
+    },
+    {
+      "it": "il mare",
+      "fr": "mer",
+      "categories": [
+        "Reliefs et paysages"
+      ]
+    },
+    {
+      "it": "il marinaio",
+      "fr": "marin",
+      "categories": [
+        "Travailleurs du transport"
+      ]
+    },
+    {
+      "it": "il marito",
+      "fr": "mari",
+      "categories": [
+        "Famille et relations"
+      ]
+    },
+    {
+      "it": "il martedì",
+      "fr": "mardi",
+      "categories": [
+        "Jours de la semaine"
+      ]
+    },
+    {
+      "it": "il martello",
+      "fr": "marteau",
+      "categories": [
+        "Tâches ménagères et bricolage"
+      ]
+    },
+    {
+      "it": "il meccanico",
+      "fr": "mécanicien",
+      "categories": [
+        "Professions techniques et d'ingénierie"
+      ]
+    },
+    {
+      "it": "il membro",
+      "fr": "membre",
+      "categories": [
+        "Les données personnelles"
+      ]
+    },
+    {
+      "it": "il mercato",
+      "fr": "marché",
+      "categories": [
+        "Magasins et boutiques"
+      ]
+    },
+    {
+      "it": "il mercoledì",
+      "fr": "mercredi",
+      "categories": [
+        "Jours de la semaine"
+      ]
+    },
+    {
+      "it": "il mese",
+      "fr": "mois",
+      "categories": [
+        "Périodes de temps"
+      ]
+    },
+    {
+      "it": "il messaggero",
+      "fr": "messager",
+      "categories": [
+        "Travailleurs du transport"
+      ]
+    },
+    {
+      "it": "il messaggio",
+      "fr": "message",
+      "categories": [
+        "Concepts généraux de communication"
+      ]
+    },
+    {
+      "it": "il metro",
+      "fr": "mètre",
+      "categories": [
+        "Mesures et quantités"
+      ]
+    },
+    {
+      "it": "il microscopio",
+      "fr": "microscope",
+      "categories": [
+        "Recherche scientifique"
+      ]
+    },
+    {
+      "it": "il minuto",
+      "fr": "minute",
+      "categories": [
+        "Périodes de temps"
+      ]
+    },
+    {
+      "it": "il mistero",
+      "fr": "mystère",
+      "categories": [
+        "Film et cinéma",
+        "Littérature"
+      ]
+    },
+    {
+      "it": "il mittente",
+      "fr": "expéditeur",
+      "categories": [
+        "Courrier et services postaux"
+      ]
+    },
+    {
+      "it": "il modello",
+      "fr": "mannequin",
+      "categories": [
+        "Professions artistiques et du divertissement",
+        "Mode et design vestimentaire"
+      ]
+    },
+    {
+      "it": "il mondo",
+      "fr": "monde, domaine",
+      "categories": [
+        "L'espace"
+      ]
+    },
+    {
+      "it": "il mondo",
+      "fr": "monde, terre",
+      "categories": [
+        "L'espace"
+      ]
+    },
+    {
+      "it": "il monumento",
+      "fr": "monument",
+      "categories": [
+        "Tourisme et visites"
+      ]
+    },
+    {
+      "it": "il mouse",
+      "fr": "souris",
+      "categories": [
+        "Ordinateurs et internet"
+      ]
+    },
+    {
+      "it": "il museo",
+      "fr": "musée",
+      "categories": [
+        "Beaux-arts et musées",
+        "Espaces et bâtiments publics"
+      ]
+    },
+    {
+      "it": "il musicista",
+      "fr": "musicien",
+      "categories": [
+        "Musique",
+        "Professions artistiques et du divertissement"
+      ]
+    },
+    {
+      "it": "il naso",
+      "fr": "nez",
+      "categories": [
+        "Parties du corps et anatomie"
+      ]
+    },
+    {
+      "it": "il negozio",
+      "fr": "magasin, boutique",
+      "categories": [
+        "Magasins et boutiques"
+      ]
+    },
+    {
+      "it": "il negozio di scarpe",
+      "fr": "magasin de chaussures",
+      "categories": [
+        "Magasins et boutiques"
+      ]
+    },
+    {
+      "it": "il negozio di vestiti",
+      "fr": "magasin de vêtements",
+      "categories": [
+        "Magasins et boutiques"
+      ]
+    },
+    {
+      "it": "il nido",
+      "fr": "nid",
+      "categories": [
+        "Habitats et structures"
+      ]
+    },
+    {
+      "it": "il nipote",
+      "fr": "petit-fils",
+      "categories": [
+        "Famille et relations"
+      ]
+    },
+    {
+      "it": "il nome",
+      "fr": "nom (complet)",
+      "categories": [
+        "Les données personnelles"
+      ]
+    },
+    {
+      "it": "il nonno",
+      "fr": "grand-père",
+      "categories": [
+        "Famille et relations"
+      ]
+    },
+    {
+      "it": "il numero",
+      "fr": "chiffre",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "il pacco",
+      "fr": "paquet",
+      "categories": [
+        "Courrier et services postaux",
+        "Au supermarché"
+      ]
+    },
+    {
+      "it": "il padre",
+      "fr": "père",
+      "categories": [
+        "Famille et relations"
+      ]
+    },
+    {
+      "it": "il paesaggio",
+      "fr": "paysage",
+      "categories": [
+        "Reliefs et paysages"
+      ]
+    },
+    {
+      "it": "il paese",
+      "fr": "pays",
+      "categories": [
+        "Pays et régions",
+        "Gouvernement et politique"
+      ]
+    },
+    {
+      "it": "il paese",
+      "fr": "village",
+      "categories": [
+        "Concepts urbains et gouvernance"
+      ]
+    },
+    {
+      "it": "il pagamento",
+      "fr": "paiement",
+      "categories": [
+        "Au supermarché",
+        "Affaires et commerce"
+      ]
+    },
+    {
+      "it": "il pagliaccio",
+      "fr": "clown",
+      "categories": [
+        "Professions artistiques et du divertissement"
+      ]
+    },
+    {
+      "it": "il pallone",
+      "fr": "ballon",
+      "categories": [
+        "Le sport"
+      ]
+    },
+    {
+      "it": "il panettiere",
+      "fr": "boulanger",
+      "categories": [
+        "Artisanat et métiers traditionnels"
+      ]
+    },
+    {
+      "it": "il panificio",
+      "fr": "boulangerie",
+      "categories": [
+        "Magasins et boutiques"
+      ]
+    },
+    {
+      "it": "il panino",
+      "fr": "sandwich",
+      "categories": [
+        "Plats et repas"
+      ]
+    },
+    {
+      "it": "il papavero",
+      "fr": "coquelicot, pavot",
+      "categories": [
+        "Plantes et arbres"
+      ]
+    },
+    {
+      "it": "il parasole",
+      "fr": "parasol",
+      "categories": [
+        "Accessoires",
+        "À la plage"
+      ]
+    },
+    {
+      "it": "il parcheggio",
+      "fr": "parking",
+      "categories": [
+        "Conduite et véhicules"
+      ]
+    },
+    {
+      "it": "il parco",
+      "fr": "parc",
+      "categories": [
+        "Espaces et bâtiments publics"
+      ]
+    },
+    {
+      "it": "il parlante",
+      "fr": "locuteur",
+      "categories": [
+        "Langue et linguistique"
+      ]
+    },
+    {
+      "it": "il parrucchiere",
+      "fr": "salon de coiffure",
+      "categories": [
+        "Magasins et boutiques"
+      ]
+    },
+    {
+      "it": "il passaporto",
+      "fr": "passeport",
+      "categories": [
+        "Les données personnelles",
+        "Voyages aériens et aéroports"
+      ]
+    },
+    {
+      "it": "il pastore",
+      "fr": "berger",
+      "categories": [
+        "Travailleurs agricoles"
+      ]
+    },
+    {
+      "it": "il pavimento",
+      "fr": "plancher, sol",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "il paziente",
+      "fr": "patient",
+      "categories": [
+        "Hôpital et clinique"
+      ]
+    },
+    {
+      "it": "il pennello",
+      "fr": "pinceau",
+      "categories": [
+        "Beaux-arts et musées"
+      ]
+    },
+    {
+      "it": "il pensionato",
+      "fr": "retraité",
+      "categories": [
+        "Étapes de la vie et âge"
+      ]
+    },
+    {
+      "it": "il peperone",
+      "fr": "poivron",
+      "categories": [
+        "Légumes"
+      ]
+    },
+    {
+      "it": "il perdente",
+      "fr": "perdant",
+      "categories": [
+        "Personnalité et caractère"
+      ]
+    },
+    {
+      "it": "il pesce",
+      "fr": "poisson",
+      "categories": [
+        "Animaux aquatiques"
+      ]
+    },
+    {
+      "it": "il pesticida",
+      "fr": "pesticide",
+      "categories": [
+        "Jardinage et agriculture"
+      ]
+    },
+    {
+      "it": "il pettine",
+      "fr": "peigne",
+      "categories": [
+        "Salle de bain et articles de toilette"
+      ]
+    },
+    {
+      "it": "il pezzo",
+      "fr": "pièce, morceau",
+      "categories": [
+        "Mesures et quantités"
+      ]
+    },
+    {
+      "it": "il pezzo",
+      "fr": "portion, morceau",
+      "categories": [
+        "Plats et repas"
+      ]
+    },
+    {
+      "it": "il pianeta",
+      "fr": "planète",
+      "categories": [
+        "L'espace"
+      ]
+    },
+    {
+      "it": "il piatto",
+      "fr": "plat",
+      "categories": [
+        "Plats et repas"
+      ]
+    },
+    {
+      "it": "il piatto",
+      "fr": "plat, assiette",
+      "categories": [
+        "Cuisine et préparation des aliments"
+      ]
+    },
+    {
+      "it": "il piede",
+      "fr": "pied",
+      "categories": [
+        "Parties du corps et anatomie"
+      ]
+    },
+    {
+      "it": "il pigiama",
+      "fr": "pyjama",
+      "categories": [
+        "Vêtements"
+      ]
+    },
+    {
+      "it": "il pilota",
+      "fr": "pilote",
+      "categories": [
+        "Professions techniques et d'ingénierie",
+        "Travailleurs du transport"
+      ]
+    },
+    {
+      "it": "il pittore",
+      "fr": "peintre",
+      "categories": [
+        "Professions artistiques et du divertissement"
+      ]
+    },
+    {
+      "it": "il poeta",
+      "fr": "poète",
+      "categories": [
+        "Littérature",
+        "Professions artistiques et du divertissement"
+      ]
+    },
+    {
+      "it": "il pomeriggio",
+      "fr": "après-midi, soirée",
+      "categories": [
+        "Moments de la journée"
+      ]
+    },
+    {
+      "it": "il pomodoro",
+      "fr": "tomate",
+      "categories": [
+        "Légumes"
+      ]
+    },
+    {
+      "it": "il ponte",
+      "fr": "pont",
+      "categories": [
+        "Rues et routes"
+      ]
+    },
+    {
+      "it": "il ponte",
+      "fr": "pont (bateau)",
+      "categories": [
+        "Voyages en mer (navires et ports)"
+      ]
+    },
+    {
+      "it": "il portafogli",
+      "fr": "portefeuille",
+      "categories": [
+        "Accessoires"
+      ]
+    },
+    {
+      "it": "il portatile",
+      "fr": "ordinateur portable",
+      "categories": [
+        "Ordinateurs et internet"
+      ]
+    },
+    {
+      "it": "il porto",
+      "fr": "port",
+      "categories": [
+        "Voyages en mer (navires et ports)"
+      ]
+    },
+    {
+      "it": "il portoghese",
+      "fr": "portugais",
+      "categories": [
+        "Les langues"
+      ]
+    },
+    {
+      "it": "il postino",
+      "fr": "facteur",
+      "categories": [
+        "Agents du service public"
+      ]
+    },
+    {
+      "it": "il posto",
+      "fr": "lieu, endroit",
+      "categories": [
+        "Navigation et directions"
+      ]
+    },
+    {
+      "it": "il prato",
+      "fr": "gazon, pelouse",
+      "categories": [
+        "Plantes et arbres"
+      ]
+    },
+    {
+      "it": "il premio",
+      "fr": "prix",
+      "categories": [
+        "Événements sportifs"
+      ]
+    },
+    {
+      "it": "il prezzo",
+      "fr": "prix",
+      "categories": [
+        "Au supermarché"
+      ]
+    },
+    {
+      "it": "il problema",
+      "fr": "problème",
+      "categories": [
+        "Concepts généraux de communication"
+      ]
+    },
+    {
+      "it": "il professore",
+      "fr": "maître de conférences",
+      "categories": [
+        "Professions éducatives et académiques"
+      ]
+    },
+    {
+      "it": "il professore",
+      "fr": "professeur",
+      "categories": [
+        "Professions éducatives et académiques"
+      ]
+    },
+    {
+      "it": "il profumo",
+      "fr": "parfum",
+      "categories": [
+        "Salle de bain et articles de toilette"
+      ]
+    },
+    {
+      "it": "il proprietario",
+      "fr": "propriétaire",
+      "categories": [
+        "Choisir une maison (recherche de logement)"
+      ]
+    },
+    {
+      "it": "il quaderno",
+      "fr": "cahier",
+      "categories": [
+        "En classe"
+      ]
+    },
+    {
+      "it": "il quadro",
+      "fr": "tableau",
+      "categories": [
+        "Beaux-arts et musées"
+      ]
+    },
+    {
+      "it": "il racconto",
+      "fr": "conte, histoire",
+      "categories": [
+        "Littérature"
+      ]
+    },
+    {
+      "it": "il ragazzo",
+      "fr": "garçon",
+      "categories": [
+        "Étapes de la vie et âge"
+      ]
+    },
+    {
+      "it": "il ragno",
+      "fr": "araignée",
+      "categories": [
+        "Insectes"
+      ]
+    },
+    {
+      "it": "il receptionist",
+      "fr": "réceptionniste",
+      "categories": [
+        "Professions du service client"
+      ]
+    },
+    {
+      "it": "il reclamo",
+      "fr": "réclamation",
+      "categories": [
+        "Concepts généraux de communication"
+      ]
+    },
+    {
+      "it": "il regalo",
+      "fr": "cadeau",
+      "categories": [
+        "Fêtes et célébrations"
+      ]
+    },
+    {
+      "it": "il righello",
+      "fr": "règle",
+      "categories": [
+        "En classe"
+      ]
+    },
+    {
+      "it": "il riso",
+      "fr": "riz",
+      "categories": [
+        "Produits laitiers et céréales"
+      ]
+    },
+    {
+      "it": "il ristorante",
+      "fr": "restaurant",
+      "categories": [
+        "Au restaurant"
+      ]
+    },
+    {
+      "it": "il risultato",
+      "fr": "résultat",
+      "categories": [
+        "Recherche scientifique"
+      ]
+    },
+    {
+      "it": "il ritratto",
+      "fr": "portrait",
+      "categories": [
+        "Beaux-arts et musées",
+        "Photographie"
+      ]
+    },
+    {
+      "it": "il romanzo",
+      "fr": "roman",
+      "categories": [
+        "Littérature"
+      ]
+    },
+    {
+      "it": "il russo",
+      "fr": "russe",
+      "categories": [
+        "Les langues"
+      ]
+    },
+    {
+      "it": "il sabato",
+      "fr": "samedi",
+      "categories": [
+        "Jours de la semaine"
+      ]
+    },
+    {
+      "it": "il salario",
+      "fr": "salaire",
+      "categories": [
+        "Lieu de travail et responsabilités"
+      ]
+    },
+    {
+      "it": "il salotto",
+      "fr": "salle de séjour, salon",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "il sandalo",
+      "fr": "sandale",
+      "categories": [
+        "Chaussures"
+      ]
+    },
+    {
+      "it": "il sarto",
+      "fr": "tailleur",
+      "categories": [
+        "Artisanat et métiers traditionnels"
+      ]
+    },
+    {
+      "it": "il secondo",
+      "fr": "seconde",
+      "categories": [
+        "Périodes de temps"
+      ]
+    },
+    {
+      "it": "il segreto",
+      "fr": "secret",
+      "categories": [
+        "Concepts généraux de communication"
+      ]
+    },
+    {
+      "it": "il settimanale",
+      "fr": "hebdomadaire (magazine)",
+      "categories": [
+        "Les médias (presse, TV et radio)"
+      ]
+    },
+    {
+      "it": "il signore",
+      "fr": "monsieur",
+      "categories": [
+        "Les données personnelles"
+      ]
+    },
+    {
+      "it": "il sofà",
+      "fr": "canapé",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "il sole",
+      "fr": "soleil",
+      "categories": [
+        "L'espace"
+      ]
+    },
+    {
+      "it": "il sub",
+      "fr": "plongeur",
+      "categories": [
+        "Professions sportives et athlétiques"
+      ]
+    },
+    {
+      "it": "il successo",
+      "fr": "succès",
+      "categories": [
+        "Autogestion et décisions"
+      ]
+    },
+    {
+      "it": "il succo",
+      "fr": "jus",
+      "categories": [
+        "Boissons"
+      ]
+    },
+    {
+      "it": "il suolo",
+      "fr": "terre",
+      "categories": [
+        "Jardinage et agriculture"
+      ]
+    },
+    {
+      "it": "il suono",
+      "fr": "son",
+      "categories": [
+        "Sens et perception"
+      ]
+    },
+    {
+      "it": "il supermercato",
+      "fr": "supermarché",
+      "categories": [
+        "Magasins et boutiques"
+      ]
+    },
+    {
+      "it": "il tappetino",
+      "fr": "tapis",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "il tappeto",
+      "fr": "tapis",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "il tatuaggio",
+      "fr": "tatouage",
+      "categories": [
+        "L'apparence physique"
+      ]
+    },
+    {
+      "it": "il tavolo",
+      "fr": "table",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "il taxi",
+      "fr": "taxi",
+      "categories": [
+        "Conduite et véhicules"
+      ]
+    },
+    {
+      "it": "il teatro",
+      "fr": "théâtre",
+      "categories": [
+        "Théâtre et arts du spectacle"
+      ]
+    },
+    {
+      "it": "il tecnico",
+      "fr": "technicien",
+      "categories": [
+        "Professions techniques et d'ingénierie"
+      ]
+    },
+    {
+      "it": "il tedesco",
+      "fr": "allemand",
+      "categories": [
+        "Les langues"
+      ]
+    },
+    {
+      "it": "il telefono",
+      "fr": "téléphone",
+      "categories": [
+        "Le téléphone"
+      ]
+    },
+    {
+      "it": "il tema",
+      "fr": "thème, sujet",
+      "categories": [
+        "Concepts généraux de communication"
+      ]
+    },
+    {
+      "it": "il temperino",
+      "fr": "taille-crayon",
+      "categories": [
+        "En classe"
+      ]
+    },
+    {
+      "it": "il tempo",
+      "fr": "temps, moment",
+      "categories": [
+        "Périodes de temps"
+      ]
+    },
+    {
+      "it": "il tempo libero",
+      "fr": "temps libre",
+      "categories": [
+        "Loisirs et jeux"
+      ]
+    },
+    {
+      "it": "il tennis",
+      "fr": "tennis",
+      "categories": [
+        "Le sport"
+      ]
+    },
+    {
+      "it": "il tessuto",
+      "fr": "tissu",
+      "categories": [
+        "Matériaux",
+        "Mode et design vestimentaire"
+      ]
+    },
+    {
+      "it": "il testimone",
+      "fr": "témoin",
+      "categories": [
+        "Crime et châtiment",
+        "Droit et justice"
+      ]
+    },
+    {
+      "it": "il testo",
+      "fr": "texte",
+      "categories": [
+        "Communication écrite"
+      ]
+    },
+    {
+      "it": "il tetto",
+      "fr": "toit",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "il tipo",
+      "fr": "espèce, genre",
+      "categories": [
+        "Concepts généraux de communication"
+      ]
+    },
+    {
+      "it": "il tirocinante",
+      "fr": "stagiaire",
+      "categories": [
+        "Recherche d'emploi et carrière"
+      ]
+    },
+    {
+      "it": "il titolo",
+      "fr": "titre",
+      "categories": [
+        "Communication écrite"
+      ]
+    },
+    {
+      "it": "il topo",
+      "fr": "souris",
+      "categories": [
+        "Mammifères terrestres"
+      ]
+    },
+    {
+      "it": "il tovagliolo",
+      "fr": "serviette de table",
+      "categories": [
+        "Au restaurant"
+      ]
+    },
+    {
+      "it": "il traghetto",
+      "fr": "ferry",
+      "categories": [
+        "Voyages en mer (navires et ports)"
+      ]
+    },
+    {
+      "it": "il trattamento",
+      "fr": "traitement",
+      "categories": [
+        "Hôpital et clinique"
+      ]
+    },
+    {
+      "it": "il treno",
+      "fr": "train",
+      "categories": [
+        "Transports en commun (bus et trains)"
+      ]
+    },
+    {
+      "it": "il trucco",
+      "fr": "maquillage",
+      "categories": [
+        "L'apparence physique"
+      ]
+    },
+    {
+      "it": "il tulipano",
+      "fr": "tulipe",
+      "categories": [
+        "Plantes et arbres"
+      ]
+    },
+    {
+      "it": "il turista",
+      "fr": "touriste",
+      "categories": [
+        "Tourisme et visites"
+      ]
+    },
+    {
+      "it": "il tutù",
+      "fr": "tutu",
+      "categories": [
+        "Vêtements"
+      ]
+    },
+    {
+      "it": "il tè",
+      "fr": "thé",
+      "categories": [
+        "Boissons"
+      ]
+    },
+    {
+      "it": "il vaso",
+      "fr": "vase",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "il vassoio",
+      "fr": "plateau",
+      "categories": [
+        "Cuisine et préparation des aliments"
+      ]
+    },
+    {
+      "it": "il veicolo",
+      "fr": "véhicule",
+      "categories": [
+        "Conduite et véhicules"
+      ]
+    },
+    {
+      "it": "il veliero",
+      "fr": "voilier",
+      "categories": [
+        "Voyages en mer (navires et ports)"
+      ]
+    },
+    {
+      "it": "il venditore",
+      "fr": "vendeur",
+      "categories": [
+        "Professions du service client"
+      ]
+    },
+    {
+      "it": "il venerdì",
+      "fr": "vendredi",
+      "categories": [
+        "Jours de la semaine"
+      ]
+    },
+    {
+      "it": "il vestito",
+      "fr": "robe",
+      "categories": [
+        "Vêtements"
+      ]
+    },
+    {
+      "it": "il veterinario",
+      "fr": "vétérinaire",
+      "categories": [
+        "Services personnels et de santé"
+      ]
+    },
+    {
+      "it": "il viaggio",
+      "fr": "voyage",
+      "categories": [
+        "Tourisme et visites"
+      ]
+    },
+    {
+      "it": "il viale",
+      "fr": "avenue",
+      "categories": [
+        "Rues et routes"
+      ]
+    },
+    {
+      "it": "il vicino",
+      "fr": "voisin",
+      "categories": [
+        "Les données personnelles"
+      ]
+    },
+    {
+      "it": "il video",
+      "fr": "vidéo",
+      "categories": [
+        "Film et cinéma"
+      ]
+    },
+    {
+      "it": "il vincitore",
+      "fr": "gagnant",
+      "categories": [
+        "Événements sportifs"
+      ]
+    },
+    {
+      "it": "il vino",
+      "fr": "vin",
+      "categories": [
+        "Boissons"
+      ]
+    },
+    {
+      "it": "il violino",
+      "fr": "violon",
+      "categories": [
+        "Musique"
+      ]
+    },
+    {
+      "it": "il vocabolario",
+      "fr": "vocabulaire",
+      "categories": [
+        "Langue et linguistique"
+      ]
+    },
+    {
+      "it": "il volo",
+      "fr": "vol",
+      "categories": [
+        "Voyages aériens et aéroports"
+      ]
+    },
+    {
+      "it": "il voto",
+      "fr": "note",
+      "categories": [
+        "Processus d'étude"
+      ]
+    },
+    {
+      "it": "illegale",
+      "fr": "illégal",
+      "categories": [
+        "Crime et châtiment",
+        "Droit et justice"
+      ]
+    },
+    {
+      "it": "imbarcare",
+      "fr": "embarquer, monter",
+      "categories": [
+        "Transports en commun (bus et trains)",
+        "Voyages aériens et aéroports"
+      ]
+    },
+    {
+      "it": "immaginare",
+      "fr": "imaginer",
+      "categories": [
+        "Processus mentaux et cognition"
+      ]
+    },
+    {
+      "it": "imparare",
+      "fr": "apprendre",
+      "categories": [
+        "Processus mentaux et cognition"
+      ]
+    },
+    {
+      "it": "impaurito",
+      "fr": "effrayé",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "impiegare",
+      "fr": "employer, utiliser",
+      "categories": [
+        "Manipulation et placement d'objets"
+      ]
+    },
+    {
+      "it": "importante",
+      "fr": "important",
+      "categories": [
+        "Autogestion et décisions"
+      ]
+    },
+    {
+      "it": "impressionare",
+      "fr": "impressionner",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "infelice",
+      "fr": "malheureux",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "informare",
+      "fr": "informer",
+      "categories": [
+        "Communication verbale",
+        "Les médias (presse, TV et radio)"
+      ]
+    },
+    {
+      "it": "ingrassare",
+      "fr": "grossir",
+      "categories": [
+        "Santé et fonctions corporelles"
+      ]
+    },
+    {
+      "it": "insegnare",
+      "fr": "enseigner, faire cours",
+      "categories": [
+        "Professions éducatives et académiques"
+      ]
+    },
+    {
+      "it": "inseguire",
+      "fr": "pourchasser, poursuivre",
+      "categories": [
+        "Locomotion et mouvement de base"
+      ]
+    },
+    {
+      "it": "insicuro",
+      "fr": "peu sûr de soi",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "intelligente",
+      "fr": "intelligent",
+      "categories": [
+        "Processus mentaux et cognition",
+        "Personnalité et caractère"
+      ]
+    },
+    {
+      "it": "interessato",
+      "fr": "intéressé",
+      "categories": [
+        "Personnalité et caractère"
+      ]
+    },
+    {
+      "it": "intervistare",
+      "fr": "interviewer",
+      "categories": [
+        "Les médias (presse, TV et radio)"
+      ]
+    },
+    {
+      "it": "invecchiare",
+      "fr": "vieillir",
+      "categories": [
+        "Étapes de la vie et âge"
+      ]
+    },
+    {
+      "it": "inventare",
+      "fr": "inventer",
+      "categories": [
+        "Recherche scientifique"
+      ]
+    },
+    {
+      "it": "inviare",
+      "fr": "envoyer",
+      "categories": [
+        "Courrier et services postaux"
+      ]
+    },
+    {
+      "it": "invitare",
+      "fr": "inviter",
+      "categories": [
+        "Interaction sociale et courtoisie"
+      ]
+    },
+    {
+      "it": "l'abitante",
+      "fr": "habitant",
+      "categories": [
+        "Concepts urbains et gouvernance"
+      ]
+    },
+    {
+      "it": "l'accademia",
+      "fr": "académie",
+      "categories": [
+        "Étapes éducatives et établissements"
+      ]
+    },
+    {
+      "it": "l'accusato",
+      "fr": "accusé",
+      "categories": [
+        "Droit et justice"
+      ]
+    },
+    {
+      "it": "l'aceto",
+      "fr": "vinaigre",
+      "categories": [
+        "Condiments et épices"
+      ]
+    },
+    {
+      "it": "l'acne",
+      "fr": "acné",
+      "categories": [
+        "Maladies et symptômes"
+      ]
+    },
+    {
+      "it": "l'acqua",
+      "fr": "eau",
+      "categories": [
+        "Boissons"
+      ]
+    },
+    {
+      "it": "l'adolescente",
+      "fr": "adolescent",
+      "categories": [
+        "Étapes de la vie et âge"
+      ]
+    },
+    {
+      "it": "l'aereo",
+      "fr": "avion",
+      "categories": [
+        "Voyages aériens et aéroports"
+      ]
+    },
+    {
+      "it": "l'aeroplano",
+      "fr": "avion",
+      "categories": [
+        "Voyages aériens et aéroports"
+      ]
+    },
+    {
+      "it": "l'aeroporto",
+      "fr": "aéroport",
+      "categories": [
+        "Voyages aériens et aéroports"
+      ]
+    },
+    {
+      "it": "l'agenzia",
+      "fr": "agence",
+      "categories": [
+        "Affaires et commerce"
+      ]
+    },
+    {
+      "it": "l'aglio",
+      "fr": "ail",
+      "categories": [
+        "Condiments et épices"
+      ]
+    },
+    {
+      "it": "l'ago",
+      "fr": "aiguille",
+      "categories": [
+        "Loisirs et jeux"
+      ]
+    },
+    {
+      "it": "l'aiuto",
+      "fr": "aide",
+      "categories": [
+        "Actions relationnelles et de soutien"
+      ]
+    },
+    {
+      "it": "l'ala",
+      "fr": "aile",
+      "categories": [
+        "Parties et caractéristiques"
+      ]
+    },
+    {
+      "it": "l'albero",
+      "fr": "arbre",
+      "categories": [
+        "Plantes et arbres"
+      ]
+    },
+    {
+      "it": "l'alfabeto",
+      "fr": "alphabet",
+      "categories": [
+        "Alphabet et lettres"
+      ]
+    },
+    {
+      "it": "l'allenamento",
+      "fr": "entraînement",
+      "categories": [
+        "Le sport"
+      ]
+    },
+    {
+      "it": "l'allergia",
+      "fr": "allergie",
+      "categories": [
+        "Maladies et symptômes"
+      ]
+    },
+    {
+      "it": "l'allievo",
+      "fr": "élève",
+      "categories": [
+        "Étapes éducatives et établissements"
+      ]
+    },
+    {
+      "it": "l'altalena",
+      "fr": "balançoire",
+      "categories": [
+        "Espaces et bâtiments publics"
+      ]
+    },
+    {
+      "it": "l'alunno",
+      "fr": "écolier, élève",
+      "categories": [
+        "Étapes éducatives et établissements"
+      ]
+    },
+    {
+      "it": "l'ambulatorio",
+      "fr": "centre de santé, dispensaire",
+      "categories": [
+        "Hôpital et clinique"
+      ]
+    },
+    {
+      "it": "l'amico",
+      "fr": "ami",
+      "categories": [
+        "Famille et relations"
+      ]
+    },
+    {
+      "it": "l'anello",
+      "fr": "bague",
+      "categories": [
+        "Accessoires"
+      ]
+    },
+    {
+      "it": "l'animale",
+      "fr": "animal",
+      "categories": [
+        "Concepts liés aux animaux"
+      ]
+    },
+    {
+      "it": "l'animale domestico",
+      "fr": "animal de compagnie",
+      "categories": [
+        "Animaux de compagnie"
+      ]
+    },
+    {
+      "it": "l'anno",
+      "fr": "an, année",
+      "categories": [
+        "Périodes de temps"
+      ]
+    },
+    {
+      "it": "l'appartamento",
+      "fr": "appartement",
+      "categories": [
+        "Choisir une maison (recherche de logement)"
+      ]
+    },
+    {
+      "it": "l'appuntamento",
+      "fr": "rendez-vous",
+      "categories": [
+        "Interaction sociale et courtoisie"
+      ]
+    },
+    {
+      "it": "l'arancia",
+      "fr": "orange",
+      "categories": [
+        "Fruits et fruits secs"
+      ]
+    },
+    {
+      "it": "l'architetto",
+      "fr": "architecte",
+      "categories": [
+        "Professions techniques et d'ingénierie"
+      ]
+    },
+    {
+      "it": "l'argento",
+      "fr": "argent",
+      "categories": [
+        "Matériaux"
+      ]
+    },
+    {
+      "it": "l'argomento",
+      "fr": "thème, sujet",
+      "categories": [
+        "Concepts généraux de communication"
+      ]
+    },
+    {
+      "it": "l'armadio",
+      "fr": "placard",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "l'arrivo",
+      "fr": "arrivée",
+      "categories": [
+        "Voyages aériens et aéroports"
+      ]
+    },
+    {
+      "it": "l'arte",
+      "fr": "art",
+      "categories": [
+        "Beaux-arts et musées"
+      ]
+    },
+    {
+      "it": "l'articolo",
+      "fr": "article",
+      "categories": [
+        "Les médias (presse, TV et radio)"
+      ]
+    },
+    {
+      "it": "l'artista",
+      "fr": "artiste",
+      "categories": [
+        "Professions artistiques et du divertissement"
+      ]
+    },
+    {
+      "it": "l'asciugamano",
+      "fr": "serviette, serviette de bain",
+      "categories": [
+        "Salle de bain et articles de toilette"
+      ]
+    },
+    {
+      "it": "l'assistente di volo",
+      "fr": "steward",
+      "categories": [
+        "Professions du service client"
+      ]
+    },
+    {
+      "it": "l'astronauta",
+      "fr": "astronaute",
+      "categories": [
+        "L'espace"
+      ]
+    },
+    {
+      "it": "l'astuccio",
+      "fr": "trousse",
+      "categories": [
+        "En classe"
+      ]
+    },
+    {
+      "it": "l'atleta",
+      "fr": "athlète",
+      "categories": [
+        "Professions sportives et athlétiques"
+      ]
+    },
+    {
+      "it": "l'attività",
+      "fr": "activité",
+      "categories": [
+        "Loisirs et jeux"
+      ]
+    },
+    {
+      "it": "l'attore",
+      "fr": "acteur",
+      "categories": [
+        "Théâtre et arts du spectacle",
+        "Professions artistiques et du divertissement"
+      ]
+    },
+    {
+      "it": "l'attrezzo",
+      "fr": "outil",
+      "categories": [
+        "Tâches ménagères et bricolage"
+      ]
+    },
+    {
+      "it": "l'attrice",
+      "fr": "actrice",
+      "categories": [
+        "Théâtre et arts du spectacle",
+        "Professions artistiques et du divertissement"
+      ]
+    },
+    {
+      "it": "l'aula",
+      "fr": "classe",
+      "categories": [
+        "En classe"
+      ]
+    },
+    {
+      "it": "l'autista",
+      "fr": "conducteur",
+      "categories": [
+        "Travailleurs du transport"
+      ]
+    },
+    {
+      "it": "l'autunno",
+      "fr": "automne",
+      "categories": [
+        "Mois et saisons"
+      ]
+    },
+    {
+      "it": "l'avventura",
+      "fr": "aventure",
+      "categories": [
+        "Tourisme et visites"
+      ]
+    },
+    {
+      "it": "l'avvocato",
+      "fr": "avocat",
+      "categories": [
+        "Droit et justice"
+      ]
+    },
+    {
+      "it": "l'edicola",
+      "fr": "kiosque à journaux",
+      "categories": [
+        "Magasins et boutiques"
+      ]
+    },
+    {
+      "it": "l'edificio",
+      "fr": "bâtiment",
+      "categories": [
+        "Espaces et bâtiments publics"
+      ]
+    },
+    {
+      "it": "l'elettricista",
+      "fr": "électricien",
+      "categories": [
+        "Construction et métiers du bâtiment",
+        "Professions techniques et d'ingénierie"
+      ]
+    },
+    {
+      "it": "l'email",
+      "fr": "email",
+      "categories": [
+        "Communication écrite",
+        "Ordinateurs et internet"
+      ]
+    },
+    {
+      "it": "l'entrata",
+      "fr": "entrée",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "l'erba",
+      "fr": "herbe",
+      "categories": [
+        "Plantes et arbres"
+      ]
+    },
+    {
+      "it": "l'esame",
+      "fr": "examen",
+      "categories": [
+        "Processus d'étude"
+      ]
+    },
+    {
+      "it": "l'escursione",
+      "fr": "excursion, sortie",
+      "categories": [
+        "Tourisme et visites"
+      ]
+    },
+    {
+      "it": "l'esempio",
+      "fr": "exemple",
+      "categories": [
+        "Processus d'étude"
+      ]
+    },
+    {
+      "it": "l'esercizio",
+      "fr": "exercice",
+      "categories": [
+        "En classe"
+      ]
+    },
+    {
+      "it": "l'esperimento",
+      "fr": "expérience",
+      "categories": [
+        "Recherche scientifique"
+      ]
+    },
+    {
+      "it": "l'espresso",
+      "fr": "expresso",
+      "categories": [
+        "Boissons"
+      ]
+    },
+    {
+      "it": "l'estate",
+      "fr": "été",
+      "categories": [
+        "Mois et saisons"
+      ]
+    },
+    {
+      "it": "l'euro",
+      "fr": "euro",
+      "categories": [
+        "Économie et finance"
+      ]
+    },
+    {
+      "it": "l'evento",
+      "fr": "évènement",
+      "categories": [
+        "Fêtes et célébrations"
+      ]
+    },
+    {
+      "it": "l'hobby",
+      "fr": "passe-temps",
+      "categories": [
+        "Loisirs et jeux"
+      ]
+    },
+    {
+      "it": "l'hotel",
+      "fr": "hôtel",
+      "categories": [
+        "Hébergement (hôtels et logement)"
+      ]
+    },
+    {
+      "it": "l'idea",
+      "fr": "idée",
+      "categories": [
+        "Processus mentaux et cognition"
+      ]
+    },
+    {
+      "it": "l'idraulico",
+      "fr": "plombier",
+      "categories": [
+        "Construction et métiers du bâtiment"
+      ]
+    },
+    {
+      "it": "l'illustrazione",
+      "fr": "illustration",
+      "categories": [
+        "Beaux-arts et musées"
+      ]
+    },
+    {
+      "it": "l'impiegato",
+      "fr": "employé",
+      "categories": [
+        "Professions commerciales et financières"
+      ]
+    },
+    {
+      "it": "l'indagato",
+      "fr": "suspect",
+      "categories": [
+        "Crime et châtiment"
+      ]
+    },
+    {
+      "it": "l'indirizzo",
+      "fr": "adresse",
+      "categories": [
+        "Communication écrite"
+      ]
+    },
+    {
+      "it": "l'infermiere",
+      "fr": "infirmier",
+      "categories": [
+        "Services personnels et de santé"
+      ]
+    },
+    {
+      "it": "l'informazione",
+      "fr": "information",
+      "categories": [
+        "Concepts généraux de communication"
+      ]
+    },
+    {
+      "it": "l'ingegnere",
+      "fr": "ingénieur",
+      "categories": [
+        "Professions techniques et d'ingénierie"
+      ]
+    },
+    {
+      "it": "l'ingiustizia",
+      "fr": "injustice",
+      "categories": [
+        "Droit et justice"
+      ]
+    },
+    {
+      "it": "l'inizio",
+      "fr": "début, commencement",
+      "categories": [
+        "Périodes de temps"
+      ]
+    },
+    {
+      "it": "l'inquilino",
+      "fr": "locataire",
+      "categories": [
+        "Choisir une maison (recherche de logement)"
+      ]
+    },
+    {
+      "it": "l'insalata",
+      "fr": "salade",
+      "categories": [
+        "Plats et repas"
+      ]
+    },
+    {
+      "it": "l'insetto",
+      "fr": "insecte",
+      "categories": [
+        "Concepts et caractéristiques"
+      ]
+    },
+    {
+      "it": "l'internet",
+      "fr": "internet",
+      "categories": [
+        "Ordinateurs et internet"
+      ]
+    },
+    {
+      "it": "l'interprete",
+      "fr": "interprète",
+      "categories": [
+        "Professions des médias et de la communication"
+      ]
+    },
+    {
+      "it": "l'intimo",
+      "fr": "sous-vêtements",
+      "categories": [
+        "Vêtements"
+      ]
+    },
+    {
+      "it": "l'inverno",
+      "fr": "hiver",
+      "categories": [
+        "Mois et saisons"
+      ]
+    },
+    {
+      "it": "l'invito",
+      "fr": "invitation",
+      "categories": [
+        "Fêtes et célébrations"
+      ]
+    },
+    {
+      "it": "l'isola",
+      "fr": "île",
+      "categories": [
+        "Reliefs et paysages"
+      ]
+    },
+    {
+      "it": "l'italiano",
+      "fr": "italien",
+      "categories": [
+        "Les langues"
+      ]
+    },
+    {
+      "it": "l'oasi",
+      "fr": "oasis",
+      "categories": [
+        "Reliefs et paysages"
+      ]
+    },
+    {
+      "it": "l'occhio",
+      "fr": "œil",
+      "categories": [
+        "Parties du corps et anatomie"
+      ]
+    },
+    {
+      "it": "l'offerta",
+      "fr": "offre",
+      "categories": [
+        "Au supermarché"
+      ]
+    },
+    {
+      "it": "l'oggetto",
+      "fr": "objet",
+      "categories": [
+        "Concepts généraux de communication"
+      ]
+    },
+    {
+      "it": "l'olio",
+      "fr": "huile",
+      "categories": [
+        "Condiments et épices"
+      ]
+    },
+    {
+      "it": "l'ombrello",
+      "fr": "parapluie",
+      "categories": [
+        "Accessoires"
+      ]
+    },
+    {
+      "it": "l'opera",
+      "fr": "pièce",
+      "categories": [
+        "Théâtre et arts du spectacle"
+      ]
+    },
+    {
+      "it": "l'opera d'arte",
+      "fr": "œuvre d'art",
+      "categories": [
+        "Beaux-arts et musées"
+      ]
+    },
+    {
+      "it": "l'operaio",
+      "fr": "ouvrier (d'usine)",
+      "categories": [
+        "Professions de services généraux"
+      ]
+    },
+    {
+      "it": "l'opinione",
+      "fr": "opinion",
+      "categories": [
+        "Concepts généraux de communication"
+      ]
+    },
+    {
+      "it": "l'opzione",
+      "fr": "option",
+      "categories": [
+        "Autogestion et décisions"
+      ]
+    },
+    {
+      "it": "l'ora",
+      "fr": "heure",
+      "categories": [
+        "Périodes de temps"
+      ]
+    },
+    {
+      "it": "l'orchestra",
+      "fr": "orchestre",
+      "categories": [
+        "Musique"
+      ]
+    },
+    {
+      "it": "l'orecchino",
+      "fr": "boucle d'oreille",
+      "categories": [
+        "Accessoires"
+      ]
+    },
+    {
+      "it": "l'orecchio",
+      "fr": "oreille",
+      "categories": [
+        "Parties du corps et anatomie"
+      ]
+    },
+    {
+      "it": "l'organismo",
+      "fr": "organisme",
+      "categories": [
+        "Recherche scientifique"
+      ]
+    },
+    {
+      "it": "l'oro",
+      "fr": "or",
+      "categories": [
+        "Matériaux"
+      ]
+    },
+    {
+      "it": "l'orologio",
+      "fr": "montre, horloge",
+      "categories": [
+        "Accessoires"
+      ]
+    },
+    {
+      "it": "l'orso",
+      "fr": "ours",
+      "categories": [
+        "Mammifères terrestres"
+      ]
+    },
+    {
+      "it": "l'ospedale",
+      "fr": "hôpital",
+      "categories": [
+        "Hôpital et clinique"
+      ]
+    },
+    {
+      "it": "l'ospite",
+      "fr": "client",
+      "categories": [
+        "Hébergement (hôtels et logement)"
+      ]
+    },
+    {
+      "it": "l'osso",
+      "fr": "os",
+      "categories": [
+        "Parties du corps et anatomie"
+      ]
+    },
+    {
+      "it": "l'ostello",
+      "fr": "auberge",
+      "categories": [
+        "Hébergement (hôtels et logement)"
+      ]
+    },
+    {
+      "it": "l'uccello",
+      "fr": "oiseau",
+      "categories": [
+        "Oiseaux"
+      ]
+    },
+    {
+      "it": "l'ufficio",
+      "fr": "bureau",
+      "categories": [
+        "Lieu de travail et responsabilités"
+      ]
+    },
+    {
+      "it": "l'ufficio postale",
+      "fr": "bureau de poste",
+      "categories": [
+        "Courrier et services postaux",
+        "Espaces et bâtiments publics"
+      ]
+    },
+    {
+      "it": "l'ufficio turistico",
+      "fr": "office du tourisme",
+      "categories": [
+        "Tourisme et visites"
+      ]
+    },
+    {
+      "it": "l'uniforme",
+      "fr": "uniforme",
+      "categories": [
+        "Vêtements"
+      ]
+    },
+    {
+      "it": "l'università",
+      "fr": "université",
+      "categories": [
+        "Étapes éducatives et établissements"
+      ]
+    },
+    {
+      "it": "l'universo",
+      "fr": "univers",
+      "categories": [
+        "L'espace"
+      ]
+    },
+    {
+      "it": "l'uomo",
+      "fr": "homme",
+      "categories": [
+        "Étapes de la vie et âge",
+        "Les données personnelles"
+      ]
+    },
+    {
+      "it": "l'uovo",
+      "fr": "œuf",
+      "categories": [
+        "Produits laitiers et céréales"
+      ]
+    },
+    {
+      "it": "l'uscita",
+      "fr": "sortie",
+      "categories": [
+        "Espaces et bâtiments publics"
+      ]
+    },
+    {
+      "it": "la balena",
+      "fr": "baleine",
+      "categories": [
+        "Animaux aquatiques"
+      ]
+    },
+    {
+      "it": "la bambola",
+      "fr": "poupée",
+      "categories": [
+        "Loisirs et jeux"
+      ]
+    },
+    {
+      "it": "la banca",
+      "fr": "banque",
+      "categories": [
+        "Économie et finance",
+        "Affaires et commerce"
+      ]
+    },
+    {
+      "it": "la banconota",
+      "fr": "billet",
+      "categories": [
+        "Économie et finance"
+      ]
+    },
+    {
+      "it": "la bandiera",
+      "fr": "drapeau",
+      "categories": [
+        "Gouvernement et politique"
+      ]
+    },
+    {
+      "it": "la barca",
+      "fr": "bâtiment, bateau",
+      "categories": [
+        "Voyages en mer (navires et ports)"
+      ]
+    },
+    {
+      "it": "la barretta",
+      "fr": "barre, plaquette",
+      "categories": [
+        "Formes et tailles"
+      ]
+    },
+    {
+      "it": "la batteria",
+      "fr": "batterie",
+      "categories": [
+        "Énergie et puissance"
+      ]
+    },
+    {
+      "it": "la bevanda",
+      "fr": "boisson",
+      "categories": [
+        "Boissons"
+      ]
+    },
+    {
+      "it": "la bibita",
+      "fr": "boisson gazeuse",
+      "categories": [
+        "Boissons"
+      ]
+    },
+    {
+      "it": "la biblioteca",
+      "fr": "bibliothèque",
+      "categories": [
+        "Espaces et bâtiments publics"
+      ]
+    },
+    {
+      "it": "la bici",
+      "fr": "vélo, bicyclette",
+      "categories": [
+        "Conduite et véhicules"
+      ]
+    },
+    {
+      "it": "la bicicletta",
+      "fr": "vélo, bicyclette",
+      "categories": [
+        "Conduite et véhicules"
+      ]
+    },
+    {
+      "it": "la birra",
+      "fr": "bière",
+      "categories": [
+        "Boissons"
+      ]
+    },
+    {
+      "it": "la bocca",
+      "fr": "bouche",
+      "categories": [
+        "Parties du corps et anatomie"
+      ]
+    },
+    {
+      "it": "la borsa da spiaggia",
+      "fr": "sac de plage",
+      "categories": [
+        "À la plage"
+      ]
+    },
+    {
+      "it": "la borsetta",
+      "fr": "sac à main",
+      "categories": [
+        "Accessoires"
+      ]
+    },
+    {
+      "it": "la bottiglia",
+      "fr": "bouteille",
+      "categories": [
+        "Boissons"
+      ]
+    },
+    {
+      "it": "la brocca",
+      "fr": "carafe",
+      "categories": [
+        "Cuisine et préparation des aliments"
+      ]
+    },
+    {
+      "it": "la buccia",
+      "fr": "peau",
+      "categories": [
+        "Cuisine et préparation des aliments"
+      ]
+    },
+    {
+      "it": "la bugia",
+      "fr": "mensonge",
+      "categories": [
+        "Concepts généraux de communication"
+      ]
+    },
+    {
+      "it": "la busta",
+      "fr": "enveloppe",
+      "categories": [
+        "Courrier et services postaux"
+      ]
+    },
+    {
+      "it": "la busta",
+      "fr": "sac (en plastique, en papier)",
+      "categories": [
+        "Au supermarché"
+      ]
+    },
+    {
+      "it": "la cabina",
+      "fr": "cabine",
+      "categories": [
+        "Voyages en mer (navires et ports)"
+      ]
+    },
+    {
+      "it": "la calcolatrice",
+      "fr": "calculatrice",
+      "categories": [
+        "En classe"
+      ]
+    },
+    {
+      "it": "la camera",
+      "fr": "pièce, chambre",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "la camicetta",
+      "fr": "chemisier",
+      "categories": [
+        "Vêtements"
+      ]
+    },
+    {
+      "it": "la camicia",
+      "fr": "chemise",
+      "categories": [
+        "Vêtements"
+      ]
+    },
+    {
+      "it": "la camomilla",
+      "fr": "infusion de camomille",
+      "categories": [
+        "Boissons"
+      ]
+    },
+    {
+      "it": "la campagna",
+      "fr": "campagne",
+      "categories": [
+        "Reliefs et paysages"
+      ]
+    },
+    {
+      "it": "la candela",
+      "fr": "bougie",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "la cantina",
+      "fr": "sous-sol",
+      "categories": [
+        "Choisir une maison (recherche de logement)",
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "la canzone",
+      "fr": "chanson",
+      "categories": [
+        "Musique"
+      ]
+    },
+    {
+      "it": "la caramella",
+      "fr": "bonbon",
+      "categories": [
+        "Sucreries et desserts"
+      ]
+    },
+    {
+      "it": "la caratteristica",
+      "fr": "caractéristique",
+      "categories": [
+        "Concepts généraux de communication"
+      ]
+    },
+    {
+      "it": "la carota",
+      "fr": "carotte",
+      "categories": [
+        "Légumes"
+      ]
+    },
+    {
+      "it": "la carta",
+      "fr": "papier",
+      "categories": [
+        "Matériaux"
+      ]
+    },
+    {
+      "it": "la carta di credito",
+      "fr": "carte de crédit",
+      "categories": [
+        "Au supermarché"
+      ]
+    },
+    {
+      "it": "la cartella",
+      "fr": "cartable",
+      "categories": [
+        "En classe"
+      ]
+    },
+    {
+      "it": "la cartellina",
+      "fr": "dossier, classeur",
+      "categories": [
+        "En classe"
+      ]
+    },
+    {
+      "it": "la cartolina",
+      "fr": "carte postale",
+      "categories": [
+        "Courrier et services postaux"
+      ]
+    },
+    {
+      "it": "la casa",
+      "fr": "maison",
+      "categories": [
+        "Choisir une maison (recherche de logement)"
+      ]
+    },
+    {
+      "it": "la cassa",
+      "fr": "caisse",
+      "categories": [
+        "Au supermarché"
+      ]
+    },
+    {
+      "it": "la celebrazione",
+      "fr": "célébration",
+      "categories": [
+        "Fêtes et célébrations"
+      ]
+    },
+    {
+      "it": "la cesta",
+      "fr": "panier",
+      "categories": [
+        "Au supermarché"
+      ]
+    },
+    {
+      "it": "la chiave",
+      "fr": "clé",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "la chiesa",
+      "fr": "église",
+      "categories": [
+        "Espaces et bâtiments publics"
+      ]
+    },
+    {
+      "it": "la chitarra",
+      "fr": "guitare",
+      "categories": [
+        "Musique"
+      ]
+    },
+    {
+      "it": "la cifra",
+      "fr": "chiffre",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "la cintura",
+      "fr": "ceinture",
+      "categories": [
+        "Accessoires"
+      ]
+    },
+    {
+      "it": "la cioccolata calda",
+      "fr": "chocolat chaud",
+      "categories": [
+        "Boissons"
+      ]
+    },
+    {
+      "it": "la ciotola",
+      "fr": "bol",
+      "categories": [
+        "Cuisine et préparation des aliments"
+      ]
+    },
+    {
+      "it": "la cipolla",
+      "fr": "oignon",
+      "categories": [
+        "Légumes"
+      ]
+    },
+    {
+      "it": "la cittadina",
+      "fr": "ville (petite)",
+      "categories": [
+        "Concepts urbains et gouvernance"
+      ]
+    },
+    {
+      "it": "la classe",
+      "fr": "salle de classe, classe (école)",
+      "categories": [
+        "En classe",
+        "Espaces et bâtiments publics"
+      ]
+    },
+    {
+      "it": "la clinica",
+      "fr": "clinique",
+      "categories": [
+        "Hôpital et clinique"
+      ]
+    },
+    {
+      "it": "la coda",
+      "fr": "queue",
+      "categories": [
+        "Parties et caractéristiques",
+        "Étiquette et conduite",
+        "Interaction sociale et courtoisie"
+      ]
+    },
+    {
+      "it": "la colla",
+      "fr": "colle",
+      "categories": [
+        "Tâches ménagères et bricolage"
+      ]
+    },
+    {
+      "it": "la collana",
+      "fr": "collier",
+      "categories": [
+        "Accessoires"
+      ]
+    },
+    {
+      "it": "la collezione",
+      "fr": "collection",
+      "categories": [
+        "Beaux-arts et musées"
+      ]
+    },
+    {
+      "it": "la collina",
+      "fr": "colline",
+      "categories": [
+        "Reliefs et paysages"
+      ]
+    },
+    {
+      "it": "la commedia",
+      "fr": "comédie",
+      "categories": [
+        "Film et cinéma"
+      ]
+    },
+    {
+      "it": "la competizione",
+      "fr": "compétition",
+      "categories": [
+        "Événements sportifs"
+      ]
+    },
+    {
+      "it": "la conchiglia",
+      "fr": "coquillage",
+      "categories": [
+        "À la plage"
+      ]
+    },
+    {
+      "it": "la conclusione",
+      "fr": "fin",
+      "categories": [
+        "Périodes de temps"
+      ]
+    },
+    {
+      "it": "la coperta",
+      "fr": "couverture",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "la copia",
+      "fr": "copie",
+      "categories": [
+        "Communication écrite"
+      ]
+    },
+    {
+      "it": "la corda",
+      "fr": "corde, ficelle",
+      "categories": [
+        "Tâches ménagères et bricolage"
+      ]
+    },
+    {
+      "it": "la cornice",
+      "fr": "cadre",
+      "categories": [
+        "Beaux-arts et musées"
+      ]
+    },
+    {
+      "it": "la corsa",
+      "fr": "course",
+      "categories": [
+        "Événements sportifs"
+      ]
+    },
+    {
+      "it": "la cosa",
+      "fr": "chose",
+      "categories": [
+        "Concepts généraux de communication"
+      ]
+    },
+    {
+      "it": "la crema",
+      "fr": "crème",
+      "categories": [
+        "L'apparence physique",
+        "Salle de bain et articles de toilette"
+      ]
+    },
+    {
+      "it": "la crema solare",
+      "fr": "crème solaire",
+      "categories": [
+        "À la plage"
+      ]
+    },
+    {
+      "it": "la crociera",
+      "fr": "croisière",
+      "categories": [
+        "Voyages en mer (navires et ports)",
+        "Tourisme et visites"
+      ]
+    },
+    {
+      "it": "la cucina",
+      "fr": "cuisine",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "la cugina",
+      "fr": "cousine",
+      "categories": [
+        "Famille et relations"
+      ]
+    },
+    {
+      "it": "la cultura",
+      "fr": "culture",
+      "categories": [
+        "Beaux-arts et musées"
+      ]
+    },
+    {
+      "it": "la data",
+      "fr": "date",
+      "categories": [
+        "Périodes de temps"
+      ]
+    },
+    {
+      "it": "la decisione",
+      "fr": "décision",
+      "categories": [
+        "Autogestion et décisions"
+      ]
+    },
+    {
+      "it": "la decorazione",
+      "fr": "décoration",
+      "categories": [
+        "Fêtes et célébrations"
+      ]
+    },
+    {
+      "it": "la definizione",
+      "fr": "définition",
+      "categories": [
+        "Langue et linguistique"
+      ]
+    },
+    {
+      "it": "la dieta",
+      "fr": "régime",
+      "categories": [
+        "Cuisine et préparation des aliments"
+      ]
+    },
+    {
+      "it": "la discoteca",
+      "fr": "discothèque",
+      "categories": [
+        "Espaces et bâtiments publics"
+      ]
+    },
+    {
+      "it": "la discussione",
+      "fr": "dispute",
+      "categories": [
+        "Concepts généraux de communication"
+      ]
+    },
+    {
+      "it": "la dispensa",
+      "fr": "garde-manger",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "la doccia",
+      "fr": "douche",
+      "categories": [
+        "Salle de bain et articles de toilette"
+      ]
+    },
+    {
+      "it": "la domanda",
+      "fr": "question",
+      "categories": [
+        "Concepts généraux de communication"
+      ]
+    },
+    {
+      "it": "la domenica",
+      "fr": "dimanche",
+      "categories": [
+        "Jours de la semaine"
+      ]
+    },
+    {
+      "it": "la donna",
+      "fr": "femme",
+      "categories": [
+        "Étapes de la vie et âge"
+      ]
+    },
+    {
+      "it": "la fabbrica",
+      "fr": "usine",
+      "categories": [
+        "Espaces et bâtiments publics"
+      ]
+    },
+    {
+      "it": "la faccia",
+      "fr": "visage",
+      "categories": [
+        "Parties du corps et anatomie"
+      ]
+    },
+    {
+      "it": "la famiglia",
+      "fr": "famille",
+      "categories": [
+        "Famille et relations"
+      ]
+    },
+    {
+      "it": "la farina",
+      "fr": "farine",
+      "categories": [
+        "Produits laitiers et céréales"
+      ]
+    },
+    {
+      "it": "la farmacia",
+      "fr": "pharmacie",
+      "categories": [
+        "Pharmacie et médicaments"
+      ]
+    },
+    {
+      "it": "la fattoria",
+      "fr": "ferme",
+      "categories": [
+        "Jardinage et agriculture"
+      ]
+    },
+    {
+      "it": "la febbre",
+      "fr": "fièvre",
+      "categories": [
+        "Maladies et symptômes"
+      ]
+    },
+    {
+      "it": "la felpa",
+      "fr": "sweat",
+      "categories": [
+        "Vêtements"
+      ]
+    },
+    {
+      "it": "la ferita",
+      "fr": "plaie, blessure",
+      "categories": [
+        "Maladies et symptômes"
+      ]
+    },
+    {
+      "it": "la festa",
+      "fr": "fête",
+      "categories": [
+        "Fêtes et célébrations"
+      ]
+    },
+    {
+      "it": "la fetta",
+      "fr": "tranche, part",
+      "categories": [
+        "Cuisine et préparation des aliments"
+      ]
+    },
+    {
+      "it": "la figlia",
+      "fr": "fille",
+      "categories": [
+        "Famille et relations"
+      ]
+    },
+    {
+      "it": "la finale",
+      "fr": "finale",
+      "categories": [
+        "Événements sportifs"
+      ]
+    },
+    {
+      "it": "la fine",
+      "fr": "fin",
+      "categories": [
+        "Périodes de temps"
+      ]
+    },
+    {
+      "it": "la finestra",
+      "fr": "fenêtre",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "la firma",
+      "fr": "signature",
+      "categories": [
+        "Communication écrite",
+        "Les données personnelles"
+      ]
+    },
+    {
+      "it": "la foca",
+      "fr": "phoque",
+      "categories": [
+        "Animaux aquatiques"
+      ]
+    },
+    {
+      "it": "la forchetta",
+      "fr": "fourchette",
+      "categories": [
+        "Cuisine et préparation des aliments"
+      ]
+    },
+    {
+      "it": "la foresta",
+      "fr": "forêt",
+      "categories": [
+        "Reliefs et paysages"
+      ]
+    },
+    {
+      "it": "la forma",
+      "fr": "forme",
+      "categories": [
+        "Concepts généraux de communication"
+      ]
+    },
+    {
+      "it": "la fortuna",
+      "fr": "chance",
+      "categories": [
+        "Conversation et expressions sociales"
+      ]
+    },
+    {
+      "it": "la foto",
+      "fr": "photo, photographie",
+      "categories": [
+        "Photographie"
+      ]
+    },
+    {
+      "it": "la fronte",
+      "fr": "front",
+      "categories": [
+        "Parties du corps et anatomie"
+      ]
+    },
+    {
+      "it": "la frontiera",
+      "fr": "frontière",
+      "categories": [
+        "Gouvernement et politique"
+      ]
+    },
+    {
+      "it": "la frutta",
+      "fr": "fruit",
+      "categories": [
+        "Fruits et fruits secs"
+      ]
+    },
+    {
+      "it": "la gabbia",
+      "fr": "cage",
+      "categories": [
+        "Habitats et structures",
+        "Soins et équipement"
+      ]
+    },
+    {
+      "it": "la galleria",
+      "fr": "galerie",
+      "categories": [
+        "Beaux-arts et musées"
+      ]
+    },
+    {
+      "it": "la gamba",
+      "fr": "jambe",
+      "categories": [
+        "Parties du corps et anatomie"
+      ]
+    },
+    {
+      "it": "la gamba",
+      "fr": "pied (objet)",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "la gardenia",
+      "fr": "gardénia",
+      "categories": [
+        "Plantes et arbres"
+      ]
+    },
+    {
+      "it": "la gelateria",
+      "fr": "glacier",
+      "categories": [
+        "Magasins et boutiques"
+      ]
+    },
+    {
+      "it": "la giacca",
+      "fr": "veste",
+      "categories": [
+        "Vêtements"
+      ]
+    },
+    {
+      "it": "la gioielleria",
+      "fr": "bijouterie",
+      "categories": [
+        "Magasins et boutiques"
+      ]
+    },
+    {
+      "it": "la giustizia",
+      "fr": "justice",
+      "categories": [
+        "Droit et justice"
+      ]
+    },
+    {
+      "it": "la gomma",
+      "fr": "gomme",
+      "categories": [
+        "En classe"
+      ]
+    },
+    {
+      "it": "la gondola",
+      "fr": "gondole",
+      "categories": [
+        "Voyages en mer (navires et ports)"
+      ]
+    },
+    {
+      "it": "la gonna",
+      "fr": "jupe",
+      "categories": [
+        "Vêtements"
+      ]
+    },
+    {
+      "it": "la grammatica",
+      "fr": "grammaire",
+      "categories": [
+        "Langue et linguistique"
+      ]
+    },
+    {
+      "it": "la guida",
+      "fr": "guide",
+      "categories": [
+        "Tourisme et visites"
+      ]
+    },
+    {
+      "it": "la guida",
+      "fr": "guide touristique",
+      "categories": [
+        "Tourisme et visites"
+      ]
+    },
+    {
+      "it": "la lampada",
+      "fr": "lampe",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "la lana",
+      "fr": "laine",
+      "categories": [
+        "Matériaux"
+      ]
+    },
+    {
+      "it": "la lasagna",
+      "fr": "lasagne",
+      "categories": [
+        "Plats et repas"
+      ]
+    },
+    {
+      "it": "la lattina",
+      "fr": "boîte, canette",
+      "categories": [
+        "Cuisine et préparation des aliments"
+      ]
+    },
+    {
+      "it": "la lattuga",
+      "fr": "laitue",
+      "categories": [
+        "Légumes"
+      ]
+    },
+    {
+      "it": "la lavagna",
+      "fr": "tableau",
+      "categories": [
+        "En classe"
+      ]
+    },
+    {
+      "it": "la lavanderia",
+      "fr": "laverie automatique",
+      "categories": [
+        "Magasins et boutiques"
+      ]
+    },
+    {
+      "it": "la legge",
+      "fr": "loi, droit",
+      "categories": [
+        "Droit et justice"
+      ]
+    },
+    {
+      "it": "la lettera",
+      "fr": "lettre",
+      "categories": [
+        "Communication écrite",
+        "Langue et linguistique",
+        "Alphabet et lettres"
+      ]
+    },
+    {
+      "it": "la lezione",
+      "fr": "cours, leçon",
+      "categories": [
+        "En classe"
+      ]
+    },
+    {
+      "it": "la libreria",
+      "fr": "bibliothèque (meuble), étagère",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "la libreria",
+      "fr": "librairie",
+      "categories": [
+        "Magasins et boutiques"
+      ]
+    },
+    {
+      "it": "la limonata",
+      "fr": "limonade",
+      "categories": [
+        "Boissons"
+      ]
+    },
+    {
+      "it": "la lingua",
+      "fr": "langue",
+      "categories": [
+        "Les données personnelles"
+      ]
+    },
+    {
+      "it": "la lingua madre",
+      "fr": "langue maternelle",
+      "categories": [
+        "Langue et linguistique"
+      ]
+    },
+    {
+      "it": "la lingua straniera",
+      "fr": "langue étrangère",
+      "categories": [
+        "Les données personnelles",
+        "Tourisme et visites"
+      ]
+    },
+    {
+      "it": "la lista",
+      "fr": "liste",
+      "categories": [
+        "Communication écrite"
+      ]
+    },
+    {
+      "it": "la luce",
+      "fr": "lumière",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "la luna",
+      "fr": "lune",
+      "categories": [
+        "L'espace"
+      ]
+    },
+    {
+      "it": "la macchina",
+      "fr": "machine",
+      "categories": [
+        "Tâches ménagères et bricolage"
+      ]
+    },
+    {
+      "it": "la macchina",
+      "fr": "voiture",
+      "categories": [
+        "Conduite et véhicules"
+      ]
+    },
+    {
+      "it": "la macchina fotografica",
+      "fr": "appareil photo",
+      "categories": [
+        "Photographie"
+      ]
+    },
+    {
+      "it": "la macedonia",
+      "fr": "salade de fruits",
+      "categories": [
+        "Plats et repas"
+      ]
+    },
+    {
+      "it": "la macelleria",
+      "fr": "boucherie",
+      "categories": [
+        "Magasins et boutiques"
+      ]
+    },
+    {
+      "it": "la madre",
+      "fr": "mère",
+      "categories": [
+        "Famille et relations"
+      ]
+    },
+    {
+      "it": "la maglietta",
+      "fr": "t-shirt",
+      "categories": [
+        "Vêtements"
+      ]
+    },
+    {
+      "it": "la mappa",
+      "fr": "carte",
+      "categories": [
+        "Navigation et directions"
+      ]
+    },
+    {
+      "it": "la marmellata",
+      "fr": "confiture",
+      "categories": [
+        "Sucreries et desserts"
+      ]
+    },
+    {
+      "it": "la maschera",
+      "fr": "masque",
+      "categories": [
+        "Fêtes et célébrations"
+      ]
+    },
+    {
+      "it": "la matematica",
+      "fr": "mathématiques",
+      "categories": [
+        "Mathématiques"
+      ]
+    },
+    {
+      "it": "la materia",
+      "fr": "matière",
+      "categories": [
+        "Étapes éducatives et établissements"
+      ]
+    },
+    {
+      "it": "la matita",
+      "fr": "crayon",
+      "categories": [
+        "En classe"
+      ]
+    },
+    {
+      "it": "la mattina",
+      "fr": "matin",
+      "categories": [
+        "Moments de la journée"
+      ]
+    },
+    {
+      "it": "la medaglia",
+      "fr": "médaille",
+      "categories": [
+        "Événements sportifs"
+      ]
+    },
+    {
+      "it": "la medicina",
+      "fr": "médicament",
+      "categories": [
+        "Pharmacie et médicaments"
+      ]
+    },
+    {
+      "it": "la mela",
+      "fr": "pomme",
+      "categories": [
+        "Fruits et fruits secs"
+      ]
+    },
+    {
+      "it": "la memoria",
+      "fr": "mémoire",
+      "categories": [
+        "Processus mentaux et cognition"
+      ]
+    },
+    {
+      "it": "la mensola",
+      "fr": "étagère",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "la metropolitana",
+      "fr": "métro",
+      "categories": [
+        "Transports en commun (bus et trains)"
+      ]
+    },
+    {
+      "it": "la moda",
+      "fr": "mode",
+      "categories": [
+        "Mode et design vestimentaire"
+      ]
+    },
+    {
+      "it": "la moglie",
+      "fr": "femme, épouse",
+      "categories": [
+        "Famille et relations"
+      ]
+    },
+    {
+      "it": "la moneta",
+      "fr": "pièce",
+      "categories": [
+        "Économie et finance"
+      ]
+    },
+    {
+      "it": "la montagna",
+      "fr": "montagne",
+      "categories": [
+        "Reliefs et paysages"
+      ]
+    },
+    {
+      "it": "la morte",
+      "fr": "mort",
+      "categories": [
+        "Étapes de la vie et âge"
+      ]
+    },
+    {
+      "it": "la mostra",
+      "fr": "exposition",
+      "categories": [
+        "Beaux-arts et musées"
+      ]
+    },
+    {
+      "it": "la moto",
+      "fr": "moto",
+      "categories": [
+        "Conduite et véhicules"
+      ]
+    },
+    {
+      "it": "la motocicletta",
+      "fr": "moto",
+      "categories": [
+        "Conduite et véhicules"
+      ]
+    },
+    {
+      "it": "la musica",
+      "fr": "musique",
+      "categories": [
+        "Musique"
+      ]
+    },
+    {
+      "it": "la musica classica",
+      "fr": "musique classique",
+      "categories": [
+        "Musique"
+      ]
+    },
+    {
+      "it": "la natura",
+      "fr": "nature",
+      "categories": [
+        "Plantes et arbres"
+      ]
+    },
+    {
+      "it": "la nave",
+      "fr": "bateau",
+      "categories": [
+        "Voyages en mer (navires et ports)"
+      ]
+    },
+    {
+      "it": "la nipote",
+      "fr": "petite-fille",
+      "categories": [
+        "Famille et relations"
+      ]
+    },
+    {
+      "it": "la nonna",
+      "fr": "grand-mère",
+      "categories": [
+        "Famille et relations"
+      ]
+    },
+    {
+      "it": "la notizia",
+      "fr": "nouvelle, information",
+      "categories": [
+        "Concepts généraux de communication"
+      ]
+    },
+    {
+      "it": "la notte",
+      "fr": "nuit, soir",
+      "categories": [
+        "Moments de la journée"
+      ]
+    },
+    {
+      "it": "la padella",
+      "fr": "poêle à frire",
+      "categories": [
+        "Cuisine et préparation des aliments"
+      ]
+    },
+    {
+      "it": "la pagina",
+      "fr": "page",
+      "categories": [
+        "Communication écrite"
+      ]
+    },
+    {
+      "it": "la pala",
+      "fr": "pelle",
+      "categories": [
+        "Jardinage et agriculture"
+      ]
+    },
+    {
+      "it": "la palestra",
+      "fr": "salle de sport, gymnase",
+      "categories": [
+        "Espaces et bâtiments publics"
+      ]
+    },
+    {
+      "it": "la palla",
+      "fr": "balle",
+      "categories": [
+        "Le sport"
+      ]
+    },
+    {
+      "it": "la pallacanestro",
+      "fr": "basket",
+      "categories": [
+        "Le sport"
+      ]
+    },
+    {
+      "it": "la panchina",
+      "fr": "banc",
+      "categories": [
+        "Rues et routes"
+      ]
+    },
+    {
+      "it": "la panna",
+      "fr": "crème",
+      "categories": [
+        "Produits laitiers et céréales"
+      ]
+    },
+    {
+      "it": "la parete",
+      "fr": "mur",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "la parola",
+      "fr": "mot, parole",
+      "categories": [
+        "Langue et linguistique"
+      ]
+    },
+    {
+      "it": "la partenza",
+      "fr": "départ",
+      "categories": [
+        "Voyages aériens et aéroports"
+      ]
+    },
+    {
+      "it": "la partita",
+      "fr": "match",
+      "categories": [
+        "Événements sportifs"
+      ]
+    },
+    {
+      "it": "la passerella",
+      "fr": "podium",
+      "categories": [
+        "Mode et design vestimentaire"
+      ]
+    },
+    {
+      "it": "la pasta",
+      "fr": "pâtes",
+      "categories": [
+        "Produits laitiers et céréales"
+      ]
+    },
+    {
+      "it": "la patata",
+      "fr": "pomme de terre",
+      "categories": [
+        "Légumes"
+      ]
+    },
+    {
+      "it": "la pausa",
+      "fr": "repos, pause",
+      "categories": [
+        "Activités et routines quotidiennes"
+      ]
+    },
+    {
+      "it": "la pelle",
+      "fr": "peau",
+      "categories": [
+        "Parties du corps et anatomie"
+      ]
+    },
+    {
+      "it": "la pena",
+      "fr": "punition",
+      "categories": [
+        "Crime et châtiment",
+        "Droit et justice"
+      ]
+    },
+    {
+      "it": "la penna",
+      "fr": "stylo",
+      "categories": [
+        "En classe"
+      ]
+    },
+    {
+      "it": "la pentola",
+      "fr": "marmite",
+      "categories": [
+        "Cuisine et préparation des aliments"
+      ]
+    },
+    {
+      "it": "la pera",
+      "fr": "poire",
+      "categories": [
+        "Fruits et fruits secs"
+      ]
+    },
+    {
+      "it": "la persona",
+      "fr": "personne",
+      "categories": [
+        "Les données personnelles"
+      ]
+    },
+    {
+      "it": "la pianta",
+      "fr": "plante",
+      "categories": [
+        "Plantes et arbres"
+      ]
+    },
+    {
+      "it": "la piazza",
+      "fr": "place",
+      "categories": [
+        "Espaces et bâtiments publics"
+      ]
+    },
+    {
+      "it": "la piscina",
+      "fr": "piscine",
+      "categories": [
+        "Espaces et bâtiments publics"
+      ]
+    },
+    {
+      "it": "la pittura",
+      "fr": "peinture",
+      "categories": [
+        "Tâches ménagères et bricolage"
+      ]
+    },
+    {
+      "it": "la pizza",
+      "fr": "pizza",
+      "categories": [
+        "Plats et repas"
+      ]
+    },
+    {
+      "it": "la poesia",
+      "fr": "poème",
+      "categories": [
+        "Littérature"
+      ]
+    },
+    {
+      "it": "la poetessa",
+      "fr": "poétesse",
+      "categories": [
+        "Littérature"
+      ]
+    },
+    {
+      "it": "la polizia",
+      "fr": "police",
+      "categories": [
+        "Gouvernement et politique"
+      ]
+    },
+    {
+      "it": "la poltrona",
+      "fr": "fauteuil",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "la porta",
+      "fr": "porte",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "la porzione",
+      "fr": "portion",
+      "categories": [
+        "Plats et repas"
+      ]
+    },
+    {
+      "it": "la prenotazione",
+      "fr": "réservation",
+      "categories": [
+        "Hébergement (hôtels et logement)"
+      ]
+    },
+    {
+      "it": "la prima mattina",
+      "fr": "aube",
+      "categories": [
+        "Moments de la journée"
+      ]
+    },
+    {
+      "it": "la primavera",
+      "fr": "printemps",
+      "categories": [
+        "Mois et saisons"
+      ]
+    },
+    {
+      "it": "la profumeria",
+      "fr": "parfumerie",
+      "categories": [
+        "Magasins et boutiques"
+      ]
+    },
+    {
+      "it": "la radio",
+      "fr": "radio",
+      "categories": [
+        "Les médias (presse, TV et radio)"
+      ]
+    },
+    {
+      "it": "la ragione",
+      "fr": "motif, raison",
+      "categories": [
+        "Concepts généraux de communication"
+      ]
+    },
+    {
+      "it": "la rana",
+      "fr": "grenouille",
+      "categories": [
+        "Reptiles et amphibiens"
+      ]
+    },
+    {
+      "it": "la reception",
+      "fr": "réception",
+      "categories": [
+        "Hébergement (hôtels et logement)"
+      ]
+    },
+    {
+      "it": "la ricetta",
+      "fr": "recette",
+      "categories": [
+        "Cuisine et préparation des aliments"
+      ]
+    },
+    {
+      "it": "la riparazione",
+      "fr": "réparation",
+      "categories": [
+        "Tâches ménagères et bricolage"
+      ]
+    },
+    {
+      "it": "la risposta",
+      "fr": "réponse",
+      "categories": [
+        "Concepts généraux de communication"
+      ]
+    },
+    {
+      "it": "la rivista",
+      "fr": "magazine, revue",
+      "categories": [
+        "Les médias (presse, TV et radio)"
+      ]
+    },
+    {
+      "it": "la rosa",
+      "fr": "rose",
+      "categories": [
+        "Plantes et arbres"
+      ]
+    },
+    {
+      "it": "la sabbia",
+      "fr": "sable",
+      "categories": [
+        "Reliefs et paysages",
+        "À la plage"
+      ]
+    },
+    {
+      "it": "la salsa",
+      "fr": "sauce",
+      "categories": [
+        "Condiments et épices"
+      ]
+    },
+    {
+      "it": "la salsiccia",
+      "fr": "saucisse",
+      "categories": [
+        "Viande et poisson"
+      ]
+    },
+    {
+      "it": "la salute",
+      "fr": "santé",
+      "categories": [
+        "Santé et fonctions corporelles"
+      ]
+    },
+    {
+      "it": "la saponetta",
+      "fr": "savonnette",
+      "categories": [
+        "Salle de bain et articles de toilette"
+      ]
+    },
+    {
+      "it": "la scala",
+      "fr": "échelle",
+      "categories": [
+        "Tâches ménagères et bricolage"
+      ]
+    },
+    {
+      "it": "la scarpa",
+      "fr": "chaussure",
+      "categories": [
+        "Chaussures"
+      ]
+    },
+    {
+      "it": "la scatola",
+      "fr": "boîte",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "la scatola degli attrezzi",
+      "fr": "boîte à outils",
+      "categories": [
+        "Tâches ménagères et bricolage"
+      ]
+    },
+    {
+      "it": "la schiena",
+      "fr": "dos",
+      "categories": [
+        "Parties du corps et anatomie"
+      ]
+    },
+    {
+      "it": "la sciarpa",
+      "fr": "écharpe",
+      "categories": [
+        "Accessoires"
+      ]
+    },
+    {
+      "it": "la scimmia",
+      "fr": "singe",
+      "categories": [
+        "Mammifères terrestres"
+      ]
+    },
+    {
+      "it": "la scultura",
+      "fr": "sculpture",
+      "categories": [
+        "Beaux-arts et musées"
+      ]
+    },
+    {
+      "it": "la scuola",
+      "fr": "école",
+      "categories": [
+        "Étapes éducatives et établissements",
+        "Espaces et bâtiments publics"
+      ]
+    },
+    {
+      "it": "la sedia",
+      "fr": "chaise",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "la sera",
+      "fr": "soirée, soir",
+      "categories": [
+        "Moments de la journée"
+      ]
+    },
+    {
+      "it": "la seta",
+      "fr": "soie",
+      "categories": [
+        "Matériaux"
+      ]
+    },
+    {
+      "it": "la settimana",
+      "fr": "semaine",
+      "categories": [
+        "Périodes de temps"
+      ]
+    },
+    {
+      "it": "la sfilata di moda",
+      "fr": "défilé de mode",
+      "categories": [
+        "Mode et design vestimentaire"
+      ]
+    },
+    {
+      "it": "la signora",
+      "fr": "dame, madame",
+      "categories": [
+        "Les données personnelles"
+      ]
+    },
+    {
+      "it": "la soluzione",
+      "fr": "solution",
+      "categories": [
+        "Mathématiques"
+      ]
+    },
+    {
+      "it": "la sorella",
+      "fr": "sœur",
+      "categories": [
+        "Famille et relations"
+      ]
+    },
+    {
+      "it": "la sorpresa",
+      "fr": "surprise",
+      "categories": [
+        "Fêtes et célébrations"
+      ]
+    },
+    {
+      "it": "la spia",
+      "fr": "espion",
+      "categories": [
+        "Professions de services généraux"
+      ]
+    },
+    {
+      "it": "la spiaggia",
+      "fr": "plage",
+      "categories": [
+        "À la plage"
+      ]
+    },
+    {
+      "it": "la sposa",
+      "fr": "mariée",
+      "categories": [
+        "Famille et relations"
+      ]
+    },
+    {
+      "it": "la squadra",
+      "fr": "équipe",
+      "categories": [
+        "Le sport"
+      ]
+    },
+    {
+      "it": "la stagione",
+      "fr": "saison",
+      "categories": [
+        "Mois et saisons"
+      ]
+    },
+    {
+      "it": "la stazione",
+      "fr": "gare",
+      "categories": [
+        "Transports en commun (bus et trains)"
+      ]
+    },
+    {
+      "it": "la stella",
+      "fr": "étoile",
+      "categories": [
+        "L'espace"
+      ]
+    },
+    {
+      "it": "la stella del cinema",
+      "fr": "star de cinéma",
+      "categories": [
+        "Film et cinéma",
+        "Professions artistiques et du divertissement"
+      ]
+    },
+    {
+      "it": "la storia",
+      "fr": "histoire",
+      "categories": [
+        "Étapes éducatives et établissements"
+      ]
+    },
+    {
+      "it": "la strada",
+      "fr": "rue",
+      "categories": [
+        "Rues et routes"
+      ]
+    },
+    {
+      "it": "la stufa",
+      "fr": "radiateur",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "la sveglia",
+      "fr": "réveil",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "la taglia",
+      "fr": "taille",
+      "categories": [
+        "Mode et design vestimentaire"
+      ]
+    },
+    {
+      "it": "la tariffa",
+      "fr": "prix",
+      "categories": [
+        "Transports en commun (bus et trains)"
+      ]
+    },
+    {
+      "it": "la tartaruga",
+      "fr": "tortue",
+      "categories": [
+        "Reptiles et amphibiens"
+      ]
+    },
+    {
+      "it": "la tastiera",
+      "fr": "clavier",
+      "categories": [
+        "Ordinateurs et internet"
+      ]
+    },
+    {
+      "it": "la tazza",
+      "fr": "tasse",
+      "categories": [
+        "Boissons"
+      ]
+    },
+    {
+      "it": "la tecnologia",
+      "fr": "technologie",
+      "categories": [
+        "Ordinateurs et internet"
+      ]
+    },
+    {
+      "it": "la televisione",
+      "fr": "télévision",
+      "categories": [
+        "Les médias (presse, TV et radio)"
+      ]
+    },
+    {
+      "it": "la teoria",
+      "fr": "théorie",
+      "categories": [
+        "Recherche scientifique"
+      ]
+    },
+    {
+      "it": "la testa",
+      "fr": "tête",
+      "categories": [
+        "Parties du corps et anatomie"
+      ]
+    },
+    {
+      "it": "la tigre",
+      "fr": "tigre",
+      "categories": [
+        "Mammifères terrestres"
+      ]
+    },
+    {
+      "it": "la torcia",
+      "fr": "lampe de poche",
+      "categories": [
+        "Camping et randonnée"
+      ]
+    },
+    {
+      "it": "la torta",
+      "fr": "tarte, gâteau",
+      "categories": [
+        "Sucreries et desserts"
+      ]
+    },
+    {
+      "it": "la tovaglia",
+      "fr": "nappe",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "la traduzione",
+      "fr": "traduction",
+      "categories": [
+        "Langue et linguistique"
+      ]
+    },
+    {
+      "it": "la tuta",
+      "fr": "survêtement",
+      "categories": [
+        "Vêtements"
+      ]
+    },
+    {
+      "it": "la vacanza",
+      "fr": "vacances",
+      "categories": [
+        "Tourisme et visites"
+      ]
+    },
+    {
+      "it": "la valigetta",
+      "fr": "porte-documents",
+      "categories": [
+        "Lieu de travail et responsabilités"
+      ]
+    },
+    {
+      "it": "la valigia",
+      "fr": "valise",
+      "categories": [
+        "Voyages aériens et aéroports"
+      ]
+    },
+    {
+      "it": "la vasca da bagno",
+      "fr": "baignoire",
+      "categories": [
+        "Salle de bain et articles de toilette"
+      ]
+    },
+    {
+      "it": "la veranda",
+      "fr": "porche, véranda",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "la verdura",
+      "fr": "légume",
+      "categories": [
+        "Légumes"
+      ]
+    },
+    {
+      "it": "la vetrina",
+      "fr": "vitrine",
+      "categories": [
+        "Magasins et boutiques"
+      ]
+    },
+    {
+      "it": "la villa",
+      "fr": "villa",
+      "categories": [
+        "Choisir une maison (recherche de logement)"
+      ]
+    },
+    {
+      "it": "la visita",
+      "fr": "visite",
+      "categories": [
+        "Tourisme et visites"
+      ]
+    },
+    {
+      "it": "la vita",
+      "fr": "vie",
+      "categories": [
+        "Étapes de la vie et âge"
+      ]
+    },
+    {
+      "it": "la vita sociale",
+      "fr": "vie sociale",
+      "categories": [
+        "Fêtes et célébrations"
+      ]
+    },
+    {
+      "it": "la vittima",
+      "fr": "victime",
+      "categories": [
+        "Crime et châtiment"
+      ]
+    },
+    {
+      "it": "la zampa",
+      "fr": "patte",
+      "categories": [
+        "Parties et caractéristiques"
+      ]
+    },
+    {
+      "it": "la zebra",
+      "fr": "zèbre",
+      "categories": [
+        "Mammifères terrestres"
+      ]
+    },
+    {
+      "it": "la zia",
+      "fr": "tante",
+      "categories": [
+        "Famille et relations"
+      ]
+    },
+    {
+      "it": "la zucchina",
+      "fr": "courgette",
+      "categories": [
+        "Légumes"
+      ]
+    },
+    {
+      "it": "la zuppa",
+      "fr": "soupe",
+      "categories": [
+        "Plats et repas"
+      ]
+    },
+    {
+      "it": "lanciare",
+      "fr": "lancer, jeter",
+      "categories": [
+        "Actions des mains et des bras"
+      ]
+    },
+    {
+      "it": "largo",
+      "fr": "large",
+      "categories": [
+        "Formes et tailles",
+        "Taille et dimensions"
+      ]
+    },
+    {
+      "it": "lasciare",
+      "fr": "abandonner, laisser",
+      "categories": [
+        "Actions relationnelles et de soutien"
+      ]
+    },
+    {
+      "it": "lavare",
+      "fr": "laver",
+      "categories": [
+        "Salle de bain et articles de toilette",
+        "Tâches ménagères et bricolage"
+      ]
+    },
+    {
+      "it": "lavorare",
+      "fr": "travailler",
+      "categories": [
+        "Lieu de travail et responsabilités"
+      ]
+    },
+    {
+      "it": "le bretelle",
+      "fr": "bretelles",
+      "categories": [
+        "Accessoires"
+      ]
+    },
+    {
+      "it": "le carte",
+      "fr": "cartes",
+      "categories": [
+        "Loisirs et jeux"
+      ]
+    },
+    {
+      "it": "le ferie",
+      "fr": "congé",
+      "categories": [
+        "Lieu de travail et responsabilités"
+      ]
+    },
+    {
+      "it": "le forbici",
+      "fr": "ciseaux",
+      "categories": [
+        "Tâches ménagères et bricolage"
+      ]
+    },
+    {
+      "it": "le istruzioni",
+      "fr": "instructions",
+      "categories": [
+        "Communication écrite"
+      ]
+    },
+    {
+      "it": "le pinze",
+      "fr": "pince",
+      "categories": [
+        "Tâches ménagères et bricolage"
+      ]
+    },
+    {
+      "it": "le scale",
+      "fr": "escalier",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "legale",
+      "fr": "légal",
+      "categories": [
+        "Droit et justice"
+      ]
+    },
+    {
+      "it": "leggere",
+      "fr": "lire",
+      "categories": [
+        "Communication écrite"
+      ]
+    },
+    {
+      "it": "lento",
+      "fr": "lent",
+      "categories": [
+        "Locomotion et mouvement de base"
+      ]
+    },
+    {
+      "it": "liscio",
+      "fr": "lisse",
+      "categories": [
+        "L'apparence physique"
+      ]
+    },
+    {
+      "it": "lo chef",
+      "fr": "chef (cuisinier)",
+      "categories": [
+        "Professions du service client"
+      ]
+    },
+    {
+      "it": "lo psicologo",
+      "fr": "psychologue",
+      "categories": [
+        "Services personnels et de santé"
+      ]
+    },
+    {
+      "it": "lo scalogno",
+      "fr": "échalote",
+      "categories": [
+        "Légumes"
+      ]
+    },
+    {
+      "it": "lo schermo",
+      "fr": "écran",
+      "categories": [
+        "Ordinateurs et internet"
+      ]
+    },
+    {
+      "it": "lo scherzo",
+      "fr": "blague",
+      "categories": [
+        "Communication verbale"
+      ]
+    },
+    {
+      "it": "lo scienziato",
+      "fr": "scientifique",
+      "categories": [
+        "Professions éducatives et académiques",
+        "Recherche scientifique"
+      ]
+    },
+    {
+      "it": "lo scivolo",
+      "fr": "toboggan",
+      "categories": [
+        "Espaces et bâtiments publics"
+      ]
+    },
+    {
+      "it": "lo scoiattolo",
+      "fr": "écureuil",
+      "categories": [
+        "Mammifères terrestres"
+      ]
+    },
+    {
+      "it": "lo sconosciuto",
+      "fr": "inconnu",
+      "categories": [
+        "Interaction sociale et courtoisie"
+      ]
+    },
+    {
+      "it": "lo sconto",
+      "fr": "remise",
+      "categories": [
+        "Au supermarché"
+      ]
+    },
+    {
+      "it": "lo scrittore",
+      "fr": "écrivain",
+      "categories": [
+        "Littérature",
+        "Professions des médias et de la communication"
+      ]
+    },
+    {
+      "it": "lo sgabello",
+      "fr": "tabouret",
+      "categories": [
+        "Pièces et meubles"
+      ]
+    },
+    {
+      "it": "lo shampoo",
+      "fr": "shampooing",
+      "categories": [
+        "Salle de bain et articles de toilette"
+      ]
+    },
+    {
+      "it": "lo spazio",
+      "fr": "espace",
+      "categories": [
+        "L'espace"
+      ]
+    },
+    {
+      "it": "lo spazio",
+      "fr": "espace, place",
+      "categories": [
+        "Taille et dimensions"
+      ]
+    },
+    {
+      "it": "lo specchio",
+      "fr": "miroir",
+      "categories": [
+        "Salle de bain et articles de toilette"
+      ]
+    },
+    {
+      "it": "lo spettacolo",
+      "fr": "spectacle, émission",
+      "categories": [
+        "Théâtre et arts du spectacle"
+      ]
+    },
+    {
+      "it": "lo spillo",
+      "fr": "épingle",
+      "categories": [
+        "Accessoires"
+      ]
+    },
+    {
+      "it": "lo spogliatoio",
+      "fr": "vestiaire",
+      "categories": [
+        "Le sport"
+      ]
+    },
+    {
+      "it": "lo sposo",
+      "fr": "marié",
+      "categories": [
+        "Famille et relations"
+      ]
+    },
+    {
+      "it": "lo spuntino",
+      "fr": "en-cas",
+      "categories": [
+        "Plats et repas"
+      ]
+    },
+    {
+      "it": "lo stadio",
+      "fr": "stade",
+      "categories": [
+        "Événements sportifs"
+      ]
+    },
+    {
+      "it": "lo stagno",
+      "fr": "étang",
+      "categories": [
+        "Reliefs et paysages"
+      ]
+    },
+    {
+      "it": "lo stile",
+      "fr": "style",
+      "categories": [
+        "Mode et design vestimentaire"
+      ]
+    },
+    {
+      "it": "lo stilista",
+      "fr": "créateur de mode",
+      "categories": [
+        "Mode et design vestimentaire"
+      ]
+    },
+    {
+      "it": "lo stivale",
+      "fr": "botte",
+      "categories": [
+        "Chaussures"
+      ]
+    },
+    {
+      "it": "lo stomaco",
+      "fr": "estomac",
+      "categories": [
+        "Parties du corps et anatomie"
+      ]
+    },
+    {
+      "it": "lo straniero",
+      "fr": "étranger",
+      "categories": [
+        "Les données personnelles"
+      ]
+    },
+    {
+      "it": "lo strumento",
+      "fr": "instrument",
+      "categories": [
+        "Musique"
+      ]
+    },
+    {
+      "it": "lo struzzo",
+      "fr": "autruche",
+      "categories": [
+        "Oiseaux"
+      ]
+    },
+    {
+      "it": "lo studente",
+      "fr": "élève, étudiant",
+      "categories": [
+        "Étapes éducatives et établissements"
+      ]
+    },
+    {
+      "it": "lo stufato",
+      "fr": "ragoût",
+      "categories": [
+        "Plats et repas"
+      ]
+    },
+    {
+      "it": "lo svago",
+      "fr": "temps libre",
+      "categories": [
+        "Loisirs et jeux"
+      ]
+    },
+    {
+      "it": "lo zaino",
+      "fr": "sac à dos",
+      "categories": [
+        "Camping et randonnée"
+      ]
+    },
+    {
+      "it": "lo zio",
+      "fr": "oncle",
+      "categories": [
+        "Famille et relations"
+      ]
+    },
+    {
+      "it": "lo zoo",
+      "fr": "zoo",
+      "categories": [
+        "Tourisme et visites"
+      ]
+    },
+    {
+      "it": "lo zucchero",
+      "fr": "sucre",
+      "categories": [
+        "Condiments et épices"
+      ]
+    },
+    {
+      "it": "locale",
+      "fr": "local, du coin",
+      "categories": [
+        "Navigation et directions"
+      ]
+    },
+    {
+      "it": "lontano",
+      "fr": "lointain",
+      "categories": [
+        "Taille et dimensions"
+      ]
+    },
+    {
+      "it": "lucidare",
+      "fr": "polir",
+      "categories": [
+        "Propriétés visuelles",
+        "Texture et surface"
+      ]
+    },
+    {
+      "it": "luglio",
+      "fr": "juillet",
+      "categories": [
+        "Mois et saisons"
+      ]
+    },
+    {
+      "it": "lungo",
+      "fr": "long",
+      "categories": [
+        "Taille et dimensions",
+        "Périodes de temps"
+      ]
+    },
+    {
+      "it": "maggio",
+      "fr": "mai",
+      "categories": [
+        "Mois et saisons"
+      ]
+    },
+    {
+      "it": "magro",
+      "fr": "mince",
+      "categories": [
+        "L'apparence physique"
+      ]
+    },
+    {
+      "it": "malato",
+      "fr": "malade",
+      "categories": [
+        "Maladies et symptômes"
+      ]
+    },
+    {
+      "it": "mangiare",
+      "fr": "manger",
+      "categories": [
+        "Actions de la tête et du visage"
+      ]
+    },
+    {
+      "it": "mangiare",
+      "fr": "manger, prendre un repas",
+      "categories": [
+        "Activités et routines quotidiennes"
+      ]
+    },
+    {
+      "it": "manuale",
+      "fr": "manuel",
+      "categories": [
+        "Lieu de travail et responsabilités"
+      ]
+    },
+    {
+      "it": "marcio",
+      "fr": "pourri",
+      "categories": [
+        "États et conditions physiques"
+      ]
+    },
+    {
+      "it": "marzo",
+      "fr": "mars",
+      "categories": [
+        "Mois et saisons"
+      ]
+    },
+    {
+      "it": "memorizzare",
+      "fr": "mémoriser",
+      "categories": [
+        "Processus d'étude",
+        "Processus mentaux et cognition"
+      ]
+    },
+    {
+      "it": "mentire",
+      "fr": "mentir",
+      "categories": [
+        "Communication verbale"
+      ]
+    },
+    {
+      "it": "meraviglioso",
+      "fr": "merveilleux",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "mille",
+      "fr": "1000",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "mischiare",
+      "fr": "mélanger",
+      "categories": [
+        "Cuisine et préparation des aliments"
+      ]
+    },
+    {
+      "it": "misterioso",
+      "fr": "mystérieux",
+      "categories": [
+        "Personnalité et caractère"
+      ]
+    },
+    {
+      "it": "moderno",
+      "fr": "moderne",
+      "categories": [
+        "Mode et design vestimentaire"
+      ]
+    },
+    {
+      "it": "morire",
+      "fr": "mourir",
+      "categories": [
+        "Santé et fonctions corporelles"
+      ]
+    },
+    {
+      "it": "mosso",
+      "fr": "ondulé",
+      "categories": [
+        "L'apparence physique"
+      ]
+    },
+    {
+      "it": "mostrare",
+      "fr": "montrer",
+      "categories": [
+        "Manipulation et placement d'objets"
+      ]
+    },
+    {
+      "it": "motivato",
+      "fr": "motivé",
+      "categories": [
+        "Personnalité et caractère"
+      ]
+    },
+    {
+      "it": "nascondere",
+      "fr": "cacher",
+      "categories": [
+        "Concepts généraux de communication"
+      ]
+    },
+    {
+      "it": "nativo",
+      "fr": "natal",
+      "categories": [
+        "Langue et linguistique"
+      ]
+    },
+    {
+      "it": "naturale",
+      "fr": "naturel",
+      "categories": [
+        "Propriétés des matériaux"
+      ]
+    },
+    {
+      "it": "navigare",
+      "fr": "naviguer",
+      "categories": [
+        "Voyages en mer (navires et ports)"
+      ]
+    },
+    {
+      "it": "necessitare",
+      "fr": "avoir besoin, nécessiter",
+      "categories": [
+        "Autogestion et décisions"
+      ]
+    },
+    {
+      "it": "nero",
+      "fr": "noir",
+      "categories": [
+        "Les couleurs"
+      ]
+    },
+    {
+      "it": "nervoso",
+      "fr": "nerveux",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "nono",
+      "fr": "neuvième",
+      "categories": [
+        "Nombres ordinaux"
+      ]
+    },
+    {
+      "it": "normale",
+      "fr": "normal",
+      "categories": [
+        "Personnalité et caractère"
+      ]
+    },
+    {
+      "it": "novanta",
+      "fr": "90",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "nove",
+      "fr": "9",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "novecento",
+      "fr": "900",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "novembre",
+      "fr": "novembre",
+      "categories": [
+        "Mois et saisons"
+      ]
+    },
+    {
+      "it": "nuotare",
+      "fr": "nager",
+      "categories": [
+        "Activités physiques complexes",
+        "Le sport"
+      ]
+    },
+    {
+      "it": "nuovo",
+      "fr": "neuf, nouveau",
+      "categories": [
+        "États et conditions physiques"
+      ]
+    },
+    {
+      "it": "occupato",
+      "fr": "occupé, chargé",
+      "categories": [
+        "Activités et routines quotidiennes"
+      ]
+    },
+    {
+      "it": "offendere",
+      "fr": "offenser",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "offrire",
+      "fr": "inviter",
+      "categories": [
+        "Fêtes et célébrations",
+        "Interaction sociale et courtoisie"
+      ]
+    },
+    {
+      "it": "offrire",
+      "fr": "offrir",
+      "categories": [
+        "Interaction sociale et courtoisie"
+      ]
+    },
+    {
+      "it": "onesto",
+      "fr": "honnête, intègre",
+      "categories": [
+        "Personnalité et caractère"
+      ]
+    },
+    {
+      "it": "operare",
+      "fr": "opérer",
+      "categories": [
+        "Hôpital et clinique"
+      ]
+    },
+    {
+      "it": "ordinare",
+      "fr": "commander",
+      "categories": [
+        "Au restaurant"
+      ]
+    },
+    {
+      "it": "ordinare",
+      "fr": "ranger",
+      "categories": [
+        "Tâches ménagères et bricolage"
+      ]
+    },
+    {
+      "it": "ordinato",
+      "fr": "rangé, ordonné",
+      "categories": [
+        "Tâches ménagères et bricolage"
+      ]
+    },
+    {
+      "it": "organizzare",
+      "fr": "organiser",
+      "categories": [
+        "Manipulation et placement d'objets"
+      ]
+    },
+    {
+      "it": "ottanta",
+      "fr": "80",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "ottavo",
+      "fr": "huitième",
+      "categories": [
+        "Nombres ordinaux"
+      ]
+    },
+    {
+      "it": "ottimista",
+      "fr": "optimiste",
+      "categories": [
+        "Personnalité et caractère"
+      ]
+    },
+    {
+      "it": "otto",
+      "fr": "8",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "ottobre",
+      "fr": "octobre",
+      "categories": [
+        "Mois et saisons"
+      ]
+    },
+    {
+      "it": "ottocento",
+      "fr": "800",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "pagare",
+      "fr": "payer",
+      "categories": [
+        "Au supermarché"
+      ]
+    },
+    {
+      "it": "parcheggiare",
+      "fr": "garer",
+      "categories": [
+        "Conduite et véhicules"
+      ]
+    },
+    {
+      "it": "parlare",
+      "fr": "parler",
+      "categories": [
+        "Communication verbale"
+      ]
+    },
+    {
+      "it": "partire",
+      "fr": "partir",
+      "categories": [
+        "Locomotion et mouvement de base"
+      ]
+    },
+    {
+      "it": "passeggiare",
+      "fr": "se promener, se balader",
+      "categories": [
+        "Locomotion et mouvement de base"
+      ]
+    },
+    {
+      "it": "pelare",
+      "fr": "peler",
+      "categories": [
+        "Cuisine et préparation des aliments"
+      ]
+    },
+    {
+      "it": "pensare",
+      "fr": "penser, croire, trouver",
+      "categories": [
+        "Processus mentaux et cognition"
+      ]
+    },
+    {
+      "it": "percorrere",
+      "fr": "parcourir",
+      "categories": [
+        "Locomotion et mouvement de base"
+      ]
+    },
+    {
+      "it": "perdere",
+      "fr": "perdre",
+      "categories": [
+        "Événements sportifs",
+        "Perception et attention"
+      ]
+    },
+    {
+      "it": "perdere",
+      "fr": "perdre, dilapider",
+      "categories": [
+        "Autogestion et décisions"
+      ]
+    },
+    {
+      "it": "perdonare",
+      "fr": "pardonner",
+      "categories": [
+        "Actions relationnelles et de soutien"
+      ]
+    },
+    {
+      "it": "permettere",
+      "fr": "permettre, autoriser",
+      "categories": [
+        "Actions relationnelles et de soutien"
+      ]
+    },
+    {
+      "it": "pessimista",
+      "fr": "pessimiste",
+      "categories": [
+        "Personnalité et caractère"
+      ]
+    },
+    {
+      "it": "pettinare",
+      "fr": "peigner",
+      "categories": [
+        "Activités et routines quotidiennes"
+      ]
+    },
+    {
+      "it": "piacevole",
+      "fr": "agréable",
+      "categories": [
+        "Émotions et comportement",
+        "Personnalité et caractère"
+      ]
+    },
+    {
+      "it": "piangere",
+      "fr": "pleurer",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "pianificare",
+      "fr": "planifier, prévoir",
+      "categories": [
+        "Autogestion et décisions"
+      ]
+    },
+    {
+      "it": "piantare",
+      "fr": "planter",
+      "categories": [
+        "Jardinage et agriculture"
+      ]
+    },
+    {
+      "it": "piccolo",
+      "fr": "petit",
+      "categories": [
+        "L'apparence physique"
+      ]
+    },
+    {
+      "it": "piccolo",
+      "fr": "petit, jeune",
+      "categories": [
+        "Étapes de la vie et âge"
+      ]
+    },
+    {
+      "it": "pieno",
+      "fr": "plein",
+      "categories": [
+        "États et conditions physiques"
+      ]
+    },
+    {
+      "it": "popolare",
+      "fr": "populaire",
+      "categories": [
+        "Les médias (presse, TV et radio)"
+      ]
+    },
+    {
+      "it": "possibile",
+      "fr": "possible",
+      "categories": [
+        "Langue et linguistique"
+      ]
+    },
+    {
+      "it": "povero",
+      "fr": "pauvre",
+      "categories": [
+        "Questions sociales"
+      ]
+    },
+    {
+      "it": "pranzare",
+      "fr": "déjeuner",
+      "categories": [
+        "Plats et repas"
+      ]
+    },
+    {
+      "it": "precuocere",
+      "fr": "précuire",
+      "categories": [
+        "Cuisine et préparation des aliments"
+      ]
+    },
+    {
+      "it": "preferire",
+      "fr": "préférer",
+      "categories": [
+        "Autogestion et décisions"
+      ]
+    },
+    {
+      "it": "preferito",
+      "fr": "favori, préféré",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "preoccupare",
+      "fr": "préoccuper, inquiéter",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "preoccupato",
+      "fr": "préoccupé, inquiet",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "preparare",
+      "fr": "préparer",
+      "categories": [
+        "Manipulation et placement d'objets",
+        "Cuisine et préparation des aliments"
+      ]
+    },
+    {
+      "it": "presentare",
+      "fr": "présenter",
+      "categories": [
+        "Interaction sociale et courtoisie"
+      ]
+    },
+    {
+      "it": "primo",
+      "fr": "premier",
+      "categories": [
+        "Nombres ordinaux"
+      ]
+    },
+    {
+      "it": "promettere",
+      "fr": "promettre",
+      "categories": [
+        "Communication verbale"
+      ]
+    },
+    {
+      "it": "pronto",
+      "fr": "prêt",
+      "categories": [
+        "États et conditions physiques"
+      ]
+    },
+    {
+      "it": "provare",
+      "fr": "essayer",
+      "categories": [
+        "Processus d'étude"
+      ]
+    },
+    {
+      "it": "provare",
+      "fr": "essayer (vêtement)",
+      "categories": [
+        "Mode et design vestimentaire",
+        "Vêtements"
+      ]
+    },
+    {
+      "it": "provare",
+      "fr": "goûter, essayer",
+      "categories": [
+        "Sens et perception"
+      ]
+    },
+    {
+      "it": "provare",
+      "fr": "répéter",
+      "categories": [
+        "Théâtre et arts du spectacle"
+      ]
+    },
+    {
+      "it": "provare",
+      "fr": "tenter",
+      "categories": [
+        "Autogestion et décisions"
+      ]
+    },
+    {
+      "it": "pulire",
+      "fr": "nettoyer",
+      "categories": [
+        "Tâches ménagères et bricolage"
+      ]
+    },
+    {
+      "it": "pulito",
+      "fr": "propre",
+      "categories": [
+        "États et conditions physiques"
+      ]
+    },
+    {
+      "it": "puntuale",
+      "fr": "ponctuel",
+      "categories": [
+        "Personnalité et caractère"
+      ]
+    },
+    {
+      "it": "quaranta",
+      "fr": "40",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "quarto",
+      "fr": "quatrième",
+      "categories": [
+        "Nombres ordinaux"
+      ]
+    },
+    {
+      "it": "quattordici",
+      "fr": "14",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "quattro",
+      "fr": "4",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "quattrocento",
+      "fr": "400",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "quindici",
+      "fr": "15",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "quinto",
+      "fr": "cinquième",
+      "categories": [
+        "Nombres ordinaux"
+      ]
+    },
+    {
+      "it": "radere",
+      "fr": "raser",
+      "categories": [
+        "Salle de bain et articles de toilette"
+      ]
+    },
+    {
+      "it": "rallegrare",
+      "fr": "faire plaisir, égayer",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "raro",
+      "fr": "rare",
+      "categories": [
+        "Périodes de temps"
+      ]
+    },
+    {
+      "it": "recitare",
+      "fr": "jouer",
+      "categories": [
+        "Théâtre et arts du spectacle",
+        "Professions artistiques et du divertissement"
+      ]
+    },
+    {
+      "it": "regalare",
+      "fr": "offrir",
+      "categories": [
+        "Fêtes et célébrations"
+      ]
+    },
+    {
+      "it": "riccio",
+      "fr": "bouclé",
+      "categories": [
+        "L'apparence physique"
+      ]
+    },
+    {
+      "it": "ricco",
+      "fr": "riche",
+      "categories": [
+        "Économie et finance"
+      ]
+    },
+    {
+      "it": "ricercare",
+      "fr": "faire des recherches",
+      "categories": [
+        "Recherche scientifique"
+      ]
+    },
+    {
+      "it": "ricevere",
+      "fr": "recevoir",
+      "categories": [
+        "Courrier et services postaux"
+      ]
+    },
+    {
+      "it": "ricordare",
+      "fr": "rappeler",
+      "categories": [
+        "Processus mentaux et cognition"
+      ]
+    },
+    {
+      "it": "ricordare",
+      "fr": "se souvenir, retenir",
+      "categories": [
+        "Processus mentaux et cognition"
+      ]
+    },
+    {
+      "it": "ridere",
+      "fr": "rire",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "riempire",
+      "fr": "remplir",
+      "categories": [
+        "Manipulation et placement d'objets"
+      ]
+    },
+    {
+      "it": "rifiutare",
+      "fr": "refuser",
+      "categories": [
+        "Communication verbale",
+        "Actions relationnelles et de soutien"
+      ]
+    },
+    {
+      "it": "riflettere",
+      "fr": "réfléchir",
+      "categories": [
+        "Processus mentaux et cognition"
+      ]
+    },
+    {
+      "it": "rilassare",
+      "fr": "relâcher, détendre, se détendre",
+      "categories": [
+        "Activités et routines quotidiennes"
+      ]
+    },
+    {
+      "it": "ringraziare",
+      "fr": "remercier",
+      "categories": [
+        "Conversation et expressions sociales",
+        "Interaction sociale et courtoisie"
+      ]
+    },
+    {
+      "it": "rinnovare",
+      "fr": "renouveler",
+      "categories": [
+        "Manipulation et placement d'objets"
+      ]
+    },
+    {
+      "it": "riparare",
+      "fr": "réparer",
+      "categories": [
+        "Tâches ménagères et bricolage"
+      ]
+    },
+    {
+      "it": "ripetere",
+      "fr": "répéter",
+      "categories": [
+        "Communication verbale"
+      ]
+    },
+    {
+      "it": "riposare",
+      "fr": "se détendre, se reposer",
+      "categories": [
+        "Activités et routines quotidiennes"
+      ]
+    },
+    {
+      "it": "risolvere",
+      "fr": "résoudre",
+      "categories": [
+        "Concepts généraux de communication"
+      ]
+    },
+    {
+      "it": "ristrutturare",
+      "fr": "réaménager, transformer",
+      "categories": [
+        "Tâches ménagères et bricolage"
+      ]
+    },
+    {
+      "it": "ritornare",
+      "fr": "retourner, revenir, rentrer",
+      "categories": [
+        "Locomotion et mouvement de base"
+      ]
+    },
+    {
+      "it": "romantico",
+      "fr": "romantique",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "rompere",
+      "fr": "casser",
+      "categories": [
+        "Manipulation et placement d'objets"
+      ]
+    },
+    {
+      "it": "rosso",
+      "fr": "rouge",
+      "categories": [
+        "Les couleurs"
+      ]
+    },
+    {
+      "it": "rotto",
+      "fr": "cassé",
+      "categories": [
+        "Maladies et symptômes"
+      ]
+    },
+    {
+      "it": "rumoroso",
+      "fr": "bruyant",
+      "categories": [
+        "Sens et perception"
+      ]
+    },
+    {
+      "it": "saggio",
+      "fr": "sage",
+      "categories": [
+        "Personnalité et caractère"
+      ]
+    },
+    {
+      "it": "salato",
+      "fr": "salé",
+      "categories": [
+        "Condiments et épices"
+      ]
+    },
+    {
+      "it": "saltare",
+      "fr": "sauter",
+      "categories": [
+        "Locomotion et mouvement de base"
+      ]
+    },
+    {
+      "it": "salvare",
+      "fr": "enregistrer",
+      "categories": [
+        "Ordinateurs et internet"
+      ]
+    },
+    {
+      "it": "salvare",
+      "fr": "secourir, sauver",
+      "categories": [
+        "Actions interactives et sociales"
+      ]
+    },
+    {
+      "it": "sano",
+      "fr": "sain, en bonne santé",
+      "categories": [
+        "Santé et fonctions corporelles"
+      ]
+    },
+    {
+      "it": "sbarcare",
+      "fr": "désembarquer",
+      "categories": [
+        "Voyages en mer (navires et ports)"
+      ]
+    },
+    {
+      "it": "scapolo",
+      "fr": "célibataire",
+      "categories": [
+        "Les données personnelles"
+      ]
+    },
+    {
+      "it": "scappare",
+      "fr": "fuir, s'échapper",
+      "categories": [
+        "Locomotion et mouvement de base"
+      ]
+    },
+    {
+      "it": "scaricare",
+      "fr": "télécharger",
+      "categories": [
+        "Ordinateurs et internet"
+      ]
+    },
+    {
+      "it": "scavare",
+      "fr": "creuser, bêcher",
+      "categories": [
+        "Jardinage et agriculture"
+      ]
+    },
+    {
+      "it": "sciare",
+      "fr": "skier",
+      "categories": [
+        "Activités physiques complexes",
+        "Le sport"
+      ]
+    },
+    {
+      "it": "scientifico",
+      "fr": "scientifique",
+      "categories": [
+        "Recherche scientifique"
+      ]
+    },
+    {
+      "it": "sconosciuto",
+      "fr": "inconnu",
+      "categories": [
+        "Concepts généraux de communication"
+      ]
+    },
+    {
+      "it": "scoprire",
+      "fr": "découvrir",
+      "categories": [
+        "Recherche scientifique"
+      ]
+    },
+    {
+      "it": "scordare",
+      "fr": "oublier",
+      "categories": [
+        "Processus mentaux et cognition"
+      ]
+    },
+    {
+      "it": "scrivere",
+      "fr": "écrire",
+      "categories": [
+        "Communication écrite"
+      ]
+    },
+    {
+      "it": "scuro",
+      "fr": "foncé",
+      "categories": [
+        "Les couleurs"
+      ]
+    },
+    {
+      "it": "scusare",
+      "fr": "excuser",
+      "categories": [
+        "Actions relationnelles et de soutien"
+      ]
+    },
+    {
+      "it": "secondo",
+      "fr": "deuxième, second",
+      "categories": [
+        "Nombres ordinaux"
+      ]
+    },
+    {
+      "it": "sedere",
+      "fr": "asseoir",
+      "categories": [
+        "Positionnement du corps et posture"
+      ]
+    },
+    {
+      "it": "sedici",
+      "fr": "16",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "seguire",
+      "fr": "suivre, obéir",
+      "categories": [
+        "Étiquette et conduite"
+      ]
+    },
+    {
+      "it": "sei",
+      "fr": "6",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "seicento",
+      "fr": "600",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "selvatico",
+      "fr": "sauvage",
+      "categories": [
+        "Concepts et caractéristiques"
+      ]
+    },
+    {
+      "it": "serio",
+      "fr": "sérieux, grave",
+      "categories": [
+        "Personnalité et caractère"
+      ]
+    },
+    {
+      "it": "servire",
+      "fr": "servir",
+      "categories": [
+        "Au restaurant"
+      ]
+    },
+    {
+      "it": "sessanta",
+      "fr": "60",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "sesto",
+      "fr": "sixième",
+      "categories": [
+        "Nombres ordinaux"
+      ]
+    },
+    {
+      "it": "settanta",
+      "fr": "70",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "sette",
+      "fr": "7",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "settecento",
+      "fr": "700",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "settembre",
+      "fr": "septembre",
+      "categories": [
+        "Mois et saisons"
+      ]
+    },
+    {
+      "it": "settimo",
+      "fr": "septième",
+      "categories": [
+        "Nombres ordinaux"
+      ]
+    },
+    {
+      "it": "sicuro",
+      "fr": "sûr",
+      "categories": [
+        "Personnalité et caractère"
+      ]
+    },
+    {
+      "it": "significare",
+      "fr": "signifier, vouloir dire",
+      "categories": [
+        "Langue et linguistique"
+      ]
+    },
+    {
+      "it": "silenzioso",
+      "fr": "silencieux, calme",
+      "categories": [
+        "Personnalité et caractère"
+      ]
+    },
+    {
+      "it": "simile",
+      "fr": "semblable, similaire",
+      "categories": [
+        "Langue et linguistique"
+      ]
+    },
+    {
+      "it": "simpatico",
+      "fr": "sympathique",
+      "categories": [
+        "Personnalité et caractère"
+      ]
+    },
+    {
+      "it": "sociale",
+      "fr": "social",
+      "categories": [
+        "Interaction sociale et courtoisie"
+      ]
+    },
+    {
+      "it": "sognare",
+      "fr": "rêver",
+      "categories": [
+        "Processus mentaux et cognition"
+      ]
+    },
+    {
+      "it": "solo",
+      "fr": "seul",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "sommare",
+      "fr": "additionner",
+      "categories": [
+        "Opérations et symboles de base"
+      ]
+    },
+    {
+      "it": "sorprendere",
+      "fr": "surprendre",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "sorpreso",
+      "fr": "surpris",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "sorridere",
+      "fr": "sourire",
+      "categories": [
+        "Actions de la tête et du visage",
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "sottrarre",
+      "fr": "soustraire",
+      "categories": [
+        "Opérations et symboles de base"
+      ]
+    },
+    {
+      "it": "spassoso",
+      "fr": "divertissant, amusant",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "spaventare",
+      "fr": "effrayer",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "spaventato",
+      "fr": "effrayé",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "spazzolare",
+      "fr": "brosser",
+      "categories": [
+        "Activités et routines quotidiennes"
+      ]
+    },
+    {
+      "it": "speciale",
+      "fr": "spécial",
+      "categories": [
+        "Propriétés des matériaux"
+      ]
+    },
+    {
+      "it": "spedire",
+      "fr": "poster, envoyer",
+      "categories": [
+        "Courrier et services postaux"
+      ]
+    },
+    {
+      "it": "spendere",
+      "fr": "dépenser",
+      "categories": [
+        "Au supermarché"
+      ]
+    },
+    {
+      "it": "spiegare",
+      "fr": "expliquer",
+      "categories": [
+        "Communication verbale"
+      ]
+    },
+    {
+      "it": "spingere",
+      "fr": "pousser",
+      "categories": [
+        "Actions des mains et des bras"
+      ]
+    },
+    {
+      "it": "spogliare",
+      "fr": "déshabiller",
+      "categories": [
+        "Activités et routines quotidiennes"
+      ]
+    },
+    {
+      "it": "sporcare",
+      "fr": "salir",
+      "categories": [
+        "Tâches ménagères et bricolage"
+      ]
+    },
+    {
+      "it": "sporco",
+      "fr": "sale",
+      "categories": [
+        "États et conditions physiques"
+      ]
+    },
+    {
+      "it": "sposare",
+      "fr": "épouser, se marier (avec)",
+      "categories": [
+        "Famille et relations"
+      ]
+    },
+    {
+      "it": "sposato",
+      "fr": "marié",
+      "categories": [
+        "Famille et relations",
+        "Les données personnelles"
+      ]
+    },
+    {
+      "it": "spostare",
+      "fr": "déplacer",
+      "categories": [
+        "Locomotion et mouvement de base"
+      ]
+    },
+    {
+      "it": "stanco",
+      "fr": "fatigué",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "stirare",
+      "fr": "repasser",
+      "categories": [
+        "Tâches ménagères et bricolage"
+      ]
+    },
+    {
+      "it": "storico",
+      "fr": "historique",
+      "categories": [
+        "Gouvernement et politique"
+      ]
+    },
+    {
+      "it": "straniero",
+      "fr": "étranger",
+      "categories": [
+        "Tourisme et visites"
+      ]
+    },
+    {
+      "it": "strano",
+      "fr": "étrange, bizarre",
+      "categories": [
+        "Personnalité et caractère"
+      ]
+    },
+    {
+      "it": "straordinario",
+      "fr": "extraordinaire",
+      "categories": [
+        "Personnalité et caractère"
+      ]
+    },
+    {
+      "it": "stressato",
+      "fr": "stressé",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "stretto",
+      "fr": "moulant, serré",
+      "categories": [
+        "Mode et design vestimentaire",
+        "Vêtements"
+      ]
+    },
+    {
+      "it": "stretto",
+      "fr": "étroit",
+      "categories": [
+        "Formes et tailles"
+      ]
+    },
+    {
+      "it": "struccare",
+      "fr": "démaquiller",
+      "categories": [
+        "Actions interactives et sociales"
+      ]
+    },
+    {
+      "it": "studiare",
+      "fr": "étudier",
+      "categories": [
+        "En classe"
+      ]
+    },
+    {
+      "it": "stupire",
+      "fr": "étonner",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "suonare",
+      "fr": "jouer",
+      "categories": [
+        "Musique"
+      ]
+    },
+    {
+      "it": "suonare",
+      "fr": "sonner",
+      "categories": [
+        "Sens et perception"
+      ]
+    },
+    {
+      "it": "sveglio",
+      "fr": "intelligent (astucieux)",
+      "categories": [
+        "Processus mentaux et cognition",
+        "Personnalité et caractère"
+      ]
+    },
+    {
+      "it": "tagliare",
+      "fr": "couper",
+      "categories": [
+        "Manipulation et placement d'objets"
+      ]
+    },
+    {
+      "it": "terrorizzato",
+      "fr": "terrifié",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "terzo",
+      "fr": "troisième",
+      "categories": [
+        "Nombres ordinaux"
+      ]
+    },
+    {
+      "it": "timido",
+      "fr": "timide",
+      "categories": [
+        "Personnalité et caractère"
+      ]
+    },
+    {
+      "it": "tipico",
+      "fr": "typique",
+      "categories": [
+        "Concepts urbains et gouvernance"
+      ]
+    },
+    {
+      "it": "tirare",
+      "fr": "tirer",
+      "categories": [
+        "Actions des mains et des bras"
+      ]
+    },
+    {
+      "it": "toccare",
+      "fr": "toucher",
+      "categories": [
+        "Sens et perception"
+      ]
+    },
+    {
+      "it": "tornare",
+      "fr": "retourner, revenir, rentrer",
+      "categories": [
+        "Locomotion et mouvement de base"
+      ]
+    },
+    {
+      "it": "totale",
+      "fr": "total",
+      "categories": [
+        "Opérations et symboles de base"
+      ]
+    },
+    {
+      "it": "tranquillizzare",
+      "fr": "calmer",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "tranquillo",
+      "fr": "calme, tranquille",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "trasformare",
+      "fr": "transformer",
+      "categories": [
+        "Manipulation et placement d'objets"
+      ]
+    },
+    {
+      "it": "traslocare",
+      "fr": "déménager",
+      "categories": [
+        "Choisir une maison (recherche de logement)"
+      ]
+    },
+    {
+      "it": "trattare",
+      "fr": "traiter",
+      "categories": [
+        "Hôpital et clinique"
+      ]
+    },
+    {
+      "it": "tre",
+      "fr": "3",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "trecento",
+      "fr": "300",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "tredici",
+      "fr": "13",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "trenta",
+      "fr": "30",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "triste",
+      "fr": "triste",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "trovare",
+      "fr": "trouver, retrouver",
+      "categories": [
+        "Perception et attention"
+      ]
+    },
+    {
+      "it": "truccare",
+      "fr": "maquiller",
+      "categories": [
+        "L'apparence physique"
+      ]
+    },
+    {
+      "it": "turistico",
+      "fr": "touristique",
+      "categories": [
+        "Tourisme et visites"
+      ]
+    },
+    {
+      "it": "ultimo",
+      "fr": "dernier",
+      "categories": [
+        "Nombres ordinaux"
+      ]
+    },
+    {
+      "it": "undici",
+      "fr": "11",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "unire",
+      "fr": "assembler",
+      "categories": [
+        "Manipulation et placement d'objets"
+      ]
+    },
+    {
+      "it": "uno",
+      "fr": "1",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "urgente",
+      "fr": "urgent",
+      "categories": [
+        "Hôpital et clinique"
+      ]
+    },
+    {
+      "it": "urlare",
+      "fr": "crier",
+      "categories": [
+        "Communication verbale"
+      ]
+    },
+    {
+      "it": "usare",
+      "fr": "utiliser",
+      "categories": [
+        "Manipulation et placement d'objets"
+      ]
+    },
+    {
+      "it": "utilizzare",
+      "fr": "utiliser",
+      "categories": [
+        "Manipulation et placement d'objets"
+      ]
+    },
+    {
+      "it": "vantare",
+      "fr": "frimer",
+      "categories": [
+        "Émotions et comportement"
+      ]
+    },
+    {
+      "it": "veloce",
+      "fr": "rapide",
+      "categories": [
+        "Locomotion et mouvement de base"
+      ]
+    },
+    {
+      "it": "vendere",
+      "fr": "vendre",
+      "categories": [
+        "Au supermarché",
+        "Affaires et commerce"
+      ]
+    },
+    {
+      "it": "venti",
+      "fr": "20",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    },
+    {
+      "it": "vero",
+      "fr": "vrai",
+      "categories": [
+        "Concepts généraux de communication"
+      ]
+    },
+    {
+      "it": "vestire",
+      "fr": "habiller",
+      "categories": [
+        "Actions interactives et sociales"
+      ]
+    },
+    {
+      "it": "viaggiare",
+      "fr": "voyager",
+      "categories": [
+        "Tourisme et visites"
+      ]
+    },
+    {
+      "it": "vicino",
+      "fr": "voisin",
+      "categories": [
+        "Navigation et directions"
+      ]
+    },
+    {
+      "it": "vincere",
+      "fr": "gagner",
+      "categories": [
+        "Événements sportifs"
+      ]
+    },
+    {
+      "it": "visitare",
+      "fr": "visiter, rendre visite",
+      "categories": [
+        "Tourisme et visites"
+      ]
+    },
+    {
+      "it": "volare",
+      "fr": "voler, prendre l'avion",
+      "categories": [
+        "Voyages aériens et aéroports"
+      ]
+    },
+    {
+      "it": "vuoto",
+      "fr": "vide",
+      "categories": [
+        "États et conditions physiques"
+      ]
+    },
+    {
+      "it": "zero",
+      "fr": "0",
+      "categories": [
+        "Les nombres cardinaux"
+      ]
+    }
+  ]
+}

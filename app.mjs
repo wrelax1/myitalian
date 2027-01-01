@@ -133,8 +133,11 @@ function settingsStatus() {
       : "Aucun vocabulaire importé") +
       " · " +
       (state.grammar
-        ? state.grammar.concepts.length + " notions"
-        : "Aucune grammaire importée"),
+  ? state.grammar.concepts.length + " notions"
+  : "Aucune grammaire importée") +
+(state.sharedRevision
+  ? " · Révision " + state.sharedRevision
+  : ""),
   );
 }
 function refreshPracticeFilters() {
@@ -180,7 +183,7 @@ function rebuild() {
     "practiceInfo",
     state.vocab
       ? `${targetedWords.size} / ${importedWords.size} mots ciblés · ${exercises.length} phrases actives · Sans IA`
-      : "Importe ton vocabulaire Wlingua dans Réglages.",
+      : "Importe ton vocabulaire dans Réglages.",
   );
   settingsStatus();
   renderLexicon();
@@ -1043,6 +1046,107 @@ function validateGrammar(d) {
     }),
   };
 }
+
+async function syncSharedData() {
+  const originalState = state;
+  const oldVocab = state.vocab;
+  const oldGrammar = state.grammar;
+  const oldRevision = state.sharedRevision;
+  const controller = new AbortController();
+
+  const timer = setTimeout(() => controller.abort(), 5000);
+
+  try {
+    const read = async (name) => {
+      const response = await fetch("./" + name, {
+        cache: "no-store",
+        signal: controller.signal,
+      });
+
+      if (!response.ok) throw Error("Données partagées indisponibles.");
+
+      return response.json();
+    };
+
+    const [rawVocab, rawGrammar] = await Promise.all([
+      read("vocabulaire.json"),
+      read("grammaire.json"),
+    ]);
+
+    const revision = rawVocab.shared_revision;
+
+    if (
+      !Number.isSafeInteger(revision) ||
+      revision < 1 ||
+      rawGrammar.shared_revision !== revision
+    )
+      return false;
+
+    if (
+      revision < (oldRevision || 0) ||
+      (revision === oldRevision && oldVocab && oldGrammar)
+    )
+      return false;
+
+    const vocab = validateVocab(rawVocab);
+    const grammar = validateGrammar(rawGrammar);
+
+    if (vocab.lesson !== grammar.lesson) return false;
+
+    const newerLocal = (local, remote) =>
+      local &&
+      (local.lesson > remote.lesson ||
+        (local.lesson === remote.lesson &&
+          local.snapshot_date &&
+          remote.snapshot_date &&
+          local.snapshot_date > remote.snapshot_date));
+
+    if (
+      newerLocal(oldVocab, vocab) ||
+      newerLocal(oldGrammar, grammar)
+    )
+      return false;
+
+    if (
+      state !== originalState ||
+      state.vocab !== oldVocab ||
+      state.grammar !== oldGrammar ||
+      state.sharedRevision !== oldRevision
+    )
+      return false;
+
+    const pairKey = (w) => JSON.stringify([norm(w.it), norm(w.fr)]);
+
+    const personalBars = new Map(
+      (oldVocab?.words || []).map((w) => [
+        pairKey(w),
+        w.assimilation_indicator || [],
+      ]),
+    );
+
+    for (const w of vocab.words) {
+      w.assimilation_indicator = personalBars.get(pairKey(w)) || [];
+    }
+
+    state.vocab = vocab;
+    state.grammar = grammar;
+    state.sharedRevision = revision;
+
+    if (!save()) {
+      state.vocab = oldVocab;
+      state.grammar = oldGrammar;
+      state.sharedRevision = oldRevision;
+      return false;
+    }
+
+    return true;
+  } catch {
+    return false;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
 async function readJSON(file) {
   if (!file) return null;
   if (file.size > 8 * 1024 * 1024) throw Error("Fichier trop volumineux.");
@@ -1118,6 +1222,12 @@ async function restoreBackup(file) {
           : [],
       }));
     candidate.reviewArchive = foldReviewHistory([], raw.reviewArchive);
+
+    candidate.sharedRevision =
+      Number.isSafeInteger(raw.sharedRevision) &&
+      raw.sharedRevision > 0
+        ? raw.sharedRevision
+        : 0;
 
     if (Array.isArray(raw.seenPrompts)) {
       candidate.seenPrompts = [
@@ -1302,8 +1412,27 @@ $("installButton").addEventListener("click", async () => {
     $("installButton").hidden = true;
   }
 });
-rebuild();
-setInputMode(state.preferences.input);
-nextExercise();
+async function startApp() {
+  setBusy(true);
+  setText("prompt", "Chargement des données…");
+
+  let updated = false;
+
+  try {
+    updated = await syncSharedData();
+    rebuild();
+    setInputMode(state.preferences.input);
+  } finally {
+    setBusy(false);
+  }
+
+  await nextExercise();
+
+  if (updated) {
+    toast("Vocabulaire et grammaire actualisés.");
+  }
+}
+
+startApp();
 if ("serviceWorker" in navigator && location.protocol !== "file:")
   navigator.serviceWorker.register("./sw.js").catch(() => {});

@@ -1,0 +1,3133 @@
+{
+  "schema_version": 1,
+  "shared_revision": 1,
+  "source": "Wlingua — notions étudiées",
+  "snapshot_date": "2026-12-29",
+  "lesson": 111,
+  "concepts": [
+    {
+      "title": "A destra di",
+      "categories": [
+        "Prépositions de lieu"
+      ]
+    },
+    {
+      "title": "A modo avec des déterminants possessifs",
+      "categories": [
+        "Expressions"
+      ]
+    },
+    {
+      "title": "A pois",
+      "categories": [
+        "Expressions",
+        "Prépositions - A"
+      ]
+    },
+    {
+      "title": "A scacchi",
+      "categories": [
+        "Expressions",
+        "Prépositions - A"
+      ]
+    },
+    {
+      "title": "A sinistra di",
+      "categories": [
+        "Prépositions de lieu"
+      ]
+    },
+    {
+      "title": "A strisce",
+      "categories": [
+        "Expressions",
+        "Prépositions - A"
+      ]
+    },
+    {
+      "title": "A volte",
+      "categories": [
+        "Adverbes de temps"
+      ]
+    },
+    {
+      "title": "Accanto a",
+      "categories": [
+        "Prépositions de lieu"
+      ]
+    },
+    {
+      "title": "Accent grave (`)",
+      "categories": [
+        "Genre"
+      ]
+    },
+    {
+      "title": "Adverbes : ajout de -mente",
+      "categories": [
+        "Adverbes"
+      ]
+    },
+    {
+      "title": "Adverbes : suppression de -e et ajout de -mente",
+      "categories": [
+        "Adverbes"
+      ]
+    },
+    {
+      "title": "Adverbes de temps : -mente",
+      "categories": [
+        "Adverbes de temps"
+      ]
+    },
+    {
+      "title": "Aiutare con",
+      "categories": [
+        "Mot + préposition",
+        "Prépositions - Con"
+      ]
+    },
+    {
+      "title": "Al centro di",
+      "categories": [
+        "Prépositions de lieu"
+      ]
+    },
+    {
+      "title": "Arrivare in",
+      "categories": [
+        "Verbes - Arrivare"
+      ]
+    },
+    {
+      "title": "Arrivederci",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Article défini : gli",
+      "categories": [
+        "Articles définis - Articles définis"
+      ]
+    },
+    {
+      "title": "Article défini : i",
+      "categories": [
+        "Articles définis - Articles définis"
+      ]
+    },
+    {
+      "title": "Article défini : il",
+      "categories": [
+        "Articles définis - Articles définis"
+      ]
+    },
+    {
+      "title": "Article défini : la",
+      "categories": [
+        "Articles définis - Articles définis"
+      ]
+    },
+    {
+      "title": "Article défini : le",
+      "categories": [
+        "Articles définis - Articles définis"
+      ]
+    },
+    {
+      "title": "Article défini : lo",
+      "categories": [
+        "Articles définis - Articles définis"
+      ]
+    },
+    {
+      "title": "Article indéfini : un et uno",
+      "categories": [
+        "Articles indéfinis"
+      ]
+    },
+    {
+      "title": "Article indéfini : una et un'",
+      "categories": [
+        "Articles indéfinis"
+      ]
+    },
+    {
+      "title": "Article partitif : degli",
+      "categories": [
+        "Articles partitifs"
+      ]
+    },
+    {
+      "title": "Article partitif : dei",
+      "categories": [
+        "Articles partitifs"
+      ]
+    },
+    {
+      "title": "Article partitif : del",
+      "categories": [
+        "Articles partitifs"
+      ]
+    },
+    {
+      "title": "Article partitif : dell'",
+      "categories": [
+        "Articles partitifs"
+      ]
+    },
+    {
+      "title": "Article partitif : della",
+      "categories": [
+        "Articles partitifs"
+      ]
+    },
+    {
+      "title": "Article partitif : delle",
+      "categories": [
+        "Articles partitifs"
+      ]
+    },
+    {
+      "title": "Article partitif : dello",
+      "categories": [
+        "Articles partitifs"
+      ]
+    },
+    {
+      "title": "Avere caldo",
+      "categories": [
+        "Collocations",
+        "Verbes - Avere"
+      ]
+    },
+    {
+      "title": "Avere fame",
+      "categories": [
+        "Collocations",
+        "Verbes - Avere"
+      ]
+    },
+    {
+      "title": "Avere freddo",
+      "categories": [
+        "Collocations",
+        "Verbes - Avere"
+      ]
+    },
+    {
+      "title": "Avere la luna storta",
+      "categories": [
+        "Expressions",
+        "Verbes - Avere"
+      ]
+    },
+    {
+      "title": "Avere paura",
+      "categories": [
+        "Collocations",
+        "Prépositions - Di",
+        "Verbes - Avere"
+      ]
+    },
+    {
+      "title": "Avere sete",
+      "categories": [
+        "Collocations",
+        "Verbes - Avere"
+      ]
+    },
+    {
+      "title": "Bene",
+      "categories": [
+        "Adverbes"
+      ]
+    },
+    {
+      "title": "Bravo a",
+      "categories": [
+        "Mot + préposition",
+        "Prépositions - A"
+      ]
+    },
+    {
+      "title": "Buon compleanno!",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Buon pomeriggio",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Buona notte",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Buona sera",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Buongiorno",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "C'è : existence",
+      "categories": [
+        "Ci",
+        "Phrase impersonnelle"
+      ]
+    },
+    {
+      "title": "Capisco",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Cercare di",
+      "categories": [
+        "Mot + préposition",
+        "Prépositions - Di"
+      ]
+    },
+    {
+      "title": "Certo",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Changements des pronoms compléments d'objet direct",
+      "categories": [
+        "Discours indirect",
+        "Pronoms compléments d'objet direct"
+      ]
+    },
+    {
+      "title": "Changements des pronoms compléments d'objet indirect",
+      "categories": [
+        "Discours indirect",
+        "Pronoms compléments d'objet indirect"
+      ]
+    },
+    {
+      "title": "Changements des pronoms réfléchis",
+      "categories": [
+        "Discours indirect",
+        "Pronoms réfléchis"
+      ]
+    },
+    {
+      "title": "Changements des pronoms sujets",
+      "categories": [
+        "Discours indirect",
+        "Pronoms sujets"
+      ]
+    },
+    {
+      "title": "Che cosa c'è che non va con...?",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Che intendi?",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Che lavoro fai?",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Che ne dici di...?",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Che tipo di...?",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Ci sono : existence",
+      "categories": [
+        "Ci",
+        "Phrase impersonnelle"
+      ]
+    },
+    {
+      "title": "Ci vediamo",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Ciao",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Come stai?",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Come ti chiami?",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Cominciare a",
+      "categories": [
+        "Mot + préposition",
+        "Prépositions - A"
+      ]
+    },
+    {
+      "title": "Comparaison d'égalité : tanto + adjectif + quanto",
+      "categories": [
+        "Adjectifs",
+        "Comparatif"
+      ]
+    },
+    {
+      "title": "Continuare a",
+      "categories": [
+        "Mot + préposition",
+        "Prépositions - A"
+      ]
+    },
+    {
+      "title": "Credere a",
+      "categories": [
+        "Mot + préposition",
+        "Prépositions - A"
+      ]
+    },
+    {
+      "title": "Da dove vieni?",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Davanti a",
+      "categories": [
+        "Prépositions de lieu"
+      ]
+    },
+    {
+      "title": "Davvero?",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Demande qual è il tuo indirizzo?",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Dentro a",
+      "categories": [
+        "Prépositions de lieu"
+      ]
+    },
+    {
+      "title": "Di solito",
+      "categories": [
+        "Adverbes de temps"
+      ]
+    },
+    {
+      "title": "Dimenticare di",
+      "categories": [
+        "Mot + préposition",
+        "Prépositions - Di"
+      ]
+    },
+    {
+      "title": "Domani",
+      "categories": [
+        "Adverbes de temps"
+      ]
+    },
+    {
+      "title": "Dove vivi?",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Dovresti et dovrebbe",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Déterminant démonstratif : quegli",
+      "categories": [
+        "Déterminants et pronoms démonstratifs"
+      ]
+    },
+    {
+      "title": "Déterminant démonstratif : quel",
+      "categories": [
+        "Déterminants et pronoms démonstratifs"
+      ]
+    },
+    {
+      "title": "Déterminant démonstratif : quello",
+      "categories": [
+        "Déterminants et pronoms démonstratifs"
+      ]
+    },
+    {
+      "title": "Déterminant démonstratif : questo",
+      "categories": [
+        "Déterminants et pronoms démonstratifs"
+      ]
+    },
+    {
+      "title": "Déterminant possessif : loro",
+      "categories": [
+        "Déterminants et pronoms possessifs"
+      ]
+    },
+    {
+      "title": "Déterminant possessif : mio",
+      "categories": [
+        "Déterminants et pronoms possessifs"
+      ]
+    },
+    {
+      "title": "Déterminant possessif : nostro",
+      "categories": [
+        "Déterminants et pronoms possessifs"
+      ]
+    },
+    {
+      "title": "Déterminant possessif : suo",
+      "categories": [
+        "Déterminants et pronoms possessifs"
+      ]
+    },
+    {
+      "title": "Déterminant possessif : tuo",
+      "categories": [
+        "Déterminants et pronoms possessifs"
+      ]
+    },
+    {
+      "title": "Déterminant possessif : vostro",
+      "categories": [
+        "Déterminants et pronoms possessifs"
+      ]
+    },
+    {
+      "title": "Emploi de a : but",
+      "categories": [
+        "Prépositions - A",
+        "Prépositions - Prépositions"
+      ]
+    },
+    {
+      "title": "Emploi de a : destinataire d'une action",
+      "categories": [
+        "Prépositions - A",
+        "Prépositions - Prépositions"
+      ]
+    },
+    {
+      "title": "Emploi de a : destination",
+      "categories": [
+        "Prépositions - A",
+        "Prépositions de lieu"
+      ]
+    },
+    {
+      "title": "Emploi de a : jusqu'à",
+      "categories": [
+        "Prépositions - A",
+        "Prépositions de temps"
+      ]
+    },
+    {
+      "title": "Emploi de a : localisation",
+      "categories": [
+        "Prépositions - A",
+        "Prépositions de lieu"
+      ]
+    },
+    {
+      "title": "Emploi de a : mois",
+      "categories": [
+        "Prépositions - A",
+        "Prépositions de temps"
+      ]
+    },
+    {
+      "title": "Emploi de a : temps",
+      "categories": [
+        "Prépositions - A",
+        "Prépositions de temps"
+      ]
+    },
+    {
+      "title": "Emploi de a : villes",
+      "categories": [
+        "Prépositions - A",
+        "Prépositions de lieu"
+      ]
+    },
+    {
+      "title": "Emploi de a : événement",
+      "categories": [
+        "Prépositions - A",
+        "Prépositions de lieu"
+      ]
+    },
+    {
+      "title": "Emploi de anche : être d'accord avec un énoncé affirmatif",
+      "categories": [
+        "Connecteurs"
+      ]
+    },
+    {
+      "title": "Emploi de andare : direction",
+      "categories": [
+        "Verbes - Andare"
+      ]
+    },
+    {
+      "title": "Emploi de arrivare : s'approcher",
+      "categories": [
+        "Verbes - Arrivare"
+      ]
+    },
+    {
+      "title": "Emploi de avere : caractéristiques et composants",
+      "categories": [
+        "Verbes - Avere"
+      ]
+    },
+    {
+      "title": "Emploi de avere : possession",
+      "categories": [
+        "Verbes - Avere"
+      ]
+    },
+    {
+      "title": "Emploi de avere : relations",
+      "categories": [
+        "Verbes - Avere"
+      ]
+    },
+    {
+      "title": "Emploi de avere : âge",
+      "categories": [
+        "Verbes - Avere"
+      ]
+    },
+    {
+      "title": "Emploi de avere : événement",
+      "categories": [
+        "Verbes - Avere"
+      ]
+    },
+    {
+      "title": "Emploi de che : énoncé",
+      "categories": [
+        "Connecteurs"
+      ]
+    },
+    {
+      "title": "Emploi de con : description",
+      "categories": [
+        "Prépositions - Con",
+        "Prépositions - Prépositions"
+      ]
+    },
+    {
+      "title": "Emploi de con : instruments",
+      "categories": [
+        "Prépositions - Con",
+        "Prépositions - Prépositions"
+      ]
+    },
+    {
+      "title": "Emploi de con : manière",
+      "categories": [
+        "Prépositions - Con",
+        "Prépositions - Prépositions"
+      ]
+    },
+    {
+      "title": "Emploi de con : être avec",
+      "categories": [
+        "Prépositions - Con",
+        "Prépositions - Prépositions"
+      ]
+    },
+    {
+      "title": "Emploi de conoscere : connaître une personne",
+      "categories": [
+        "Verbes - Conoscere"
+      ]
+    },
+    {
+      "title": "Emploi de da : chez quelqu'un",
+      "categories": [
+        "Prépositions - Da",
+        "Prépositions de lieu"
+      ]
+    },
+    {
+      "title": "Emploi de da : de",
+      "categories": [
+        "Prépositions - Da",
+        "Prépositions de lieu"
+      ]
+    },
+    {
+      "title": "Emploi de da : depuis",
+      "categories": [
+        "Prépositions - Da",
+        "Prépositions de temps"
+      ]
+    },
+    {
+      "title": "Emploi de da : direction vers le domicile de quelqu'un",
+      "categories": [
+        "Prépositions - Da",
+        "Prépositions de lieu"
+      ]
+    },
+    {
+      "title": "Emploi de di : comparaisons",
+      "categories": [
+        "Comparatif",
+        "Prépositions - Di",
+        "Prépositions - Prépositions"
+      ]
+    },
+    {
+      "title": "Emploi de di : jours de la semaine",
+      "categories": [
+        "Prépositions - Di",
+        "Prépositions de temps"
+      ]
+    },
+    {
+      "title": "Emploi de di : matière",
+      "categories": [
+        "Prépositions - Di",
+        "Prépositions - Prépositions"
+      ]
+    },
+    {
+      "title": "Emploi de di : parties de la journée",
+      "categories": [
+        "Prépositions - Di",
+        "Prépositions de temps"
+      ]
+    },
+    {
+      "title": "Emploi de di : possession",
+      "categories": [
+        "Prépositions - Di",
+        "Prépositions - Prépositions"
+      ]
+    },
+    {
+      "title": "Emploi de di : spécifier",
+      "categories": [
+        "Prépositions - Di",
+        "Prépositions - Prépositions"
+      ]
+    },
+    {
+      "title": "Emploi de di : thème",
+      "categories": [
+        "Prépositions - Di",
+        "Prépositions - Prépositions"
+      ]
+    },
+    {
+      "title": "Emploi de dietro : derrière",
+      "categories": [
+        "Prépositions de lieu"
+      ]
+    },
+    {
+      "title": "Emploi de dopo : après",
+      "categories": [
+        "Prépositions de temps"
+      ]
+    },
+    {
+      "title": "Emploi de e : l'heure",
+      "categories": [
+        "Connecteurs",
+        "Numéraux"
+      ]
+    },
+    {
+      "title": "Emploi de e : relier plusieurs propositions",
+      "categories": [
+        "Connecteurs"
+      ]
+    },
+    {
+      "title": "Emploi de e : relier plusieurs éléments",
+      "categories": [
+        "Connecteurs"
+      ]
+    },
+    {
+      "title": "Emploi de e mezzo : l'heure",
+      "categories": [
+        "Numéraux"
+      ]
+    },
+    {
+      "title": "Emploi de e poi : de plus",
+      "categories": [
+        "Connecteurs"
+      ]
+    },
+    {
+      "title": "Emploi de essere : description",
+      "categories": [
+        "Verbes - Essere"
+      ]
+    },
+    {
+      "title": "Emploi de essere : identifier",
+      "categories": [
+        "Verbes - Essere"
+      ]
+    },
+    {
+      "title": "Emploi de essere : l'heure",
+      "categories": [
+        "Numéraux",
+        "Phrase impersonnelle",
+        "Verbes - Essere"
+      ]
+    },
+    {
+      "title": "Emploi de essere : localisation",
+      "categories": [
+        "Verbes - Essere"
+      ]
+    },
+    {
+      "title": "Emploi de essere : nationalité",
+      "categories": [
+        "Verbes - Essere"
+      ]
+    },
+    {
+      "title": "Emploi de essere : profession",
+      "categories": [
+        "Verbes - Essere"
+      ]
+    },
+    {
+      "title": "Emploi de essere con : être avec",
+      "categories": [
+        "Prépositions - Con",
+        "Verbes - Essere"
+      ]
+    },
+    {
+      "title": "Emploi de essere di : matière",
+      "categories": [
+        "Verbes - Essere"
+      ]
+    },
+    {
+      "title": "Emploi de essere di : possession",
+      "categories": [
+        "Prépositions - Di",
+        "Verbes - Essere"
+      ]
+    },
+    {
+      "title": "Emploi de essere di : ville d'origine",
+      "categories": [
+        "Prépositions - Di",
+        "Verbes - Essere"
+      ]
+    },
+    {
+      "title": "Emploi de essere in : pays et continents",
+      "categories": [
+        "Prépositions - In",
+        "Verbes - Essere"
+      ]
+    },
+    {
+      "title": "Emploi de fa : avec des périodes de temps",
+      "categories": [
+        "Adverbes de temps"
+      ]
+    },
+    {
+      "title": "Emploi de fare : effectuer une action",
+      "categories": [
+        "Verbes - Fare"
+      ]
+    },
+    {
+      "title": "Emploi de fare : nourriture et boissons",
+      "categories": [
+        "Verbes - Fare"
+      ]
+    },
+    {
+      "title": "Emploi de fare : profession",
+      "categories": [
+        "Verbes - Fare"
+      ]
+    },
+    {
+      "title": "Emploi de fra... e : entre",
+      "categories": [
+        "Prépositions - Fra",
+        "Prépositions de lieu"
+      ]
+    },
+    {
+      "title": "Emploi de guardare : perception visuelle intentionnelle",
+      "categories": [
+        "Verbes - Guardare"
+      ]
+    },
+    {
+      "title": "Emploi de in : localisation",
+      "categories": [
+        "Prépositions - In",
+        "Prépositions de lieu"
+      ]
+    },
+    {
+      "title": "Emploi de in : pays et continents",
+      "categories": [
+        "Prépositions - In",
+        "Prépositions de lieu"
+      ]
+    },
+    {
+      "title": "Emploi de in : vers",
+      "categories": [
+        "Prépositions - In",
+        "Prépositions de lieu"
+      ]
+    },
+    {
+      "title": "Emploi de in : à l'intérieur",
+      "categories": [
+        "Prépositions - In",
+        "Prépositions de lieu"
+      ]
+    },
+    {
+      "title": "Emploi de in punto : l'heure",
+      "categories": [
+        "Numéraux"
+      ]
+    },
+    {
+      "title": "Emploi de l'article défini : avec l'heure",
+      "categories": [
+        "Articles définis - Articles définis"
+      ]
+    },
+    {
+      "title": "Emploi de l'article défini : avec les dates",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - Di"
+      ]
+    },
+    {
+      "title": "Emploi de l'article défini : avec les saisons",
+      "categories": [
+        "Articles définis - Articles définis"
+      ]
+    },
+    {
+      "title": "Emploi de l'article défini : généraliser",
+      "categories": [
+        "Articles définis - Articles définis"
+      ]
+    },
+    {
+      "title": "Emploi de l'article défini : référence spécifique",
+      "categories": [
+        "Articles définis - Articles définis"
+      ]
+    },
+    {
+      "title": "Emploi de l'article défini au singulier : jours de la semaine",
+      "categories": [
+        "Adverbes de temps",
+        "Articles définis - Articles définis",
+        "Genre"
+      ]
+    },
+    {
+      "title": "Emploi de ma : proposition de contraste",
+      "categories": [
+        "Connecteurs"
+      ]
+    },
+    {
+      "title": "Emploi de meno : l'heure",
+      "categories": [
+        "Adverbes de temps",
+        "Numéraux"
+      ]
+    },
+    {
+      "title": "Emploi de mettere : placer",
+      "categories": [
+        "Verbes - Mettere"
+      ]
+    },
+    {
+      "title": "Emploi de neanche : s'accorder avec un énoncé négatif",
+      "categories": [
+        "Connecteurs"
+      ]
+    },
+    {
+      "title": "Emploi de non... neanche : même pas",
+      "categories": [
+        "Adverbes"
+      ]
+    },
+    {
+      "title": "Emploi de non... né : nier des propositions",
+      "categories": [
+        "Connecteurs"
+      ]
+    },
+    {
+      "title": "Emploi de né... né : nier des éléments",
+      "categories": [
+        "Connecteurs"
+      ]
+    },
+    {
+      "title": "Emploi de o : alternatives",
+      "categories": [
+        "Connecteurs"
+      ]
+    },
+    {
+      "title": "Emploi de o : relier des propositions opposées",
+      "categories": [
+        "Connecteurs"
+      ]
+    },
+    {
+      "title": "Emploi de o : relier des éléments opposés",
+      "categories": [
+        "Connecteurs"
+      ]
+    },
+    {
+      "title": "Emploi de passare : passer du temps",
+      "categories": [
+        "Verbes - Passare"
+      ]
+    },
+    {
+      "title": "Emploi de per : direction",
+      "categories": [
+        "Prépositions - Per",
+        "Prépositions de lieu"
+      ]
+    },
+    {
+      "title": "Emploi de per : pour",
+      "categories": [
+        "Prépositions - Per",
+        "Prépositions - Prépositions"
+      ]
+    },
+    {
+      "title": "Emploi de per esempio : par exemple",
+      "categories": [
+        "Connecteurs"
+      ]
+    },
+    {
+      "title": "Emploi de perché : cause",
+      "categories": [
+        "Connecteurs"
+      ]
+    },
+    {
+      "title": "Emploi de perciò : conséquence",
+      "categories": [
+        "Connecteurs"
+      ]
+    },
+    {
+      "title": "Emploi de portare : transporter",
+      "categories": [
+        "Verbes - Portare"
+      ]
+    },
+    {
+      "title": "Emploi de prendere : moyens de transport",
+      "categories": [
+        "Verbes - Prendere"
+      ]
+    },
+    {
+      "title": "Emploi de presso : très près",
+      "categories": [
+        "Prépositions de lieu"
+      ]
+    },
+    {
+      "title": "Emploi de prima di : avant",
+      "categories": [
+        "Prépositions de temps"
+      ]
+    },
+    {
+      "title": "Emploi de quando : temps",
+      "categories": [
+        "Connecteurs"
+      ]
+    },
+    {
+      "title": "Emploi de saltare : mouvement ascendant",
+      "categories": [
+        "Verbes - Saltare"
+      ]
+    },
+    {
+      "title": "Emploi de sapere : compétence",
+      "categories": [
+        "Verbes - Sapere"
+      ]
+    },
+    {
+      "title": "Emploi de sapere : être conscient de",
+      "categories": [
+        "Verbes - Sapere"
+      ]
+    },
+    {
+      "title": "Emploi de sembrare : avec des adjectifs",
+      "categories": [
+        "Verbes - Sembrare"
+      ]
+    },
+    {
+      "title": "Emploi de sentire : entendre",
+      "categories": [
+        "Verbes - Sentire"
+      ]
+    },
+    {
+      "title": "Emploi de senza : sans",
+      "categories": [
+        "Prépositions - Prépositions"
+      ]
+    },
+    {
+      "title": "Emploi de sia... sia : alternatives",
+      "categories": [
+        "Connecteurs"
+      ]
+    },
+    {
+      "title": "Emploi de stare : rester dans un lieu",
+      "categories": [
+        "Verbes - Stare"
+      ]
+    },
+    {
+      "title": "Emploi de stare au presente : avec des gérondifs",
+      "categories": [
+        "Verbes - Stare"
+      ]
+    },
+    {
+      "title": "Emploi de su : sur une surface",
+      "categories": [
+        "Prépositions - Su",
+        "Prépositions de lieu"
+      ]
+    },
+    {
+      "title": "Emploi de un quarto : l'heure",
+      "categories": [
+        "Adjectifs et pronoms indéfinis",
+        "Numéraux"
+      ]
+    },
+    {
+      "title": "Emploi de vedere : perception visuelle",
+      "categories": [
+        "Verbes - Vedere"
+      ]
+    },
+    {
+      "title": "Emploi des mots indéfinis : avec des noms de temps",
+      "categories": [
+        "Adjectifs et pronoms indéfinis",
+        "Adverbes de temps"
+      ]
+    },
+    {
+      "title": "Emploi des pronoms compléments d'objet direct : récepteur d'une action",
+      "categories": [
+        "Pronoms compléments d'objet direct"
+      ]
+    },
+    {
+      "title": "Emploi des pronoms compléments d'objet indirect : à qui une action est effectuée",
+      "categories": [
+        "Pronoms compléments d'objet indirect"
+      ]
+    },
+    {
+      "title": "Emploi des pronoms réfléchis : même sujet et objet",
+      "categories": [
+        "Pronoms réfléchis"
+      ]
+    },
+    {
+      "title": "Emploi du presente : en ce moment",
+      "categories": [
+        "Presente"
+      ]
+    },
+    {
+      "title": "Emploi du presente : faits et vérités générales",
+      "categories": [
+        "Presente"
+      ]
+    },
+    {
+      "title": "Emploi du presente : futur proche",
+      "categories": [
+        "Presente"
+      ]
+    },
+    {
+      "title": "Emploi du presente : habitudes et routines",
+      "categories": [
+        "Presente"
+      ]
+    },
+    {
+      "title": "Emploi du presente : situations en cours",
+      "categories": [
+        "Presente"
+      ]
+    },
+    {
+      "title": "Esatto",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Essere a dieta",
+      "categories": [
+        "Collocations",
+        "Verbes - Essere"
+      ]
+    },
+    {
+      "title": "Essere allergico a",
+      "categories": [
+        "Mot + préposition",
+        "Prépositions - A"
+      ]
+    },
+    {
+      "title": "Essere annoiato da",
+      "categories": [
+        "Mot + préposition",
+        "Prépositions - Da"
+      ]
+    },
+    {
+      "title": "Essere d'accordo con",
+      "categories": [
+        "Collocations",
+        "Prépositions - Con",
+        "Verbes - Essere"
+      ]
+    },
+    {
+      "title": "Essere in disaccordo con",
+      "categories": [
+        "Collocations",
+        "Prépositions - Con",
+        "Verbes - Essere"
+      ]
+    },
+    {
+      "title": "Essere in ritardo",
+      "categories": [
+        "Collocations",
+        "Verbes - Essere"
+      ]
+    },
+    {
+      "title": "Essere stanco di",
+      "categories": [
+        "Mot + préposition",
+        "Prépositions - Di"
+      ]
+    },
+    {
+      "title": "Essere vicino a",
+      "categories": [
+        "Collocations",
+        "Prépositions - A",
+        "Verbes - Essere"
+      ]
+    },
+    {
+      "title": "Fare castelli in aria",
+      "categories": [
+        "Expressions",
+        "Verbes - Fare"
+      ]
+    },
+    {
+      "title": "Finire di",
+      "categories": [
+        "Mot + préposition",
+        "Prépositions - Di"
+      ]
+    },
+    {
+      "title": "Fuori di",
+      "categories": [
+        "Prépositions de lieu"
+      ]
+    },
+    {
+      "title": "Genre des adjectifs en -e",
+      "categories": [
+        "Adjectifs",
+        "Genre"
+      ]
+    },
+    {
+      "title": "Genre des adjectifs en -ita, -ista ou -asta",
+      "categories": [
+        "Adjectifs",
+        "Genre"
+      ]
+    },
+    {
+      "title": "Genre des adjectifs en -o et -a",
+      "categories": [
+        "Adjectifs",
+        "Genre"
+      ]
+    },
+    {
+      "title": "Genre des noms : forme féminine désignant les deux genres",
+      "categories": [
+        "Genre"
+      ]
+    },
+    {
+      "title": "Genre des noms : forme masculine désignant les deux genres",
+      "categories": [
+        "Genre"
+      ]
+    },
+    {
+      "title": "Genre des noms animés : mots différents",
+      "categories": [
+        "Genre"
+      ]
+    },
+    {
+      "title": "Genre des noms animés : même mot",
+      "categories": [
+        "Genre"
+      ]
+    },
+    {
+      "title": "Genre des noms animés en -ante et -ente",
+      "categories": [
+        "Genre"
+      ]
+    },
+    {
+      "title": "Genre des noms animés en -dore / -tore et -trice",
+      "categories": [
+        "Genre"
+      ]
+    },
+    {
+      "title": "Genre des noms animés en -e",
+      "categories": [
+        "Genre"
+      ]
+    },
+    {
+      "title": "Genre des noms animés en -ere et -era",
+      "categories": [
+        "Genre"
+      ]
+    },
+    {
+      "title": "Genre des noms animés en -o et -a",
+      "categories": [
+        "Genre"
+      ]
+    },
+    {
+      "title": "Genre des noms animés en -ta et -ista",
+      "categories": [
+        "Genre"
+      ]
+    },
+    {
+      "title": "Genre des noms animés se terminant par une voyelle et par -essa",
+      "categories": [
+        "Genre"
+      ]
+    },
+    {
+      "title": "Genre des noms en -e",
+      "categories": [
+        "Genre"
+      ]
+    },
+    {
+      "title": "Genre des noms en -i",
+      "categories": [
+        "Genre"
+      ]
+    },
+    {
+      "title": "Genre des noms féminins en -o",
+      "categories": [
+        "Genre"
+      ]
+    },
+    {
+      "title": "Genre des noms inanimés en -a",
+      "categories": [
+        "Genre"
+      ]
+    },
+    {
+      "title": "Genre des noms inanimés en -o",
+      "categories": [
+        "Genre"
+      ]
+    },
+    {
+      "title": "Genre des noms masculins en -a",
+      "categories": [
+        "Genre"
+      ]
+    },
+    {
+      "title": "Genre des noms qui se terminent par une consonne",
+      "categories": [
+        "Genre"
+      ]
+    },
+    {
+      "title": "Giocare a",
+      "categories": [
+        "Mot + préposition",
+        "Prépositions - A"
+      ]
+    },
+    {
+      "title": "Grazie et grazie mille",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Ieri",
+      "categories": [
+        "Adverbes de temps"
+      ]
+    },
+    {
+      "title": "Il pomeriggio",
+      "categories": [
+        "Adverbes de temps",
+        "Articles définis - Articles définis"
+      ]
+    },
+    {
+      "title": "Imparare a",
+      "categories": [
+        "Mot + préposition",
+        "Prépositions - A"
+      ]
+    },
+    {
+      "title": "In tutto il mondo",
+      "categories": [
+        "Expressions"
+      ]
+    },
+    {
+      "title": "Insegnare a",
+      "categories": [
+        "Mot + préposition",
+        "Prépositions - A"
+      ]
+    },
+    {
+      "title": "Insieme",
+      "categories": [
+        "Adverbes"
+      ]
+    },
+    {
+      "title": "Invitare a",
+      "categories": [
+        "Mot + préposition",
+        "Prépositions - A"
+      ]
+    },
+    {
+      "title": "L'altro ieri",
+      "categories": [
+        "Adverbes de temps"
+      ]
+    },
+    {
+      "title": "La mattina",
+      "categories": [
+        "Adverbes de temps",
+        "Articles définis - Articles définis"
+      ]
+    },
+    {
+      "title": "La notte",
+      "categories": [
+        "Adverbes de temps",
+        "Articles définis - Articles définis"
+      ]
+    },
+    {
+      "title": "La sera",
+      "categories": [
+        "Adverbes de temps",
+        "Articles définis - Articles définis"
+      ]
+    },
+    {
+      "title": "Le verbe andare au presente",
+      "categories": [
+        "Presente",
+        "Verbes - Andare",
+        "Verbes irréguliers"
+      ]
+    },
+    {
+      "title": "Le verbe avere au presente",
+      "categories": [
+        "Presente",
+        "Verbes - Avere",
+        "Verbes irréguliers"
+      ]
+    },
+    {
+      "title": "Le verbe bere au presente",
+      "categories": [
+        "Presente",
+        "Verbes irréguliers"
+      ]
+    },
+    {
+      "title": "Le verbe dare au presente",
+      "categories": [
+        "Presente",
+        "Verbes - Dare",
+        "Verbes irréguliers"
+      ]
+    },
+    {
+      "title": "Le verbe dire au presente",
+      "categories": [
+        "Presente",
+        "Verbes irréguliers"
+      ]
+    },
+    {
+      "title": "Le verbe dovere au presente",
+      "categories": [
+        "Presente",
+        "Verbes - Dovere",
+        "Verbes irréguliers"
+      ]
+    },
+    {
+      "title": "Le verbe essere : emplacement avec des noms au pluriel",
+      "categories": [
+        "Verbes - Essere"
+      ]
+    },
+    {
+      "title": "Le verbe essere : localisation avec des noms au singulier",
+      "categories": [
+        "Verbes - Essere"
+      ]
+    },
+    {
+      "title": "Le verbe essere au presente",
+      "categories": [
+        "Presente",
+        "Verbes - Essere",
+        "Verbes irréguliers"
+      ]
+    },
+    {
+      "title": "Le verbe fare au presente",
+      "categories": [
+        "Presente",
+        "Verbes - Fare",
+        "Verbes irréguliers"
+      ]
+    },
+    {
+      "title": "Le verbe morire au presente",
+      "categories": [
+        "Presente",
+        "Verbes irréguliers"
+      ]
+    },
+    {
+      "title": "Le verbe potere au presente",
+      "categories": [
+        "Presente",
+        "Verbes - Potere",
+        "Verbes irréguliers"
+      ]
+    },
+    {
+      "title": "Le verbe sapere au presente",
+      "categories": [
+        "Presente",
+        "Verbes - Sapere",
+        "Verbes irréguliers"
+      ]
+    },
+    {
+      "title": "Le verbe sedere au presente",
+      "categories": [
+        "Presente",
+        "Verbes irréguliers"
+      ]
+    },
+    {
+      "title": "Le verbe stare au presente",
+      "categories": [
+        "Presente",
+        "Verbes - Stare",
+        "Verbes irréguliers"
+      ]
+    },
+    {
+      "title": "Le verbe tenere au presente",
+      "categories": [
+        "Presente",
+        "Verbes - Tenere",
+        "Verbes irréguliers"
+      ]
+    },
+    {
+      "title": "Le verbe venire au presente",
+      "categories": [
+        "Presente",
+        "Verbes - Venire",
+        "Verbes irréguliers"
+      ]
+    },
+    {
+      "title": "Le verbe volere au presente",
+      "categories": [
+        "Presente",
+        "Verbes - Volere",
+        "Verbes irréguliers"
+      ]
+    },
+    {
+      "title": "Lontano da",
+      "categories": [
+        "Prépositions de lieu"
+      ]
+    },
+    {
+      "title": "Là",
+      "categories": [
+        "Adverbes de lieu"
+      ]
+    },
+    {
+      "title": "Lì",
+      "categories": [
+        "Adverbes de lieu"
+      ]
+    },
+    {
+      "title": "Magari",
+      "categories": [
+        "Adverbes",
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Mai",
+      "categories": [
+        "Adverbes de temps"
+      ]
+    },
+    {
+      "title": "Male",
+      "categories": [
+        "Adverbes"
+      ]
+    },
+    {
+      "title": "Mamma mia!",
+      "categories": [
+        "Expressions"
+      ]
+    },
+    {
+      "title": "Meno avec des adjectifs",
+      "categories": [
+        "Adverbe + adjectif"
+      ]
+    },
+    {
+      "title": "Mi dispiace",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Mi piace",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Mi scusi",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Molto avec des adjectifs",
+      "categories": [
+        "Adverbe + adjectif"
+      ]
+    },
+    {
+      "title": "Molto avec des noms",
+      "categories": [
+        "Adjectifs et pronoms indéfinis"
+      ]
+    },
+    {
+      "title": "Mot exclamatif : che avec des adjectifs",
+      "categories": [
+        "Pronoms et adverbes exclamatifs"
+      ]
+    },
+    {
+      "title": "Mot exclamatif : che avec des noms",
+      "categories": [
+        "Pronoms et adverbes exclamatifs"
+      ]
+    },
+    {
+      "title": "Mot exclamatif : come avec des verbes",
+      "categories": [
+        "Pronoms et adverbes exclamatifs"
+      ]
+    },
+    {
+      "title": "Mot interrogatif : a che ora?",
+      "categories": [
+        "Mots interrogatifs"
+      ]
+    },
+    {
+      "title": "Mot interrogatif : che cosa?",
+      "categories": [
+        "Mots interrogatifs"
+      ]
+    },
+    {
+      "title": "Mot interrogatif : che lavoro?",
+      "categories": [
+        "Mots interrogatifs"
+      ]
+    },
+    {
+      "title": "Mot interrogatif : che ora è?",
+      "categories": [
+        "Mots interrogatifs"
+      ]
+    },
+    {
+      "title": "Mot interrogatif : che?",
+      "categories": [
+        "Mots interrogatifs"
+      ]
+    },
+    {
+      "title": "Mot interrogatif : che? avec des noms",
+      "categories": [
+        "Mots interrogatifs"
+      ]
+    },
+    {
+      "title": "Mot interrogatif : chi?",
+      "categories": [
+        "Mots interrogatifs"
+      ]
+    },
+    {
+      "title": "Mot interrogatif : come avec stare",
+      "categories": [
+        "Mots interrogatifs"
+      ]
+    },
+    {
+      "title": "Mot interrogatif : come?",
+      "categories": [
+        "Mots interrogatifs"
+      ]
+    },
+    {
+      "title": "Mot interrogatif : dove?",
+      "categories": [
+        "Mots interrogatifs"
+      ]
+    },
+    {
+      "title": "Mot interrogatif : perché?",
+      "categories": [
+        "Mots interrogatifs"
+      ]
+    },
+    {
+      "title": "Mot interrogatif : quando?",
+      "categories": [
+        "Mots interrogatifs"
+      ]
+    },
+    {
+      "title": "Necessitare di",
+      "categories": [
+        "Mot + préposition",
+        "Prépositions - Di"
+      ]
+    },
+    {
+      "title": "Nessun problema",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Nient'altro?",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "No",
+      "categories": [
+        "Adverbes"
+      ]
+    },
+    {
+      "title": "No?",
+      "categories": [
+        "Phrase interrogative"
+      ]
+    },
+    {
+      "title": "Nombre cardinal 1 : avec des noms",
+      "categories": [
+        "Numéraux"
+      ]
+    },
+    {
+      "title": "Nombres cardinaux 0–10",
+      "categories": [
+        "Numéraux"
+      ]
+    },
+    {
+      "title": "Nombres cardinaux 1 001–99 999",
+      "categories": [
+        "Numéraux"
+      ]
+    },
+    {
+      "title": "Nombres cardinaux 101–999",
+      "categories": [
+        "Numéraux"
+      ]
+    },
+    {
+      "title": "Nombres cardinaux 11–19",
+      "categories": [
+        "Numéraux"
+      ]
+    },
+    {
+      "title": "Nombres cardinaux 11–19 : avec des noms",
+      "categories": [
+        "Numéraux"
+      ]
+    },
+    {
+      "title": "Nombres cardinaux 21–99",
+      "categories": [
+        "Numéraux"
+      ]
+    },
+    {
+      "title": "Nombres cardinaux 2–10 : avec des noms",
+      "categories": [
+        "Numéraux"
+      ]
+    },
+    {
+      "title": "Nombres cardinaux : multiples de cent",
+      "categories": [
+        "Numéraux"
+      ]
+    },
+    {
+      "title": "Nombres cardinaux : multiples de dix",
+      "categories": [
+        "Numéraux"
+      ]
+    },
+    {
+      "title": "Nombres cardinaux : multiples de mille",
+      "categories": [
+        "Numéraux"
+      ]
+    },
+    {
+      "title": "Nombres cardinaux en 3",
+      "categories": [
+        "Numéraux"
+      ]
+    },
+    {
+      "title": "Nombres ordinaux 1er–10e",
+      "categories": [
+        "Numéraux"
+      ]
+    },
+    {
+      "title": "Nombres ordinaux 1er–10e : avec des noms",
+      "categories": [
+        "Numéraux"
+      ]
+    },
+    {
+      "title": "Noms propres : continents",
+      "categories": [
+        "Articles définis - Articles définis"
+      ]
+    },
+    {
+      "title": "Noms propres : monuments et lieux d'intérêt",
+      "categories": [
+        "Articles définis - Articles définis"
+      ]
+    },
+    {
+      "title": "Noms propres : pays",
+      "categories": [
+        "Articles définis - Articles définis"
+      ]
+    },
+    {
+      "title": "Non",
+      "categories": [
+        "Adverbes"
+      ]
+    },
+    {
+      "title": "Non lo so",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Oggi",
+      "categories": [
+        "Adverbes de temps"
+      ]
+    },
+    {
+      "title": "Ogni",
+      "categories": [
+        "Adjectifs et pronoms indéfinis"
+      ]
+    },
+    {
+      "title": "Omission de l'article : avec les mois",
+      "categories": [
+        "Articles définis - Omission de l'article",
+        "Genre"
+      ]
+    },
+    {
+      "title": "Omission du sujet",
+      "categories": [
+        "Pronoms sujets"
+      ]
+    },
+    {
+      "title": "Ora",
+      "categories": [
+        "Adverbes de temps"
+      ]
+    },
+    {
+      "title": "Per favore",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Perché no?",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Perché non?",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Phrases interrogatives avec des pronoms compléments d'objet direct",
+      "categories": [
+        "Phrase interrogative",
+        "Pronoms compléments d'objet direct"
+      ]
+    },
+    {
+      "title": "Phrases interrogatives avec des pronoms compléments d'objet indirect",
+      "categories": [
+        "Phrase interrogative",
+        "Pronoms compléments d'objet indirect"
+      ]
+    },
+    {
+      "title": "Phrases interrogatives avec des pronoms réfléchis",
+      "categories": [
+        "Phrase interrogative",
+        "Pronoms réfléchis"
+      ]
+    },
+    {
+      "title": "Phrases négatives avec des pronoms compléments d'objet direct",
+      "categories": [
+        "Pronoms compléments d'objet direct"
+      ]
+    },
+    {
+      "title": "Phrases négatives avec des pronoms compléments d'objet indirect",
+      "categories": [
+        "Pronoms compléments d'objet indirect"
+      ]
+    },
+    {
+      "title": "Phrases négatives avec des pronoms réfléchis",
+      "categories": [
+        "Pronoms réfléchis"
+      ]
+    },
+    {
+      "title": "Più avec des adjectifs",
+      "categories": [
+        "Adverbe + adjectif"
+      ]
+    },
+    {
+      "title": "Pluriel des adjectifs en -e",
+      "categories": [
+        "Adjectifs",
+        "Pluriel"
+      ]
+    },
+    {
+      "title": "Pluriel des adjectifs en -o et -a",
+      "categories": [
+        "Adjectifs",
+        "Pluriel"
+      ]
+    },
+    {
+      "title": "Pluriel des adjectifs féminins en -ca et -ga",
+      "categories": [
+        "Adjectifs",
+        "Pluriel"
+      ]
+    },
+    {
+      "title": "Pluriel des adjectifs féminins en -ia, -cia ou -gia",
+      "categories": [
+        "Adjectifs",
+        "Pluriel"
+      ]
+    },
+    {
+      "title": "Pluriel des adjectifs masculins en -co et -go",
+      "categories": [
+        "Adjectifs",
+        "Pluriel"
+      ]
+    },
+    {
+      "title": "Pluriel des adjectifs masculins en -io, -cio ou -gio",
+      "categories": [
+        "Adjectifs",
+        "Pluriel"
+      ]
+    },
+    {
+      "title": "Pluriel des adjectifs masculins en -ita, -ista ou -asta",
+      "categories": [
+        "Adjectifs",
+        "Pluriel"
+      ]
+    },
+    {
+      "title": "Pluriel des noms : noms indénombrables",
+      "categories": [
+        "Pluriel"
+      ]
+    },
+    {
+      "title": "Pluriel des noms : une chose",
+      "categories": [
+        "Pluriel"
+      ]
+    },
+    {
+      "title": "Pluriel des noms animés : groupe mixte",
+      "categories": [
+        "Pluriel"
+      ]
+    },
+    {
+      "title": "Pluriel des noms en -ca ou -ga",
+      "categories": [
+        "Pluriel"
+      ]
+    },
+    {
+      "title": "Pluriel des noms en -cia ou -gia",
+      "categories": [
+        "Pluriel"
+      ]
+    },
+    {
+      "title": "Pluriel des noms en -co ou -go",
+      "categories": [
+        "Pluriel"
+      ]
+    },
+    {
+      "title": "Pluriel des noms féminins en -a",
+      "categories": [
+        "Pluriel"
+      ]
+    },
+    {
+      "title": "Pluriel des noms invariables qui se terminent par une voyelle",
+      "categories": [
+        "Pluriel"
+      ]
+    },
+    {
+      "title": "Pluriel des noms masculins en -a",
+      "categories": [
+        "Pluriel"
+      ]
+    },
+    {
+      "title": "Pluriel des noms qui se terminent par -e",
+      "categories": [
+        "Pluriel"
+      ]
+    },
+    {
+      "title": "Pluriel des noms qui se terminent par -i",
+      "categories": [
+        "Pluriel"
+      ]
+    },
+    {
+      "title": "Pluriel des noms qui se terminent par -io",
+      "categories": [
+        "Pluriel"
+      ]
+    },
+    {
+      "title": "Pluriel des noms qui se terminent par -o",
+      "categories": [
+        "Pluriel"
+      ]
+    },
+    {
+      "title": "Pluriel des noms qui se terminent par un accent grave",
+      "categories": [
+        "Pluriel"
+      ]
+    },
+    {
+      "title": "Pluriel des noms qui se terminent par une consonne",
+      "categories": [
+        "Pluriel"
+      ]
+    },
+    {
+      "title": "Pluriel irrégulier des noms : moglie",
+      "categories": [
+        "Pluriel"
+      ]
+    },
+    {
+      "title": "Pluriel irrégulier des noms : uomo",
+      "categories": [
+        "Pluriel"
+      ]
+    },
+    {
+      "title": "Poco avec des adjectifs",
+      "categories": [
+        "Adverbe + adjectif"
+      ]
+    },
+    {
+      "title": "Poco avec des noms",
+      "categories": [
+        "Adjectifs et pronoms indéfinis"
+      ]
+    },
+    {
+      "title": "Posso aiutarla?",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Posso parlare con...?",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Potrebbe et potremmo",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Prego : de rien",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Pronom complément d'objet direct : ci",
+      "categories": [
+        "Pronoms compléments d'objet direct"
+      ]
+    },
+    {
+      "title": "Pronom complément d'objet direct : la",
+      "categories": [
+        "Pronoms compléments d'objet direct"
+      ]
+    },
+    {
+      "title": "Pronom complément d'objet direct : le",
+      "categories": [
+        "Pronoms compléments d'objet direct"
+      ]
+    },
+    {
+      "title": "Pronom complément d'objet direct : li",
+      "categories": [
+        "Pronoms compléments d'objet direct"
+      ]
+    },
+    {
+      "title": "Pronom complément d'objet direct : lo",
+      "categories": [
+        "Pronoms compléments d'objet direct"
+      ]
+    },
+    {
+      "title": "Pronom complément d'objet direct : mi",
+      "categories": [
+        "Pronoms compléments d'objet direct"
+      ]
+    },
+    {
+      "title": "Pronom complément d'objet direct : ti",
+      "categories": [
+        "Pronoms compléments d'objet direct"
+      ]
+    },
+    {
+      "title": "Pronom complément d'objet direct : vi",
+      "categories": [
+        "Pronoms compléments d'objet direct"
+      ]
+    },
+    {
+      "title": "Pronom complément d'objet indirect : ci",
+      "categories": [
+        "Pronoms compléments d'objet indirect"
+      ]
+    },
+    {
+      "title": "Pronom complément d'objet indirect : gli (pluriel)",
+      "categories": [
+        "Pronoms compléments d'objet indirect"
+      ]
+    },
+    {
+      "title": "Pronom complément d'objet indirect : gli (singulier)",
+      "categories": [
+        "Pronoms compléments d'objet indirect"
+      ]
+    },
+    {
+      "title": "Pronom complément d'objet indirect : le",
+      "categories": [
+        "Pronoms compléments d'objet indirect"
+      ]
+    },
+    {
+      "title": "Pronom complément d'objet indirect : mi",
+      "categories": [
+        "Pronoms compléments d'objet indirect"
+      ]
+    },
+    {
+      "title": "Pronom complément d'objet indirect : ti",
+      "categories": [
+        "Pronoms compléments d'objet indirect"
+      ]
+    },
+    {
+      "title": "Pronom complément d'objet indirect : vi",
+      "categories": [
+        "Pronoms compléments d'objet indirect"
+      ]
+    },
+    {
+      "title": "Pronom réfléchi : ci",
+      "categories": [
+        "Pronoms réfléchis"
+      ]
+    },
+    {
+      "title": "Pronom réfléchi : mi",
+      "categories": [
+        "Pronoms réfléchis"
+      ]
+    },
+    {
+      "title": "Pronom réfléchi : si (pluriel)",
+      "categories": [
+        "Pronoms réfléchis"
+      ]
+    },
+    {
+      "title": "Pronom réfléchi : si (singulier)",
+      "categories": [
+        "Pronoms réfléchis"
+      ]
+    },
+    {
+      "title": "Pronom réfléchi : ti",
+      "categories": [
+        "Pronoms réfléchis"
+      ]
+    },
+    {
+      "title": "Pronom réfléchi : vi",
+      "categories": [
+        "Pronoms réfléchis"
+      ]
+    },
+    {
+      "title": "Pronom sujet : io",
+      "categories": [
+        "Pronoms sujets"
+      ]
+    },
+    {
+      "title": "Pronom sujet : lei",
+      "categories": [
+        "Pronoms sujets"
+      ]
+    },
+    {
+      "title": "Pronom sujet : loro",
+      "categories": [
+        "Pronoms sujets"
+      ]
+    },
+    {
+      "title": "Pronom sujet : lui",
+      "categories": [
+        "Pronoms sujets"
+      ]
+    },
+    {
+      "title": "Pronom sujet : noi",
+      "categories": [
+        "Pronoms sujets"
+      ]
+    },
+    {
+      "title": "Pronom sujet : tu",
+      "categories": [
+        "Pronoms sujets"
+      ]
+    },
+    {
+      "title": "Pronom sujet : voi",
+      "categories": [
+        "Pronoms sujets"
+      ]
+    },
+    {
+      "title": "Pronom tonique : lei",
+      "categories": [
+        "Pronoms toniques"
+      ]
+    },
+    {
+      "title": "Pronom tonique : loro",
+      "categories": [
+        "Pronoms toniques"
+      ]
+    },
+    {
+      "title": "Pronom tonique : lui",
+      "categories": [
+        "Pronoms toniques"
+      ]
+    },
+    {
+      "title": "Pronom tonique : me",
+      "categories": [
+        "Pronoms toniques"
+      ]
+    },
+    {
+      "title": "Pronom tonique : noi",
+      "categories": [
+        "Pronoms toniques"
+      ]
+    },
+    {
+      "title": "Pronom tonique : te",
+      "categories": [
+        "Pronoms toniques"
+      ]
+    },
+    {
+      "title": "Pronom tonique : voi",
+      "categories": [
+        "Pronoms toniques"
+      ]
+    },
+    {
+      "title": "Préposition a +gli : agli",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - A",
+        "Prépositions articulées"
+      ]
+    },
+    {
+      "title": "Préposition a +i : ai",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - A",
+        "Prépositions articulées"
+      ]
+    },
+    {
+      "title": "Préposition a +il : al",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - A",
+        "Prépositions articulées"
+      ]
+    },
+    {
+      "title": "Préposition a +l' : all'",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - A",
+        "Prépositions articulées"
+      ]
+    },
+    {
+      "title": "Préposition a +la : alla",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - A",
+        "Prépositions articulées"
+      ]
+    },
+    {
+      "title": "Préposition a +le : alle",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - A",
+        "Prépositions articulées"
+      ]
+    },
+    {
+      "title": "Préposition a +lo : allo",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - A",
+        "Prépositions articulées"
+      ]
+    },
+    {
+      "title": "Préposition da +gli : dagli",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - Da",
+        "Prépositions articulées"
+      ]
+    },
+    {
+      "title": "Préposition da +i : dai",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - Da",
+        "Prépositions articulées"
+      ]
+    },
+    {
+      "title": "Préposition da +il : dal",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - Da",
+        "Prépositions articulées"
+      ]
+    },
+    {
+      "title": "Préposition da +l' : dall'",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - Da",
+        "Prépositions articulées"
+      ]
+    },
+    {
+      "title": "Préposition da +la : dalla",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - Da",
+        "Prépositions articulées"
+      ]
+    },
+    {
+      "title": "Préposition da +le : dalle",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - Da",
+        "Prépositions articulées"
+      ]
+    },
+    {
+      "title": "Préposition da +lo : dallo",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - Da",
+        "Prépositions articulées"
+      ]
+    },
+    {
+      "title": "Préposition di +gli : degli",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - Di",
+        "Prépositions articulées"
+      ]
+    },
+    {
+      "title": "Préposition di +i : dei",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - Di",
+        "Prépositions articulées"
+      ]
+    },
+    {
+      "title": "Préposition di +il : del",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - Di",
+        "Prépositions articulées"
+      ]
+    },
+    {
+      "title": "Préposition di +l' : dell'",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - Di",
+        "Prépositions articulées"
+      ]
+    },
+    {
+      "title": "Préposition di +la : della",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - Di",
+        "Prépositions articulées"
+      ]
+    },
+    {
+      "title": "Préposition di +le : delle",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - Di",
+        "Prépositions articulées"
+      ]
+    },
+    {
+      "title": "Préposition di +lo : dello",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - Di",
+        "Prépositions articulées"
+      ]
+    },
+    {
+      "title": "Préposition in +gli : negli",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - In",
+        "Prépositions articulées"
+      ]
+    },
+    {
+      "title": "Préposition in +i : nei",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - In",
+        "Prépositions articulées"
+      ]
+    },
+    {
+      "title": "Préposition in +il : nel",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - In",
+        "Prépositions articulées"
+      ]
+    },
+    {
+      "title": "Préposition in +l' : nell'",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - In",
+        "Prépositions articulées"
+      ]
+    },
+    {
+      "title": "Préposition in +la : nella",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - In",
+        "Prépositions articulées"
+      ]
+    },
+    {
+      "title": "Préposition in +le : nelle",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - In",
+        "Prépositions articulées"
+      ]
+    },
+    {
+      "title": "Préposition in +lo : nello",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - In",
+        "Prépositions articulées"
+      ]
+    },
+    {
+      "title": "Préposition su +gli : sugli",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - Su",
+        "Prépositions articulées"
+      ]
+    },
+    {
+      "title": "Préposition su +i : sui",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - Su",
+        "Prépositions articulées"
+      ]
+    },
+    {
+      "title": "Préposition su +il : sul",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - Su",
+        "Prépositions articulées"
+      ]
+    },
+    {
+      "title": "Préposition su +l' : sull'",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - Su",
+        "Prépositions articulées"
+      ]
+    },
+    {
+      "title": "Préposition su +la : sulla",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - Su",
+        "Prépositions articulées"
+      ]
+    },
+    {
+      "title": "Préposition su +le : sulle",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - Su",
+        "Prépositions articulées"
+      ]
+    },
+    {
+      "title": "Préposition su +lo : sullo",
+      "categories": [
+        "Articles définis - Articles définis",
+        "Prépositions - Su",
+        "Prépositions articulées"
+      ]
+    },
+    {
+      "title": "Può darsi",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Qua",
+      "categories": [
+        "Adverbes de lieu"
+      ]
+    },
+    {
+      "title": "Qual è il problema?",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Qualche",
+      "categories": [
+        "Adjectifs et pronoms indéfinis"
+      ]
+    },
+    {
+      "title": "Qualche volta",
+      "categories": [
+        "Adverbes de temps"
+      ]
+    },
+    {
+      "title": "Qualcosa",
+      "categories": [
+        "Adjectifs et pronoms indéfinis"
+      ]
+    },
+    {
+      "title": "Qualcuno",
+      "categories": [
+        "Adjectifs et pronoms indéfinis"
+      ]
+    },
+    {
+      "title": "Qualsiasi",
+      "categories": [
+        "Adjectifs et pronoms indéfinis"
+      ]
+    },
+    {
+      "title": "Quanti anni hai?",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Quanto spesso?",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Quasi mai",
+      "categories": [
+        "Adverbes de temps"
+      ]
+    },
+    {
+      "title": "Questions fermées",
+      "categories": [
+        "Phrase interrogative"
+      ]
+    },
+    {
+      "title": "Qui",
+      "categories": [
+        "Adverbes de lieu"
+      ]
+    },
+    {
+      "title": "Rendre un nom indénombrable dénombrable : les mesures",
+      "categories": [
+        "Adjectifs et pronoms indéfinis"
+      ]
+    },
+    {
+      "title": "Rendre un nom indénombrable dénombrable : les portions",
+      "categories": [
+        "Adjectifs et pronoms indéfinis"
+      ]
+    },
+    {
+      "title": "Rendre un nom indénombrable dénombrable : les récipients",
+      "categories": [
+        "Adjectifs et pronoms indéfinis"
+      ]
+    },
+    {
+      "title": "Salire su",
+      "categories": [
+        "Mot + préposition",
+        "Prépositions - Su"
+      ]
+    },
+    {
+      "title": "Salve",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Scappare da",
+      "categories": [
+        "Mot + préposition",
+        "Prépositions - Da"
+      ]
+    },
+    {
+      "title": "Sempre",
+      "categories": [
+        "Adverbes de temps"
+      ]
+    },
+    {
+      "title": "Senza volere",
+      "categories": [
+        "Expressions",
+        "Prépositions - Prépositions",
+        "Verbes - Volere"
+      ]
+    },
+    {
+      "title": "Solo",
+      "categories": [
+        "Adverbes"
+      ]
+    },
+    {
+      "title": "Solo un momento, per favore",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Spesso",
+      "categories": [
+        "Adverbes de temps"
+      ]
+    },
+    {
+      "title": "Stamattina",
+      "categories": [
+        "Adverbes de temps"
+      ]
+    },
+    {
+      "title": "Stanotte",
+      "categories": [
+        "Adverbes de temps"
+      ]
+    },
+    {
+      "title": "Stasera",
+      "categories": [
+        "Adverbes de temps"
+      ]
+    },
+    {
+      "title": "Superlatifs absolus des adjectifs: -issimo",
+      "categories": [
+        "Adjectifs",
+        "Superlatif"
+      ]
+    },
+    {
+      "title": "Sì",
+      "categories": [
+        "Adverbes"
+      ]
+    },
+    {
+      "title": "Tanto avec des adjectifs",
+      "categories": [
+        "Adverbe + adjectif"
+      ]
+    },
+    {
+      "title": "Tornare a",
+      "categories": [
+        "Mot + préposition",
+        "Prépositions - A"
+      ]
+    },
+    {
+      "title": "Tutti",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Tutto",
+      "categories": [
+        "Adjectifs et pronoms indéfinis"
+      ]
+    },
+    {
+      "title": "Un po' avec des adjectifs",
+      "categories": [
+        "Adverbe + adjectif"
+      ]
+    },
+    {
+      "title": "Va bene",
+      "categories": [
+        "Expressions"
+      ]
+    },
+    {
+      "title": "Vediamo",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Verbe impersonnel : piacere (pluriel)",
+      "categories": [
+        "Phrase impersonnelle"
+      ]
+    },
+    {
+      "title": "Verbe impersonnel : piacere (singulier)",
+      "categories": [
+        "Phrase impersonnelle"
+      ]
+    },
+    {
+      "title": "Verbe impersonnel : piacere avec des verbes",
+      "categories": [
+        "Phrase impersonnelle"
+      ]
+    },
+    {
+      "title": "Verbes irréguliers au presente : ajout de -i-",
+      "categories": [
+        "Presente",
+        "Verbes irréguliers"
+      ]
+    },
+    {
+      "title": "Verbes irréguliers au presente : ajout de -isc-",
+      "categories": [
+        "Presente",
+        "Verbes irréguliers"
+      ]
+    },
+    {
+      "title": "Verbes irréguliers au presente : changement de -c- en -ch-",
+      "categories": [
+        "Presente",
+        "Verbes irréguliers"
+      ]
+    },
+    {
+      "title": "Verbes irréguliers au presente : changement de -g- en -gh-",
+      "categories": [
+        "Presente",
+        "Verbes irréguliers"
+      ]
+    },
+    {
+      "title": "Verbes irréguliers au presente : suppression de -i-",
+      "categories": [
+        "Presente",
+        "Verbes irréguliers"
+      ]
+    },
+    {
+      "title": "Verbes irréguliers au presente : verbes en -arre",
+      "categories": [
+        "Presente",
+        "Verbes irréguliers"
+      ]
+    },
+    {
+      "title": "Verbes réguliers au passato prossimo : verbes intransitifs",
+      "categories": [
+        "Passato prossimo",
+        "Verbes - Essere"
+      ]
+    },
+    {
+      "title": "Verbes réguliers au passato prossimo : verbes transitifs",
+      "categories": [
+        "Passato prossimo",
+        "Verbes - Avere"
+      ]
+    },
+    {
+      "title": "Verbes réguliers au presente : verbes en -are",
+      "categories": [
+        "Presente"
+      ]
+    },
+    {
+      "title": "Verbes réguliers au presente : verbes en -ere",
+      "categories": [
+        "Presente"
+      ]
+    },
+    {
+      "title": "Verbes réguliers au presente : verbes en -ire",
+      "categories": [
+        "Presente"
+      ]
+    },
+    {
+      "title": "Vero?",
+      "categories": [
+        "Phrase interrogative"
+      ]
+    },
+    {
+      "title": "Vicino a",
+      "categories": [
+        "Prépositions de lieu"
+      ]
+    },
+    {
+      "title": "Vivere sulla luna",
+      "categories": [
+        "Expressions"
+      ]
+    },
+    {
+      "title": "Vorrei",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "Vorrei parlare con...",
+      "categories": [
+        "Phrases de conversation"
+      ]
+    },
+    {
+      "title": "È ora di",
+      "categories": [
+        "Expressions",
+        "Verbes - Essere"
+      ]
+    }
+  ]
+}

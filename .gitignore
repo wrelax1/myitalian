@@ -1,6 +1,4 @@
-# Données personnelles : importer depuis l'application, ne pas déposer dans le dépôt.
-vocabulaire.json
-grammaire.json
+# Données personnelles à ne jamais publier
 MyItalian-sauvegarde-*.json
 private-data/
 .env
