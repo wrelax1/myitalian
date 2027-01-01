@@ -1311,7 +1311,8 @@ export function chooseExercise(
   const by = new Map();
 
   if (mode === "review") {
-    for (const h of history) {
+  for (const h of history) {
+    if (h.verdict === "discovery") continue;
       for (const t of h.targets || []) {
         const k = norm(t);
         by.set(k, (by.get(k) || 0) + (h.verdict === "correct" ? -1 : 2));

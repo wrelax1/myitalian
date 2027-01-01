@@ -242,8 +242,34 @@ function renderExercise(item) {
   setText("voiceStatus", "");
   $("voiceStatus").hidden = true;
 
+  renderExercise.firstPresentation = false;
+
   if (item?.id) {
     const shown = Array.isArray(state.shown) ? state.shown : [];
+
+    const phraseKey = (fr) =>
+      norm(fr) + (String(fr).trim().endsWith("?") ? "?" : "");
+
+    if (!Array.isArray(state.seenPrompts)) {
+      state.seenPrompts = [
+        ...new Set(
+          [...state.history, ...shown]
+            .filter((h) => typeof h?.fr === "string")
+            .map((h) => phraseKey(h.fr)),
+        ),
+      ];
+    }
+
+    const key = phraseKey(item.fr);
+    const known = state.seenPrompts.includes(key);
+
+    renderExercise.firstPresentation =
+      !known &&
+      !state.history.some((h) => h?.id === item.id) &&
+      !shown.some((h) => h?.id === item.id) &&
+      !state.reviewArchive?.cards?.[item.id];
+
+    if (!known) state.seenPrompts.push(key);
 
     state.shown = [
       ...shown,
@@ -308,6 +334,7 @@ function selectWords() {
       (a, h) =>
         a +
         (h.verdict !== "correct" &&
+        h.verdict !== "discovery" &&
         (h.targets || []).map(norm).includes(norm(w.it))
           ? 1
           : 0),
@@ -458,11 +485,14 @@ async function submitAnswer() {
   let result;
   try {
     if (!answer) {
+      const discovery = renderExercise.firstPresentation;
+
       result = {
-        verdict: "incorrect",
+        verdict: discovery ? "discovery" : "incorrect",
         corrected: current.it,
-        explanation:
-          "Tu n'as pas proposé de traduction. Cette non-réponse est comptée comme une erreur.",
+        explanation: discovery
+          ? "Première découverte de cette phrase. Aucune pénalité. Tu pourras la retravailler plus tard."
+          : "Tu n'as pas proposé de traduction. Cette non-réponse est comptée comme une erreur.",
         errors: [],
         method: "local",
       };
@@ -528,11 +558,13 @@ function renderFeedback(result) {
     "verdict",
     good
       ? "✓ Correct !"
-      : result.verdict === "minor"
-        ? "Presque correct"
-        : result.verdict === "incorrect"
-          ? "À corriger"
-          : "À comparer",
+      : result.verdict === "discovery"
+        ? "Découverte"
+        : result.verdict === "minor"
+          ? "Presque correct"
+          : result.verdict === "incorrect"
+            ? "À corriger"
+            : "À comparer",
   );
   setText("solution", result.corrected);
   setText(
@@ -557,7 +589,7 @@ function renderFeedback(result) {
   $("feedback").scrollIntoView({ block: "nearest", behavior: "smooth" });
 }
 function renderStats() {
-  const hist = state.history,
+  const hist = state.history.filter((h) => h.verdict !== "discovery"),
     today = hist.filter((h) => h.date === dateKey()),
     acc = ratio(hist),
     a = ratio(today);
@@ -595,26 +627,39 @@ function renderStats() {
     $("weakList").append(row);
   }
   clear($("historyList"));
-  if (!hist.length)
+
+  if (!state.history.length)
     $("historyList").append(
       el("p", "Tes résultats apparaîtront ici.", "empty"),
     );
-  for (const h of hist.slice(-15).reverse()) {
+
+  for (const h of state.history.slice(-15).reverse()) {
     const row = el("div", null, "listrow");
     const left = el("div");
+
     left.append(
       el("strong", h.fr),
-      el("p", h.answer || "Aucune réponse"),
+      el(
+        "p",
+        h.answer ||
+          (h.verdict === "discovery" ? "Solution consultée" : "Aucune réponse"),
+      ),
       el("small", "Référence : " + h.it),
     );
+
     row.append(
       left,
       el(
         "span",
-        h.verdict === "correct" ? "Correct" : "À revoir",
+        h.verdict === "correct"
+          ? "Correct"
+          : h.verdict === "discovery"
+            ? "Découverte"
+            : "À revoir",
         h.verdict === "correct" ? "tag good" : "tag",
       ),
     );
+
     $("historyList").append(row);
   }
 }
@@ -1061,7 +1106,9 @@ async function restoreBackup(file) {
           typeof h.answer === "string" &&
           typeof h.it === "string" &&
           typeof h.id === "string" &&
-          ["correct", "review", "minor", "incorrect"].includes(h.verdict),
+          ["correct", "review", "minor", "incorrect", "discovery"].includes(
+            h.verdict,
+          ),
       )
       .slice(-2500)
       .map((h) => ({
@@ -1071,6 +1118,25 @@ async function restoreBackup(file) {
           : [],
       }));
     candidate.reviewArchive = foldReviewHistory([], raw.reviewArchive);
+
+    if (Array.isArray(raw.seenPrompts)) {
+      candidate.seenPrompts = [
+        ...new Set(
+          raw.seenPrompts.filter((p) => typeof p === "string" && p.trim()),
+        ),
+      ];
+    }
+
+    candidate.shown = (Array.isArray(raw.shown) ? raw.shown : [])
+      .filter((h) => typeof h?.id === "string" && typeof h?.fr === "string")
+      .slice(-128)
+      .map((h) => ({
+        id: h.id,
+        fr: h.fr,
+        targets: Array.isArray(h.targets)
+          ? h.targets.filter((t) => typeof t === "string")
+          : [],
+      }));
 
     if (
       !confirm(
