@@ -240,7 +240,22 @@ function renderExercise(item) {
   $("correctButton").disabled = !item;
   $("skipButton").disabled = false;
   setText("voiceStatus", "");
-  $("voiceStatus").hidden = true;
+    $("voiceStatus").hidden = true;
+
+  if (item?.id) {
+    const shown = Array.isArray(state.shown) ? state.shown : [];
+
+    state.shown = [
+      ...shown,
+      {
+        id: item.id,
+        fr: item.fr,
+        targets: item.targets || [],
+      },
+    ].slice(-128);
+
+    save();
+  }
 }
 function themeWords(theme) {
   const maps = {
@@ -425,7 +440,9 @@ async function nextExercise() {
         state.preferences.review ? "review" : "mixed",
         Math.random,
         state.reviewArchive,
-        current?.id,
+                current?.id,
+        Date.now(),
+        Array.isArray(state.shown) ? state.shown : [],
       ),
     );
   } finally {

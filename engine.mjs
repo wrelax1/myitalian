@@ -1135,32 +1135,88 @@ export function chooseExercise(
   archive = {},
   currentId = null,
   now = Date.now(),
+  shown = [],
 ) {
   if (!items.length) return null;
 
   const { step, cards } = foldReviewHistory(history, archive, now);
   const other = items.filter((e) => e.id !== currentId);
   const pool = other.length ? other : items;
+  const gap = mode === "review" ? 5 : 24;
 
-  const errors = pool.filter((e) => {
+  const recentAges = new Map();
+
+  const remember = (events) => {
+    const last = events.slice(-gap);
+
+    last.forEach((h, i) => {
+      const age = last.length - 1 - i;
+
+      for (const key of ["id:" + h.id, "fr:" + norm(h.fr)]) {
+        recentAges.set(
+          key,
+          Math.min(recentAges.get(key) ?? Infinity, age),
+        );
+      }
+    });
+  };
+
+  remember(history);
+  remember(shown);
+
+  const ageOf = (e) =>
+    Math.min(
+      recentAges.get("id:" + e.id) ?? Infinity,
+      recentAges.get("fr:" + norm(e.fr)) ?? Infinity,
+    );
+
+  let available = pool.filter((e) => ageOf(e) === Infinity);
+
+  if (!available.length) {
+    const oldest = Math.max(...pool.map(ageOf));
+    available = pool.filter((e) => ageOf(e) === oldest);
+  }
+
+  const errors = available.filter((e) => {
     const c = cards[e.id];
-    return c?.level === 0 && (step - c.step >= 5 || c.due <= now);
+    return c?.level === 0 && (step - c.step >= gap || c.due <= now);
   });
 
-  const reviews = pool.filter((e) => {
+  const reviews = available.filter((e) => {
     const c = cards[e.id];
     return c?.level > 0 && c.due <= now;
   });
 
-  const fresh = pool.filter((e) => !cards[e.id]);
+  const unreviewed = available.filter((e) => !cards[e.id]);
+  const shownIds = new Set(shown.map((h) => h.id));
+  const shownPrompts = new Set(shown.map((h) => norm(h.fr)));
 
-  let choices = errors.length ? errors : reviews.length ? reviews : fresh;
+  const unseen = unreviewed.filter(
+    (e) => !shownIds.has(e.id) && !shownPrompts.has(norm(e.fr)),
+  );
+
+  const fresh = unseen.length ? unseen : unreviewed;
+
+  const reviewTurn = mode === "review" || step % 4 === 3;
+  const preferFresh =
+    fresh.length > 0 &&
+    (!reviewTurn || (!errors.length && !reviews.length));
+
+  const choices = preferFresh
+    ? fresh
+    : errors.length
+      ? errors
+      : reviews.length
+        ? reviews
+        : fresh;
 
   if (!choices.length) {
-    return pool.reduce((a, b) => (cards[b.id].step < cards[a.id].step ? b : a));
+    return available.reduce((a, b) =>
+      (cards[b.id]?.step ?? -1) < (cards[a.id]?.step ?? -1) ? b : a,
+    );
   }
 
-  if (!errors.length && !reviews.length && mode !== "review") {
+  if (preferFresh && mode !== "review") {
     const visits = new Map();
     const recorded = new Set();
 
@@ -1180,8 +1236,9 @@ export function chooseExercise(
     }
 
     const recent = new Set(
-      history.slice(-5).flatMap((h) => (h.targets || []).map(norm)),
-    );
+  [...history.slice(-5), ...shown.slice(-5)]
+    .flatMap((h) => (h.targets || []).map(norm)),
+);
 
     const previous = items.find((e) => e.id === currentId);
     for (const t of previous?.targets || []) recent.add(norm(t));
@@ -1226,8 +1283,10 @@ export function chooseExercise(
         )?.[0] || "";
 
       const recentMarkers = new Set(
-        history.slice(-4).map(marker).filter(Boolean),
-      );
+  [...history.slice(-4), ...shown.slice(-4)]
+    .map(marker)
+    .filter(Boolean),
+);
 
       if (previous && marker(previous)) recentMarkers.add(marker(previous));
 
