@@ -1153,10 +1153,7 @@ export function chooseExercise(
       const age = last.length - 1 - i;
 
       for (const key of ["id:" + h.id, "fr:" + norm(h.fr)]) {
-        recentAges.set(
-          key,
-          Math.min(recentAges.get(key) ?? Infinity, age),
-        );
+        recentAges.set(key, Math.min(recentAges.get(key) ?? Infinity, age));
       }
     });
   };
@@ -1199,8 +1196,7 @@ export function chooseExercise(
 
   const reviewTurn = mode === "review" || step % 4 === 3;
   const preferFresh =
-    fresh.length > 0 &&
-    (!reviewTurn || (!errors.length && !reviews.length));
+    fresh.length > 0 && (!reviewTurn || (!errors.length && !reviews.length));
 
   const choices = preferFresh
     ? fresh
@@ -1236,9 +1232,10 @@ export function chooseExercise(
     }
 
     const recent = new Set(
-  [...history.slice(-5), ...shown.slice(-5)]
-    .flatMap((h) => (h.targets || []).map(norm)),
-);
+      [...history.slice(-5), ...shown.slice(-5)].flatMap((h) =>
+        (h.targets || []).map(norm),
+      ),
+    );
 
     const previous = items.find((e) => e.id === currentId);
     for (const t of previous?.targets || []) recent.add(norm(t));
@@ -1283,10 +1280,8 @@ export function chooseExercise(
         )?.[0] || "";
 
       const recentMarkers = new Set(
-  [...history.slice(-4), ...shown.slice(-4)]
-    .map(marker)
-    .filter(Boolean),
-);
+        [...history.slice(-4), ...shown.slice(-4)].map(marker).filter(Boolean),
+      );
 
       if (previous && marker(previous)) recentMarkers.add(marker(previous));
 

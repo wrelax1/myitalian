@@ -166,22 +166,22 @@ function rebuild() {
     .sort((a, b) => a.localeCompare(b, "fr"))
     .forEach((c) => cat.append(new Option(c, c)));
   const importedWords = new Set(
-  (state.vocab?.words || []).map((w) => norm(w.it)).filter(Boolean)
-);
+    (state.vocab?.words || []).map((w) => norm(w.it)).filter(Boolean),
+  );
 
-const targetedWords = new Set(
-  exercises
-    .flatMap((e) => e.targets || [])
-    .map(norm)
-    .filter((word) => importedWords.has(word))
-);
+  const targetedWords = new Set(
+    exercises
+      .flatMap((e) => e.targets || [])
+      .map(norm)
+      .filter((word) => importedWords.has(word)),
+  );
 
-setText(
-  "practiceInfo",
-  state.vocab
-    ? `${targetedWords.size} / ${importedWords.size} mots ciblés · ${exercises.length} phrases actives · Sans IA`
-    : "Importe ton vocabulaire Wlingua dans Réglages."
-);
+  setText(
+    "practiceInfo",
+    state.vocab
+      ? `${targetedWords.size} / ${importedWords.size} mots ciblés · ${exercises.length} phrases actives · Sans IA`
+      : "Importe ton vocabulaire Wlingua dans Réglages.",
+  );
   settingsStatus();
   renderLexicon();
   renderStats();
@@ -240,7 +240,7 @@ function renderExercise(item) {
   $("correctButton").disabled = !item;
   $("skipButton").disabled = false;
   setText("voiceStatus", "");
-    $("voiceStatus").hidden = true;
+  $("voiceStatus").hidden = true;
 
   if (item?.id) {
     const shown = Array.isArray(state.shown) ? state.shown : [];
@@ -440,7 +440,7 @@ async function nextExercise() {
         state.preferences.review ? "review" : "mixed",
         Math.random,
         state.reviewArchive,
-                current?.id,
+        current?.id,
         Date.now(),
         Array.isArray(state.shown) ? state.shown : [],
       ),
@@ -863,29 +863,66 @@ function voice() {
     toast("Impossible de démarrer le micro.");
   }
 }
-function speakResult() {
-  if (!lastResult || !("speechSynthesis" in window)) return;
+function getItalianVoice() {
+  const voices = window.speechSynthesis.getVoices();
 
-  const voices = speechSynthesis.getVoices();
-
-  const voice =
+  return (
     voices.find((v) => v.lang.toLowerCase() === "it-it") ||
-    voices.find((v) => /^it(?:[-_]|$)/i.test(v.lang));
+    voices.find((v) => /^it(?:[-_]|$)/i.test(v.lang))
+  );
+}
+
+if ("speechSynthesis" in window) {
+  window.speechSynthesis.getVoices();
+}
+
+async function speakResult() {
+  if (!lastResult || !("speechSynthesis" in window) || speakResult.loading)
+    return;
+
+  const result = lastResult;
+  const synth = window.speechSynthesis;
+  let voice = getItalianVoice();
+
+  if (!voice) {
+    const button = $("listenButton");
+    const label = button.textContent;
+
+    speakResult.loading = true;
+    button.disabled = true;
+    button.textContent = "Chargement…";
+
+    try {
+      for (let i = 0; i < 30 && !voice; i++) {
+        await new Promise((resolve) => setTimeout(resolve, 100));
+
+        if (lastResult !== result || $("practice").hidden) return;
+
+        voice = getItalianVoice();
+      }
+    } finally {
+      speakResult.loading = false;
+      button.disabled = false;
+      button.textContent = label;
+    }
+  }
+
+  if (lastResult !== result || $("practice").hidden) return;
 
   if (!voice) {
     toast("Aucune voix italienne disponible.");
     return;
   }
 
-  speechSynthesis.cancel();
+  synth.cancel();
 
-  const u = new SpeechSynthesisUtterance(lastResult.corrected);
+  const u = new SpeechSynthesisUtterance(result.corrected);
 
   u.voice = voice;
   u.lang = voice.lang;
   u.rate = 0.88;
 
-  speechSynthesis.speak(u);
+  synth.speak(u);
 }
 function validateVocab(d) {
   if (
